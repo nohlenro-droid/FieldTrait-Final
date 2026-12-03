@@ -1,0 +1,122 @@
+HEIGHT DETECTION DOCUMENTATION
+==============================
+
+Dataset:
+UNL Panicoid Phenomap-1 development subset
+
+Fixed baseline:
+y = 1810
+
+
+HEIGHT EXAMPLES
+---------------
+
+Three examples were saved to demonstrate the same fixed-baseline
+measurement method at different growth stages:
+
+Early:
+Plant014-4, Day 8
+
+Intermediate:
+Plant001-9, Day 14
+
+Late:
+Plant006-25, Day 23
+
+
+Line colors used in the height images:
+
+Yellow:
+Fixed baseline at y = 1810
+
+Red:
+Detected topmost plant pixel
+
+Blue:
+Measured vertical plant height
+
+
+SEGMENTATION PIPELINE
+---------------------
+
+Pipeline example:
+Plant006-25, Day 23
+
+Step 1:
+Original RGB image.
+
+Step 2:
+Central search region.
+Only 20%-80% of the image width is searched.
+This reduces false detections caused by chamber side structures.
+
+Step 3:
+Coarse HSV segmentation.
+
+HSV lower threshold:
+[25, 35, 25]
+
+HSV upper threshold:
+[100, 255, 255]
+
+Morphological operations:
+5x5 opening followed by 5x5 closing.
+
+Connected components below 150 pixels were removed.
+
+Step 4:
+A local ROI is generated from the coarse plant region.
+
+Horizontal margin:
+15% of coarse bounding-box width.
+
+Upper margin:
+25% of coarse bounding-box height.
+
+Detailed HSV lower threshold:
+[20, 20, 10]
+
+Detailed HSV upper threshold:
+[110, 255, 255]
+
+Morphological operation:
+3x3 closing.
+
+Step 5:
+Only the largest connected component is retained as the final plant mask.
+
+Largest component area in this example:
+133628 pixels.
+
+Step 6:
+Plant height is calculated using the fixed baseline.
+
+Detected top pixel:
+944
+
+Fixed baseline:
+1810
+
+Calculated plant height:
+867 pixels.
+
+
+QUALITY CONTROL NOTE
+--------------------
+
+The complete development subset contained 832 images.
+
+Final height extraction results:
+722 successful detections
+110 pre-emergence images without a visible plant
+
+A later quality-control step flagged 13 measurements for manual review.
+All 13 were visually inspected and considered plausible.
+No measurements were manually corrected.
+
+
+IMPORTANT
+---------
+
+This documentation script processes only selected example images.
+The complete 832-image dataset is NOT reprocessed.

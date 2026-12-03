@@ -1,0 +1,6 @@
+{
+    "epoch": 10,
+    "complete": true,
+    "best_epoch": 8,
+    "best_macro_recall": 0.3526077846725551
+}

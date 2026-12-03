@@ -1,0 +1,181 @@
+plant_id,genotype,split,day,view,greenhouse_row,greenhouse_column,image_path,plant_height_px,detection_success,top_y,plant_area_px,daily_change_px,daily_change_percent,manual_check,qc_reason
+Plant001-9,9,validation,1,SideView0,1,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant001-9/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant001-9,9,validation,2,SideView0,1,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant001-9/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant001-9,9,validation,3,SideView0,1,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant001-9/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant001-9,9,validation,4,SideView0,1,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant001-9/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant001-9,9,validation,23,SideView0,1,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant001-9/SideView0/Day_023.png,935.0,True,876.0,108617.0,-56.0,-5.650857719475278,True,Height decreased by 5.7% (56 px)
+Plant006-25,25,validation,1,SideView0,1,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant006-25/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant006-25,25,validation,2,SideView0,1,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant006-25/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant006-25,25,validation,3,SideView0,1,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant006-25/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant006-25,25,validation,11,SideView0,1,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant006-25/SideView0/Day_011.png,439.0,True,1372.0,20467.0,90.0,25.787965616045845,True,Height increased by 25.8% (90 px)
+Plant006-25,25,validation,14,SideView0,1,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant006-25/SideView0/Day_014.png,606.0,True,1205.0,31978.0,129.0,27.044025157232703,True,Height increased by 27.0% (129 px)
+Plant006-25,25,validation,23,SideView0,1,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant006-25/SideView0/Day_023.png,867.0,True,944.0,133628.0,-129.0,-12.951807228915662,True,Height decreased by 13.0% (129 px)
+Plant010-5,5,train,1,SideView0,1,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant010-5/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant010-5,5,train,2,SideView0,1,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant010-5/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant010-5,5,train,3,SideView0,1,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant010-5/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant010-5,5,train,5,SideView0,1,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant010-5/SideView0/Day_005.png,231.0,True,1580.0,3050.0,114.0,97.43589743589743,True,Height increased by 97.4% (114 px)
+Plant010-5,5,train,8,SideView0,1,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant010-5/SideView0/Day_008.png,397.0,True,1414.0,8623.0,94.0,31.02310231023102,True,Height increased by 31.0% (94 px)
+Plant010-5,5,train,10,SideView0,1,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant010-5/SideView0/Day_010.png,396.0,True,1415.0,11514.0,-48.0,-10.81081081081081,True,Height decreased by 10.8% (48 px)
+Plant010-5,5,train,11,SideView0,1,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant010-5/SideView0/Day_011.png,365.0,True,1446.0,11418.0,-31.0,-7.828282828282829,True,Height decreased by 7.8% (31 px)
+Plant010-5,5,train,13,SideView0,1,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant010-5/SideView0/Day_013.png,491.0,True,1320.0,19394.0,125.0,34.15300546448087,True,Height increased by 34.2% (125 px)
+Plant010-5,5,train,17,SideView0,1,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant010-5/SideView0/Day_017.png,551.0,True,1260.0,42623.0,-48.0,-8.013355592654424,True,Height decreased by 8.0% (48 px)
+Plant010-5,5,train,19,SideView0,1,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant010-5/SideView0/Day_019.png,803.0,True,1008.0,67754.0,254.0,46.26593806921676,True,Height increased by 46.3% (254 px)
+Plant010-5,5,train,23,SideView0,1,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant010-5/SideView0/Day_023.png,755.0,True,1056.0,96795.0,-56.0,-6.90505548705302,True,Height decreased by 6.9% (56 px)
+Plant012-21,21,test,1,SideView0,1,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant012-21/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant012-21,21,test,2,SideView0,1,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant012-21/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant012-21,21,test,8,SideView0,1,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant012-21/SideView0/Day_008.png,301.0,True,1510.0,6538.0,87.0,40.654205607476634,True,Height increased by 40.7% (87 px)
+Plant012-21,21,test,9,SideView0,1,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant012-21/SideView0/Day_009.png,407.0,True,1404.0,9900.0,106.0,35.21594684385382,True,Height increased by 35.2% (106 px)
+Plant012-21,21,test,23,SideView0,1,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant012-21/SideView0/Day_023.png,1048.0,True,763.0,139059.0,-64.0,-5.755395683453238,True,Height decreased by 5.8% (64 px)
+Plant012-21,21,test,24,SideView0,1,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant012-21/SideView0/Day_024.png,906.0,True,905.0,122930.0,-142.0,-13.549618320610687,True,Height decreased by 13.5% (142 px)
+Plant014-4,4,train,1,SideView0,1,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant014-4/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant014-4,4,train,2,SideView0,1,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant014-4/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant014-4,4,train,3,SideView0,1,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant014-4/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant014-4,4,train,4,SideView0,1,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant014-4/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant014-4,4,train,8,SideView0,1,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant014-4/SideView0/Day_008.png,278.0,True,1533.0,5696.0,84.0,43.29896907216495,True,Height increased by 43.3% (84 px)
+Plant014-4,4,train,13,SideView0,1,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant014-4/SideView0/Day_013.png,483.0,True,1328.0,18608.0,104.0,27.440633245382585,True,Height increased by 27.4% (104 px)
+Plant023-1,1,train,1,SideView0,2,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant023-1/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant023-1,1,train,2,SideView0,2,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant023-1/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant023-1,1,train,3,SideView0,2,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant023-1/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant023-1,1,train,4,SideView0,2,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant023-1/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant023-1,1,train,12,SideView0,2,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant023-1/SideView0/Day_012.png,465.0,True,1346.0,14910.0,94.0,25.336927223719673,True,Height increased by 25.3% (94 px)
+Plant026-27,27,train,1,SideView0,2,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant026-27/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant026-27,27,train,2,SideView0,2,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant026-27/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant026-27,27,train,3,SideView0,2,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant026-27/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant026-27,27,train,4,SideView0,2,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant026-27/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant026-27,27,train,16,SideView0,2,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant026-27/SideView0/Day_016.png,501.0,True,1310.0,16848.0,102.0,25.563909774436087,True,Height increased by 25.6% (102 px)
+Plant026-27,27,train,19,SideView0,2,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant026-27/SideView0/Day_019.png,470.0,True,1341.0,17982.0,-122.0,-20.60810810810811,True,Height decreased by 20.6% (122 px)
+Plant026-27,27,train,23,SideView0,2,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant026-27/SideView0/Day_023.png,490.0,True,1321.0,23688.0,-42.0,-7.894736842105263,True,Height decreased by 7.9% (42 px)
+Plant026-27,27,train,24,SideView0,2,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant026-27/SideView0/Day_024.png,450.0,True,1361.0,26730.0,-40.0,-8.16326530612245,True,Height decreased by 8.2% (40 px)
+Plant035-8,8,validation,1,SideView0,2,15,Panicoid_Phenomap-1/UNL_PGCDataset/Plant035-8/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant035-8,8,validation,2,SideView0,2,15,Panicoid_Phenomap-1/UNL_PGCDataset/Plant035-8/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant035-8,8,validation,19,SideView0,2,15,Panicoid_Phenomap-1/UNL_PGCDataset/Plant035-8/SideView0/Day_019.png,653.0,True,1158.0,59709.0,-120.0,-15.523932729624837,True,Height decreased by 15.5% (120 px)
+Plant035-8,8,validation,23,SideView0,2,15,Panicoid_Phenomap-1/UNL_PGCDataset/Plant035-8/SideView0/Day_023.png,762.0,True,1049.0,89003.0,-108.0,-12.413793103448276,True,Height decreased by 12.4% (108 px)
+Plant045-1,1,test,1,SideView0,3,5,Panicoid_Phenomap-1/UNL_PGCDataset/Plant045-1/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant045-1,1,test,2,SideView0,3,5,Panicoid_Phenomap-1/UNL_PGCDataset/Plant045-1/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant045-1,1,test,3,SideView0,3,5,Panicoid_Phenomap-1/UNL_PGCDataset/Plant045-1/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant045-1,1,test,13,SideView0,3,5,Panicoid_Phenomap-1/UNL_PGCDataset/Plant045-1/SideView0/Day_013.png,546.0,True,1265.0,20565.0,118.0,27.570093457943923,True,Height increased by 27.6% (118 px)
+Plant047-25,25,train,1,SideView0,3,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant047-25/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant047-25,25,train,2,SideView0,3,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant047-25/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant047-25,25,train,3,SideView0,3,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant047-25/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant047-25,25,train,7,SideView0,3,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant047-25/SideView0/Day_007.png,305.0,True,1506.0,7747.0,94.0,44.54976303317535,True,Height increased by 44.5% (94 px)
+Plant047-25,25,train,10,SideView0,3,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant047-25/SideView0/Day_010.png,380.0,True,1431.0,14162.0,83.0,27.946127946127948,True,Height increased by 27.9% (83 px)
+Plant047-25,25,train,16,SideView0,3,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant047-25/SideView0/Day_016.png,621.0,True,1190.0,47337.0,-33.0,-5.045871559633028,True,Height decreased by 5.0% (33 px)
+Plant049-21,21,validation,1,SideView0,3,9,Panicoid_Phenomap-1/UNL_PGCDataset/Plant049-21/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant049-21,21,validation,2,SideView0,3,9,Panicoid_Phenomap-1/UNL_PGCDataset/Plant049-21/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant049-21,21,validation,22,SideView0,3,9,Panicoid_Phenomap-1/UNL_PGCDataset/Plant049-21/SideView0/Day_022.png,867.0,True,944.0,106172.0,-68.0,-7.2727272727272725,True,Height decreased by 7.3% (68 px)
+Plant052-5,5,train,1,SideView0,3,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant052-5/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant052-5,5,train,2,SideView0,3,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant052-5/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant052-5,5,train,3,SideView0,3,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant052-5/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant052-5,5,train,4,SideView0,3,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant052-5/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant052-5,5,train,14,SideView0,3,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant052-5/SideView0/Day_014.png,512.0,True,1299.0,27852.0,-38.0,-6.909090909090909,True,Height decreased by 6.9% (38 px)
+Plant052-5,5,train,22,SideView0,3,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant052-5/SideView0/Day_022.png,699.0,True,1112.0,89209.0,-44.0,-5.921938088829071,True,Height decreased by 5.9% (44 px)
+Plant071-8,8,test,1,SideView0,4,11,Panicoid_Phenomap-1/UNL_PGCDataset/Plant071-8/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant071-8,8,test,2,SideView0,4,11,Panicoid_Phenomap-1/UNL_PGCDataset/Plant071-8/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant071-8,8,test,3,SideView0,4,11,Panicoid_Phenomap-1/UNL_PGCDataset/Plant071-8/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant071-8,8,test,20,SideView0,4,11,Panicoid_Phenomap-1/UNL_PGCDataset/Plant071-8/SideView0/Day_020.png,664.0,True,1147.0,56630.0,-53.0,-7.391910739191074,True,Height decreased by 7.4% (53 px)
+Plant073-27,27,validation,1,SideView0,4,13,Panicoid_Phenomap-1/UNL_PGCDataset/Plant073-27/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant073-27,27,validation,2,SideView0,4,13,Panicoid_Phenomap-1/UNL_PGCDataset/Plant073-27/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant073-27,27,validation,3,SideView0,4,13,Panicoid_Phenomap-1/UNL_PGCDataset/Plant073-27/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant073-27,27,validation,4,SideView0,4,13,Panicoid_Phenomap-1/UNL_PGCDataset/Plant073-27/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant081-25,25,train,1,SideView0,5,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant081-25/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant081-25,25,train,2,SideView0,5,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant081-25/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant081-25,25,train,3,SideView0,5,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant081-25/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant081-25,25,train,9,SideView0,5,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant081-25/SideView0/Day_009.png,277.0,True,1534.0,7977.0,90.0,48.1283422459893,True,Height increased by 48.1% (90 px)
+Plant081-25,25,train,10,SideView0,5,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant081-25/SideView0/Day_010.png,358.0,True,1453.0,10659.0,81.0,29.24187725631769,True,Height increased by 29.2% (81 px)
+Plant081-25,25,train,21,SideView0,5,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant081-25/SideView0/Day_021.png,834.0,True,977.0,86342.0,-89.0,-9.642470205850486,True,Height decreased by 9.6% (89 px)
+Plant082-9,9,train,1,SideView0,5,2,Panicoid_Phenomap-1/UNL_PGCDataset/Plant082-9/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant082-9,9,train,2,SideView0,5,2,Panicoid_Phenomap-1/UNL_PGCDataset/Plant082-9/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant082-9,9,train,3,SideView0,5,2,Panicoid_Phenomap-1/UNL_PGCDataset/Plant082-9/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant082-9,9,train,4,SideView0,5,2,Panicoid_Phenomap-1/UNL_PGCDataset/Plant082-9/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant082-9,9,train,17,SideView0,5,2,Panicoid_Phenomap-1/UNL_PGCDataset/Plant082-9/SideView0/Day_017.png,650.0,True,1161.0,52138.0,-51.0,-7.275320970042796,True,Height decreased by 7.3% (51 px)
+Plant083-21,21,train,1,SideView0,5,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant083-21/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant083-21,21,train,2,SideView0,5,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant083-21/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant083-21,21,train,3,SideView0,5,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant083-21/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant083-21,21,train,4,SideView0,5,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant083-21/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant083-21,21,train,5,SideView0,5,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant083-21/SideView0/Day_005.png,,False,,,,,True,Detection failed
+Plant083-21,21,train,9,SideView0,5,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant083-21/SideView0/Day_009.png,252.0,True,1559.0,8811.0,81.0,47.368421052631575,True,Height increased by 47.4% (81 px)
+Plant083-21,21,train,10,SideView0,5,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant083-21/SideView0/Day_010.png,335.0,True,1476.0,11347.0,83.0,32.93650793650794,True,Height increased by 32.9% (83 px)
+Plant083-21,21,train,22,SideView0,5,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant083-21/SideView0/Day_022.png,783.0,True,1028.0,100141.0,-57.0,-6.785714285714286,True,Height decreased by 6.8% (57 px)
+Plant083-21,21,train,23,SideView0,5,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant083-21/SideView0/Day_023.png,736.0,True,1075.0,98676.0,-47.0,-6.002554278416347,True,Height decreased by 6.0% (47 px)
+Plant083-21,21,train,24,SideView0,5,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant083-21/SideView0/Day_024.png,682.0,True,1129.0,106046.0,-54.0,-7.336956521739131,True,Height decreased by 7.3% (54 px)
+Plant084-27,27,test,1,SideView0,5,4,Panicoid_Phenomap-1/UNL_PGCDataset/Plant084-27/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant084-27,27,test,2,SideView0,5,4,Panicoid_Phenomap-1/UNL_PGCDataset/Plant084-27/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant084-27,27,test,3,SideView0,5,4,Panicoid_Phenomap-1/UNL_PGCDataset/Plant084-27/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant084-27,27,test,4,SideView0,5,4,Panicoid_Phenomap-1/UNL_PGCDataset/Plant084-27/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant084-27,27,test,10,SideView0,5,4,Panicoid_Phenomap-1/UNL_PGCDataset/Plant084-27/SideView0/Day_010.png,397.0,True,1414.0,10618.0,90.0,29.31596091205212,True,Height increased by 29.3% (90 px)
+Plant087-5,5,validation,1,SideView0,5,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant087-5/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant087-5,5,validation,2,SideView0,5,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant087-5/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant087-5,5,validation,3,SideView0,5,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant087-5/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant087-5,5,validation,6,SideView0,5,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant087-5/SideView0/Day_006.png,290.0,True,1521.0,6673.0,90.0,45.0,True,Height increased by 45.0% (90 px)
+Plant087-5,5,validation,13,SideView0,5,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant087-5/SideView0/Day_013.png,549.0,True,1262.0,27058.0,-34.0,-5.831903945111493,True,Height decreased by 5.8% (34 px)
+Plant087-5,5,validation,19,SideView0,5,7,Panicoid_Phenomap-1/UNL_PGCDataset/Plant087-5/SideView0/Day_019.png,732.0,True,1079.0,74770.0,-114.0,-13.47517730496454,True,Height decreased by 13.5% (114 px)
+Plant093-4,4,test,1,SideView0,5,13,Panicoid_Phenomap-1/UNL_PGCDataset/Plant093-4/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant093-4,4,test,2,SideView0,5,13,Panicoid_Phenomap-1/UNL_PGCDataset/Plant093-4/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant093-4,4,test,3,SideView0,5,13,Panicoid_Phenomap-1/UNL_PGCDataset/Plant093-4/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant093-4,4,test,4,SideView0,5,13,Panicoid_Phenomap-1/UNL_PGCDataset/Plant093-4/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant093-4,4,test,5,SideView0,5,13,Panicoid_Phenomap-1/UNL_PGCDataset/Plant093-4/SideView0/Day_005.png,,False,,,,,True,Detection failed
+Plant093-4,4,test,6,SideView0,5,13,Panicoid_Phenomap-1/UNL_PGCDataset/Plant093-4/SideView0/Day_006.png,,False,,,,,True,Detection failed
+Plant115-1,1,validation,1,SideView0,6,15,Panicoid_Phenomap-1/UNL_PGCDataset/Plant115-1/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant115-1,1,validation,2,SideView0,6,15,Panicoid_Phenomap-1/UNL_PGCDataset/Plant115-1/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant115-1,1,validation,15,SideView0,6,15,Panicoid_Phenomap-1/UNL_PGCDataset/Plant115-1/SideView0/Day_015.png,712.0,True,1099.0,49002.0,-39.0,-5.193075898801598,True,Height decreased by 5.2% (39 px)
+Plant121-8,8,train,1,SideView0,7,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant121-8/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant121-8,8,train,2,SideView0,7,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant121-8/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant121-8,8,train,3,SideView0,7,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant121-8/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant125-21,21,train,1,SideView0,7,5,Panicoid_Phenomap-1/UNL_PGCDataset/Plant125-21/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant125-21,21,train,2,SideView0,7,5,Panicoid_Phenomap-1/UNL_PGCDataset/Plant125-21/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant125-21,21,train,3,SideView0,7,5,Panicoid_Phenomap-1/UNL_PGCDataset/Plant125-21/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant125-21,21,train,4,SideView0,7,5,Panicoid_Phenomap-1/UNL_PGCDataset/Plant125-21/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant125-21,21,train,5,SideView0,7,5,Panicoid_Phenomap-1/UNL_PGCDataset/Plant125-21/SideView0/Day_005.png,,False,,,,,True,Detection failed
+Plant125-21,21,train,6,SideView0,7,5,Panicoid_Phenomap-1/UNL_PGCDataset/Plant125-21/SideView0/Day_006.png,,False,,,,,True,Detection failed
+Plant126-5,5,test,1,SideView0,7,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant126-5/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant126-5,5,test,2,SideView0,7,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant126-5/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant126-5,5,test,7,SideView0,7,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant126-5/SideView0/Day_007.png,264.0,True,1547.0,4120.0,103.0,63.975155279503106,True,Height increased by 64.0% (103 px)
+Plant126-5,5,test,9,SideView0,7,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant126-5/SideView0/Day_009.png,391.0,True,1420.0,7837.0,85.0,27.77777777777778,True,Height increased by 27.8% (85 px)
+Plant126-5,5,test,14,SideView0,7,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant126-5/SideView0/Day_014.png,533.0,True,1278.0,28292.0,-47.0,-8.103448275862068,True,Height decreased by 8.1% (47 px)
+Plant126-5,5,test,21,SideView0,7,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant126-5/SideView0/Day_021.png,665.0,True,1146.0,75149.0,-59.0,-8.149171270718233,True,Height decreased by 8.1% (59 px)
+Plant126-5,5,test,25,SideView0,7,6,Panicoid_Phenomap-1/UNL_PGCDataset/Plant126-5/SideView0/Day_025.png,774.0,True,1037.0,138027.0,-43.0,-5.263157894736842,True,Height decreased by 5.3% (43 px)
+Plant129-27,27,train,1,SideView0,7,9,Panicoid_Phenomap-1/UNL_PGCDataset/Plant129-27/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant129-27,27,train,2,SideView0,7,9,Panicoid_Phenomap-1/UNL_PGCDataset/Plant129-27/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant129-27,27,train,3,SideView0,7,9,Panicoid_Phenomap-1/UNL_PGCDataset/Plant129-27/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant129-27,27,train,23,SideView0,7,9,Panicoid_Phenomap-1/UNL_PGCDataset/Plant129-27/SideView0/Day_023.png,693.0,True,1118.0,52130.0,-62.0,-8.211920529801324,True,Height decreased by 8.2% (62 px)
+Plant141-25,25,test,1,SideView0,8,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant141-25/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant141-25,25,test,2,SideView0,8,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant141-25/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant141-25,25,test,9,SideView0,8,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant141-25/SideView0/Day_009.png,313.0,True,1498.0,13664.0,-47.0,-13.055555555555557,True,Height decreased by 13.1% (47 px)
+Plant141-25,25,test,10,SideView0,8,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant141-25/SideView0/Day_010.png,403.0,True,1408.0,16198.0,90.0,28.753993610223645,True,Height increased by 28.8% (90 px)
+Plant141-25,25,test,17,SideView0,8,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant141-25/SideView0/Day_017.png,729.0,True,1082.0,50599.0,-68.0,-8.531994981179423,True,Height decreased by 8.5% (68 px)
+Plant141-25,25,test,23,SideView0,8,1,Panicoid_Phenomap-1/UNL_PGCDataset/Plant141-25/SideView0/Day_023.png,820.0,True,991.0,127217.0,-53.0,-6.0710194730813285,True,Height decreased by 6.1% (53 px)
+Plant143-4,4,validation,1,SideView0,8,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant143-4/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant143-4,4,validation,2,SideView0,8,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant143-4/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant143-4,4,validation,3,SideView0,8,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant143-4/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant143-4,4,validation,4,SideView0,8,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant143-4/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant143-4,4,validation,5,SideView0,8,3,Panicoid_Phenomap-1/UNL_PGCDataset/Plant143-4/SideView0/Day_005.png,,False,,,,,True,Detection failed
+Plant144-9,9,test,1,SideView0,8,4,Panicoid_Phenomap-1/UNL_PGCDataset/Plant144-9/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant144-9,9,test,2,SideView0,8,4,Panicoid_Phenomap-1/UNL_PGCDataset/Plant144-9/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant144-9,9,test,3,SideView0,8,4,Panicoid_Phenomap-1/UNL_PGCDataset/Plant144-9/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant144-9,9,test,12,SideView0,8,4,Panicoid_Phenomap-1/UNL_PGCDataset/Plant144-9/SideView0/Day_012.png,531.0,True,1280.0,17212.0,146.0,37.922077922077925,True,Height increased by 37.9% (146 px)
+Plant171-9,9,train,1,SideView0,9,11,Panicoid_Phenomap-1/UNL_PGCDataset/Plant171-9/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant171-9,9,train,2,SideView0,9,11,Panicoid_Phenomap-1/UNL_PGCDataset/Plant171-9/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant171-9,9,train,3,SideView0,9,11,Panicoid_Phenomap-1/UNL_PGCDataset/Plant171-9/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant171-9,9,train,4,SideView0,9,11,Panicoid_Phenomap-1/UNL_PGCDataset/Plant171-9/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant171-9,9,train,9,SideView0,9,11,Panicoid_Phenomap-1/UNL_PGCDataset/Plant171-9/SideView0/Day_009.png,311.0,True,1500.0,8871.0,86.0,38.22222222222222,True,Height increased by 38.2% (86 px)
+Plant174-8,8,train,1,SideView0,9,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant174-8/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant174-8,8,train,2,SideView0,9,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant174-8/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant174-8,8,train,6,SideView0,9,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant174-8/SideView0/Day_006.png,313.0,True,1498.0,6771.0,109.0,53.431372549019606,True,Height increased by 53.4% (109 px)
+Plant174-8,8,train,8,SideView0,9,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant174-8/SideView0/Day_008.png,316.0,True,1495.0,11329.0,-32.0,-9.195402298850574,True,Height decreased by 9.2% (32 px)
+Plant174-8,8,train,16,SideView0,9,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant174-8/SideView0/Day_016.png,651.0,True,1160.0,49414.0,-36.0,-5.240174672489083,True,Height decreased by 5.2% (36 px)
+Plant174-8,8,train,19,SideView0,9,14,Panicoid_Phenomap-1/UNL_PGCDataset/Plant174-8/SideView0/Day_019.png,672.0,True,1139.0,86460.0,-70.0,-9.433962264150944,True,Height decreased by 9.4% (70 px)
+Plant190-1,1,train,1,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant190-1,1,train,2,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant190-1,1,train,3,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_003.png,,False,,,,,True,Detection failed
+Plant190-1,1,train,4,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_004.png,,False,,,,,True,Detection failed
+Plant190-1,1,train,5,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_005.png,,False,,,,,True,Detection failed
+Plant190-1,1,train,9,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_009.png,196.0,True,1615.0,4194.0,86.0,78.18181818181819,True,Height increased by 78.2% (86 px)
+Plant190-1,1,train,10,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_010.png,285.0,True,1526.0,6025.0,89.0,45.40816326530612,True,Height increased by 45.4% (89 px)
+Plant190-1,1,train,14,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_014.png,460.0,True,1351.0,17463.0,103.0,28.851540616246496,True,Height increased by 28.9% (103 px)
+Plant190-1,1,train,15,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_015.png,579.0,True,1232.0,21020.0,119.0,25.869565217391305,True,Height increased by 25.9% (119 px)
+Plant190-1,1,train,17,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_017.png,564.0,True,1247.0,30117.0,-81.0,-12.558139534883722,True,Height decreased by 12.6% (81 px)
+Plant190-1,1,train,20,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_020.png,776.0,True,1035.0,47499.0,-41.0,-5.018359853121175,True,Height decreased by 5.0% (41 px)
+Plant190-1,1,train,23,SideView0,10,10,Panicoid_Phenomap-1/UNL_PGCDataset/Plant190-1/SideView0/Day_023.png,721.0,True,1090.0,72575.0,-68.0,-8.61850443599493,True,Height decreased by 8.6% (68 px)
+Plant192-4,4,train,1,SideView0,10,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant192-4/SideView0/Day_001.png,,False,,,,,True,Detection failed
+Plant192-4,4,train,2,SideView0,10,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant192-4/SideView0/Day_002.png,,False,,,,,True,Detection failed
+Plant192-4,4,train,3,SideView0,10,12,Panicoid_Phenomap-1/UNL_PGCDataset/Plant192-4/SideView0/Day_003.png,,False,,,,,True,Detection failed

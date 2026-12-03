@@ -1,0 +1,8 @@
+{
+    "final_test_complete": true,
+    "model_sha256": "a1e1c1c4c75173d5e81b56108184b82ba240adb1ed53a789661a3f102ee28001",
+    "split_sha256": "88601193046b267627dcc59aa147e0ac5d2f7a32576f5b1c207268dc3313cb06",
+    "test_images": 5578,
+    "test_mean_standardized_mae": 0.5991711964209875,
+    "timestamp_utc": "2026-11-03T22:50:44.316414+00:00"
+}

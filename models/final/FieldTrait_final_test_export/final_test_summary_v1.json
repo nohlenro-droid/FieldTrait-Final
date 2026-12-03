@@ -1,0 +1,18 @@
+{
+    "project": "FieldTrait",
+    "evaluation": "final held-out test",
+    "test_images": 5578,
+    "model_source_dataset": "niklasohlenroth/fieldtrait-full-finetune-checkpoints",
+    "model_sha256": "a1e1c1c4c75173d5e81b56108184b82ba240adb1ed53a789661a3f102ee28001",
+    "split_sha256": "88601193046b267627dcc59aa147e0ac5d2f7a32576f5b1c207268dc3313cb06",
+    "validation_mean_standardized_mae": 0.60179,
+    "test_baseline_mean_standardized_mae": 0.7521859208742777,
+    "test_model_mean_standardized_mae": 0.5991711964209875,
+    "test_mean_standardized_r2": 0.23313647508621216,
+    "test_improvement_vs_baseline_percent": 20.342673294846943,
+    "validation_to_test_mae_change_percent": -0.43516900895870037,
+    "inference_minutes": 1.063142192363739,
+    "timestamp_utc": "2026-11-03T22:50:44.316414+00:00",
+    "model_selection_frozen_before_test": true,
+    "test_used_for_model_selection": false
+}

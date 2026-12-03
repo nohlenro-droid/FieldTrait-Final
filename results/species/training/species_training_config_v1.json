@@ -1,0 +1,16 @@
+{
+    "model": "EfficientNet-B0",
+    "dataset": "Pl@ntNet-300K-v2",
+    "classes": 1000,
+    "image_size": 224,
+    "batch_size": 128,
+    "num_workers": 0,
+    "pin_memory": false,
+    "total_full_epochs": 10,
+    "backbone_lr": 3e-05,
+    "head_lr": 0.0002,
+    "label_smoothing": 0.1,
+    "selection_metric": "validation_macro_recall",
+    "test_split_used": false,
+    "seed": 42
+}

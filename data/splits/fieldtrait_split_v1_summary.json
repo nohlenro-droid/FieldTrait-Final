@@ -1,0 +1,12 @@
+{
+    "project": "FieldTrait",
+    "split_version": "v1",
+    "random_seed": 42,
+    "grouping_method": "Exact combination of six target means and six target standard deviations",
+    "total_images": 55489,
+    "train_images": 44374,
+    "validation_images": 5537,
+    "test_images": 5578,
+    "unique_groups": 19799,
+    "sha256": "88601193046b267627dcc59aa147e0ac5d2f7a32576f5b1c207268dc3313cb06"
+}

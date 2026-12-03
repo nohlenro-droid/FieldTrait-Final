@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f6f2">
+<title>FieldTrait — Plant intelligence</title>
+<style>
+
+:root{--bg:#f3f6f2;--paper:#fff;--ink:#1c2b22;--muted:#647369;--line:#dce6dd;--green:#21653b;--green2:#e9f4ec;--amber:#8a631c;--shadow:0 9px 35px rgba(20,48,29,.055)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}button,input{font:inherit}button{touch-action:manipulation}.page{max-width:1120px;margin:auto;padding:24px 22px 100px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:26px}.brand{font-weight:850;font-size:27px;letter-spacing:-1.25px}.brand span{color:#278348}.top-note{font-size:12px;color:#607267}.top-pill{display:inline-flex;align-items:center;gap:7px;border:1px solid #d4e5d8;border-radius:100px;padding:7px 11px;background:#fff;color:#396948;font-size:11px;font-weight:800}.top-pill:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#3d9c5c}
+.hero{margin:0 0 23px}.eyebrow{color:var(--green);text-transform:uppercase;letter-spacing:.13em;font-weight:850;font-size:11px;margin:0 0 7px}.hero h1{font-size:clamp(30px,4.4vw,46px);font-weight:820;letter-spacing:-1.8px;line-height:1.12;margin:0 0 11px;max-width:720px}.hero p{color:var(--muted);font-size:15px;margin:0;max-width:650px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:20px}.step{display:flex;align-items:center;gap:10px;padding:11px 13px;color:#7a8b7e;border:1px solid #e0e7e1;border-radius:13px;background:rgba(255,255,255,.65);font-weight:750;font-size:12px}.step-number{display:grid;place-items:center;width:26px;height:26px;flex:none;background:#e5ebe6;border-radius:50%;font-weight:900}.step.active{color:#225d38;border-color:#c1dfc9;background:#eff8f1}.step.active .step-number,.step.done .step-number{background:#21653b;color:#fff}.step.done{color:#346247}
+.card{background:var(--paper);border:1px solid #e5ece7;box-shadow:var(--shadow);border-radius:21px;padding:25px;margin:0 0 17px}.card-head{display:flex;align-items:start;justify-content:space-between;gap:14px;margin:0 0 20px}.card-tag{display:inline-flex;align-items:center;background:#eef5ef;color:#427750;border-radius:8px;font-weight:850;font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;margin-bottom:8px}.section-title{font-size:22px;letter-spacing:-.7px;line-height:1.25;margin:0 0 6px}.section-subtitle{font-size:13px;color:var(--muted);max-width:660px;line-height:1.6;margin:0}
+.button{display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:7px;border:1px solid transparent;border-radius:11px;padding:12px 19px;min-height:46px;font-weight:780;font-size:14px;cursor:pointer;transition:background .15s,transform .15s,border-color .15s}.button:focus-visible,.mode-option:focus-visible,.selection-choice:focus-visible{outline:3px solid #8ecfa2;outline-offset:2px}.button:hover:not(:disabled){transform:translateY(-1px)}.button:disabled{opacity:.55;cursor:not-allowed}.button-primary{background:var(--green);color:#fff}.button-primary:hover:not(:disabled){background:#174f2c}.button-secondary{background:#f1f6f1;color:#305a3b;border-color:#dce8df}.button-secondary:hover:not(:disabled){background:#e7f1e9}.button-plain{background:transparent;color:#52665a;border-color:#e0e7e2}.button-plain:hover:not(:disabled){background:#f5f8f5}.button-danger-soft{background:#fff7ef;border-color:#ecd7b8;color:#8b5d22}
+input[type=file]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.upload-zone{position:relative;border:2px dashed #c1d9c7;border-radius:16px;background:linear-gradient(140deg,#f8fcf9,#f2f8f2);padding:33px 20px;text-align:center;transition:border-color .18s,background .18s}.upload-zone.dragging{border-color:#2e9152;background:#e9f5ee}.upload-icon{width:54px;height:54px;display:grid;place-items:center;margin:0 auto 14px;border-radius:16px;color:#2a7b46;background:#e2f1e6;font-size:28px}.upload-title{font-size:19px;font-weight:820;letter-spacing:-.45px;margin-bottom:4px}.upload-subtitle{color:var(--muted);font-size:13px;margin:0 auto 17px;max-width:350px}.file-button{cursor:pointer}.upload-detail{font-size:11px;color:#819185;margin-top:13px}
+.preview-wrapper{display:none;margin-top:19px}.preview-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 13px}.preview-name{font-size:12px;color:#6c7f70;max-width:70%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.change-photo{font-size:12px;color:#296341;font-weight:850;cursor:pointer;border:0;background:transparent;padding:5px 2px}.photo-workspace{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:18px;align-items:start}.photo-column{min-width:0}.image-stage{position:relative;width:100%;margin:auto;border-radius:15px;overflow:hidden;background:#edf3ee}.preview-image{display:block;width:100%;height:auto;max-height:470px;object-fit:contain}.image-stage:has(.preview-image){line-height:0}.image-stage .detected-overlays{line-height:normal}.manual-layer{line-height:normal}.detected-overlays,.manual-layer{position:absolute;inset:0}.detected-overlays{pointer-events:none}.detected-box{position:absolute;display:flex;align-items:flex-start;justify-content:flex-start;border:3px solid #22a45a;background:rgba(28,148,70,.08);color:white;cursor:pointer;pointer-events:auto;padding:0;outline-offset:3px}.detected-box span{position:absolute;top:-2px;left:-2px;white-space:nowrap;padding:4px 6px;background:#176538;border-radius:0 0 7px 0;font-size:11px;font-weight:800}.detected-box:hover,.detected-box:focus-visible,.detected-box.active{border-color:#fff;box-shadow:inset 0 0 0 3px #176b3c,0 0 0 2px #176b3c;background:rgba(29,135,64,.20)}.manual-layer{display:none;touch-action:none;cursor:crosshair;background:rgba(0,0,0,.10)}.manual-layer.active{display:block}.manual-draft{position:absolute;display:none;border:3px dashed #fff;background:rgba(40,150,80,.22);outline:2px solid #205d35;pointer-events:none}
+.mode-label{font-size:12px;font-weight:850;color:#475e4c;margin:1px 0 9px}.mode-switch{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 16px}.mode-option{cursor:pointer;text-align:left;border:1.5px solid #dfe9e1;border-radius:13px;padding:13px 11px;background:#fff;color:#344d3b}.mode-option.active{background:#edf7f0;border-color:#328d51;box-shadow:inset 0 0 0 1px #328d51}.mode-option strong{display:block;font-size:13px}.mode-option span{display:block;font-size:11px;line-height:1.4;color:#748277;margin-top:4px}.action-help{font-size:12px;color:#6d8072;line-height:1.5;margin:0 0 13px}.actions{display:flex;flex-direction:column;gap:9px}.actions .button{width:100%}.primary-action{font-size:15px;min-height:51px}.multi-tools{display:none;gap:8px;flex-wrap:wrap}.multi-tools .button{flex:1 1 140px}.workflow-next{font-size:12px;margin:12px 0 0;color:#6d7f70}.selection-hint{font-size:12px;color:#728275;margin-top:11px;line-height:1.5}
+.selection-panel{display:none;margin-top:14px;padding:15px;border:1px solid #dce9df;background:#f6faf7;border-radius:13px}.selection-panel-title{font-size:14px;font-weight:850;margin-bottom:4px}.selection-panel-note{font-size:12px;color:var(--muted);line-height:1.5}.selection-choices{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.selection-choice{padding:9px 11px;border:1px solid #c8dacc;border-radius:9px;background:#fff;color:#28603c;font-weight:750;cursor:pointer;font-size:12px}.selection-choice.active{background:#21653b;color:#fff}.selected-crop-panel{display:none;margin-top:14px;padding:12px;border:1px solid #d3e7d7;border-radius:12px;background:#f2faf4}.selected-crop-row{display:flex;gap:12px;align-items:center}.selected-crop-image{width:85px;height:85px;object-fit:contain;border-radius:9px;background:#fff;flex:none}.selected-crop-info{font-size:12px;color:#617464;line-height:1.5}.selected-crop-info strong{display:block;font-size:14px;color:#26553a;margin-bottom:3px}.restore-link{border:0;color:#25683e;background:transparent;font-size:12px;padding:7px 0 0;cursor:pointer;font-weight:800}
+.status{display:none;margin-top:16px;padding:13px 15px;border:1px solid #d6e7dc;border-radius:12px;color:#345f41;background:#f0f8f2;font-size:13px;line-height:1.6}.status.error{border-color:#f0d2cc;background:#fff5f2;color:#934338}.status.busy:before{content:"";display:inline-block;vertical-align:-3px;margin-right:9px;width:12px;height:12px;border:2px solid #c4dfce;border-top-color:#307c49;border-radius:50%;animation:spin .75s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.results,.personal-memory-section,.fallback-results,.manual-panel,.analysis-summary{display:none}.analysis-summary{border:1px solid #cee3d2;background:#eaf5ed;border-radius:16px;margin:8px 0 16px;padding:16px 20px}.analysis-summary strong{display:block;font-size:18px;margin-bottom:3px}.analysis-summary p{margin:0;color:#58745f;font-size:13px}.analysis-summary .button{float:right;min-height:40px;font-size:12px}
+.prediction-summary{margin-bottom:14px;font-size:13px;background:#f4f8f4;border:1px solid #e4ece5;border-radius:11px;padding:12px 13px}.warning{display:none;color:#795819;background:#fff8e8;border:1px solid #efe0bc;border-radius:10px;padding:12px;margin:0 0 14px;font-size:12px}.candidate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.candidate-card{display:flex;flex-direction:column;overflow:hidden;border:1.5px solid #e1eae3;border-radius:14px;background:#fff;transition:border-color .15s,box-shadow .15s}.candidate-card:hover{border-color:#b3d9bd;box-shadow:0 5px 20px rgba(35,75,45,.07)}.candidate-card.selected{border:2px solid #2c8148}.candidate-image-wrapper{position:relative;height:153px;background:#eff2ef;overflow:hidden}.candidate-image{display:block;width:100%;height:100%;object-fit:cover}.candidate-placeholder{display:grid;place-items:center;text-align:center;padding:12px;height:100%;font-size:12px;color:#89968b}.candidate-rank,.candidate-score{position:absolute;top:9px;padding:5px 7px;border-radius:7px;font-size:11px;font-weight:850}.candidate-rank{left:9px;background:#173a26;color:#fff}.candidate-score{right:9px;background:#fff;color:#24653a}.candidate-body{padding:13px;display:flex;flex-direction:column;flex:1}.candidate-common{font-size:16px;font-weight:830;line-height:1.25;letter-spacing:-.4px;margin:0 0 3px}.candidate-scientific{color:#637568;font-style:italic;font-size:12px}.candidate-family{color:#819084;font-size:11px;margin-top:4px}.candidate-description{font-size:11px;color:#7d8b80;line-height:1.4;margin-top:7px}.candidate-source{font-size:10px;color:#8f9b90;margin-top:7px;line-height:1.4}.candidate-select{width:100%;min-height:40px;margin-top:auto;padding:10px 8px;font-size:12px}.candidate-selected-label{display:none;margin-top:7px;color:#2d7143;font-size:11px;font-weight:850}.candidate-card.selected .candidate-selected-label{display:block}.candidate-grid.collapsed>.candidate-card:nth-child(n+4){display:none}.show-more{width:100%;margin-top:12px}
+.fallback-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);margin-top:20px;padding-top:17px}.fallback-actions p{font-size:12px;color:#76887a;margin:0}.fallback-actions .button{font-size:12px;min-height:42px;padding:9px 13px}.fallback-results{padding-top:23px;border-top:1px solid var(--line);margin-top:21px}.fallback-heading{display:flex;align-items:center;gap:8px}.fallback-heading h3{margin:0;font-size:17px}.fallback-badge{font-size:10px;background:#eaf3ff;color:#3b6092;padding:5px 8px;border-radius:999px;font-weight:850}.fallback-info{font-size:12px;color:#67776a;margin:8px 0 13px}.fallback-summary{background:#f3f7fb;color:#425568;font-size:12px;padding:11px;border-radius:10px;margin-bottom:13px}.still-none-area{margin-top:15px}.still-none-button{width:100%}.manual-panel{margin-top:18px;border:1px solid #dae7dd;padding:18px;border-radius:13px;background:#f9fbf9}.manual-title{font-weight:850;font-size:17px}.manual-explanation{font-size:12px;color:#68786b;margin:6px 0 12px}.manual-row{display:flex;gap:10px}.manual-input{flex:1;min-width:0;padding:11px 13px;border:1px solid #ccdacd;border-radius:10px;outline:0}.manual-input:focus{border-color:#3b9960;box-shadow:0 0 0 3px #e7f5eb}.manual-results{margin-top:14px}.manual-result-message{font-size:12px;color:#4c614f;background:#edf5ef;border-radius:10px;padding:13px}.manual-unresolved{padding:15px;border:1px solid #e8d9b2;border-radius:12px;background:#fffaf1}.manual-unresolved-title{font-weight:800}.manual-unresolved-text{font-size:12px;color:#6c654e;margin:6px 0}.manual-actions,.memory-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.manual-actions .button,.memory-actions .button{flex:1 1 170px}
+.traits-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}.trait-card{background:#f8faf8;border:1px solid #e6eee7;border-radius:13px;padding:14px}.trait-name{font-size:12px;color:#687c6d}.trait-value{font-size:24px;font-weight:850;letter-spacing:-.6px;margin-top:5px;line-height:1.3}.trait-source{font-size:10px;color:#8b9a8f;margin-top:7px}.trait-unit{font-size:.58em;font-weight:700;letter-spacing:0;color:#506b58;white-space:nowrap}.trait-original{font-size:10px;color:#667c6d;margin-top:4px;line-height:1.3}.footer-note{font-size:11px;color:#859187;margin-top:13px}
+.personal-memory-card{border:1px solid #b9dbc2;background:#f2faf4;border-radius:15px;padding:19px}.personal-memory-card.possible{border-color:#e9dab3;background:#fffaf0}.personal-memory-card.selected{box-shadow:0 0 0 2px #238448}.personal-memory-header{display:flex;justify-content:space-between;gap:14px}.memory-eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.06em;font-weight:850;color:#367e4f}.memory-name{font-size:21px;letter-spacing:-.4px;margin:3px 0}.memory-scientific{font-style:italic;font-size:12px;color:#617466}.memory-family{font-size:11px;color:#738777}.memory-score{min-width:110px;text-align:center;background:#fff;border-radius:11px;padding:10px}.memory-score-value{font-size:23px;font-weight:850;color:#2b6a41}.memory-score-label{font-size:10px;color:#77887a}.memory-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}.memory-chip{font-size:10px;font-weight:800;border:1px solid #d7e8da;background:#fff;border-radius:20px;padding:5px 8px}.memory-gallery{margin-top:13px}.memory-gallery-title{font-size:11px;font-weight:850;margin-bottom:8px}.memory-thumbnails{display:flex;flex-wrap:wrap;gap:10px}.memory-thumb-wrapper{width:93px}.memory-thumb{width:93px;height:93px;object-fit:cover;border-radius:10px;border:2px solid white}.memory-thumb-label{font-size:10px;color:#849184}.memory-more{display:grid;place-items:center;width:93px;height:93px;border-radius:10px;background:white;color:#57705d;font-size:11px}.memory-note{font-size:11px;color:#78877b;margin-top:12px}
+.confirmation-banner{padding:13px;color:#2f7146;background:#ebf6ed;border-radius:11px;font-size:12px;margin-bottom:12px}.coverage-banner{font-size:12px;color:#6a796d;background:#f4f7f4;padding:11px;border-radius:10px;margin-bottom:13px}.coverage-banner.warning-coverage{background:#fff7e5;color:#795c21}.info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.info-card{border:1px solid #e5ece6;border-radius:12px;padding:12px}.info-label{font-size:11px;color:#798a7d}.info-value{font-size:13px;font-weight:750;margin-top:5px;overflow-wrap:anywhere}.use-box,.description-box,.distribution-box{margin-top:12px;border-radius:11px;background:#f7faf7;padding:13px;color:#506254;font-size:12px;line-height:1.6}.use-box{display:none}.use-title{font-weight:850}.use-description{margin-top:4px}.subsection-title{font-size:15px;margin:20px 0 7px}.distribution-summary{font-weight:800}.distribution-row{margin-top:7px}.distribution-label{font-weight:800}.sources-box{display:none;margin-top:15px;background:#f8faf8;padding:13px;border-radius:12px}.sources-title{font-size:12px;font-weight:850;margin-bottom:8px}.source-chips{display:flex;flex-wrap:wrap;gap:7px}.source-chip{font-size:10px;font-weight:750;color:#55705d;background:#e8f2ea;border-radius:20px;padding:6px 10px}.management-box{font-size:13px;color:#5e6c61;background:#fafbf9;border:1px solid #e1e9e1;padding:16px;border-radius:12px}.management-title{font-size:15px;font-weight:850}.management-list{padding-left:21px}.management-list li{margin:8px 0}.management-note{font-size:11px;color:#8a978a}.ref-detail{display:none;padding:0;overflow:hidden}.ref-detail summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:19px 23px;font-weight:830}.ref-detail summary::-webkit-details-marker{display:none}.ref-detail summary:after{content:"+";font-size:25px;color:#5c7964;font-weight:400}.ref-detail[open] summary:after{content:"−"}.ref-detail .detail-body{padding:0 23px 23px}.ref-detail summary .detail-small{display:block;color:#7a897d;font-size:12px;font-weight:400;margin-top:4px}
+.bottom-note{font-size:11px;color:#91a096;text-align:center;margin-top:15px}
+@media(max-width:840px){.photo-workspace{grid-template-columns:1fr}.preview-image{max-height:520px}.candidate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.traits-grid,.info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.page{padding:16px 13px 68px}.topbar{margin-bottom:22px}.top-note{display:none}.hero h1{font-size:33px;letter-spacing:-1.3px}.hero p{font-size:13px}.steps{gap:6px}.step{padding:9px 7px;gap:6px;font-size:10px}.step-number{width:22px;height:22px}.card{border-radius:17px;padding:17px}.card-head{margin-bottom:15px}.section-title{font-size:20px}.upload-zone{padding:26px 11px}.mode-option{padding:11px 9px}.mode-option strong{font-size:12px}.mode-option span{font-size:10px}.candidate-grid{grid-template-columns:1fr}.candidate-card{display:grid;grid-template-columns:112px minmax(0,1fr);min-height:150px}.candidate-image-wrapper{height:100%;min-height:150px}.candidate-body{padding:11px}.candidate-common{font-size:15px}.candidate-rank,.candidate-score{font-size:9px;padding:3px 5px;top:5px}.candidate-rank{left:5px}.candidate-score{right:5px}.candidate-select{font-size:11px;min-height:38px}.traits-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.trait-value{font-size:19px}.trait-unit{font-size:.56em}.trait-card{padding:11px}.info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.personal-memory-header{flex-direction:column}.memory-score{width:100%}.manual-row{flex-direction:column}.analysis-summary .button{float:none;display:block;margin-top:12px}.fallback-actions .button{width:100%}.ref-detail summary{padding:15px}.ref-detail .detail-body{padding:0 15px 16px}.detected-box{border-width:2px}.detected-box span{padding:2px 4px;font-size:9px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+
+/* 27 Nov: focused mobile result view and clear restart controls */
+.topbar-actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.header-restart{display:none;padding:9px 14px;min-height:38px;font-size:12px;white-space:nowrap}
+#photoCard.compact{padding:13px 16px;margin-bottom:12px}
+#photoCard.compact>.card-head,#photoCard.compact>.upload-zone,#photoCard.compact>.preview-wrapper,#photoCard.compact>#status{display:none!important}
+#reviewPhotoBar{display:none;align-items:center;gap:12px}
+#photoCard.compact #reviewPhotoBar{display:flex}
+.review-thumb{width:62px;height:62px;flex:none;object-fit:cover;border-radius:11px;background:#edf4ee}
+.review-description{flex:1;min-width:0}
+.review-description strong{display:block;font-size:14px}
+.review-description span{font-size:11px;color:#647669}
+.review-actions{display:flex;gap:8px;flex-wrap:wrap}
+.review-actions .button{min-height:39px;padding:8px 12px;font-size:12px}
+#mobileRestartDock{display:none}
+@media(max-width:680px){
+ .header-restart{display:none!important}
+ .topbar .top-pill{display:none}
+ .review-actions{flex-direction:column;align-items:stretch}
+ .review-actions .button{width:100%}
+ #photoCard.compact #reviewPhotoBar{align-items:flex-start}
+ #photoCard.compact .review-thumb{width:60px;height:60px}
+ #mobileRestartDock.visible{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:150;padding:9px 14px calc(9px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid #d8e4db;box-shadow:0 -8px 25px rgba(19,42,27,.10);gap:9px}
+ #mobileRestartDock .button{flex:1;min-height:44px}
+ body:has(#mobileRestartDock.visible) .page{padding-bottom:115px}
+}
+.analysis-summary .button{margin-left:7px;margin-bottom:7px}
+@media(max-width:580px){.analysis-summary .button{width:100%;margin-left:0}.analysis-summary p{clear:both}}
+
+
+/* Clear, honest loading feedback for slow phone photos and model requests. */
+.busy-overlay{position:fixed;inset:0;z-index:600;display:grid;place-items:center;padding:18px;background:rgba(16,35,23,.50);backdrop-filter:blur(3px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .15s,visibility .15s}
+.busy-overlay.visible{opacity:1;visibility:visible;pointer-events:auto}
+.busy-panel{width:min(100%,390px);padding:27px 24px 23px;border-radius:22px;background:#fff;box-shadow:0 20px 80px rgba(2,25,11,.28);text-align:center}
+.busy-mark{display:grid;place-items:center;width:57px;height:57px;margin:0 auto 15px;background:#e7f5ea;border-radius:17px;color:#247243;font-size:26px;font-weight:850}
+.busy-spinner{width:29px;height:29px;border:3px solid #c6e5ce;border-top-color:#21653b;border-radius:50%;animation:spin .8s linear infinite}
+.busy-title{font-size:20px;font-weight:820;letter-spacing:-.5px;color:#173c24;margin:0 0 7px;line-height:1.3}
+.busy-note{font-size:13px;line-height:1.55;color:#67786a;margin:0 0 19px}
+.busy-progress{position:relative;height:7px;border-radius:99px;background:#e5eee7;overflow:hidden;margin-bottom:13px}
+.busy-progress::after{content:"";position:absolute;left:-40%;top:0;height:100%;width:40%;border-radius:99px;background:linear-gradient(90deg,#56ad70,#21653b);animation:progress-slide 1.45s ease-in-out infinite}
+@keyframes progress-slide{0%{transform:translateX(0)}100%{transform:translateX(350%)}}
+.busy-help{font-size:11px;color:#768579;margin:0}
+body.is-working{overflow:hidden}
+.fallback-actions{align-items:flex-start}
+.fallback-actions p{flex:1 1 150px;color:#445c4b!important;font-size:13px!important;line-height:1.45}
+.fallback-actions p strong{display:block;font-size:14px;color:#214c31}
+.fallback-actions p span{display:block;font-size:12px;color:#748477;margin-top:4px}
+@media(max-width:580px){.busy-panel{padding:25px 19px 22px}.busy-title{font-size:19px}.busy-overlay{padding:16px}.fallback-actions>div{width:100%}.fallback-actions>div .button{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){.busy-spinner{animation:spin 1.8s linear infinite}.busy-progress::after{animation:progress-slide 3s linear infinite}}
+
+</style>
+</head>
+<body>
+
+<div id="busyOverlay" class="busy-overlay" aria-hidden="true">
+  <div class="busy-panel" role="status" aria-live="polite" aria-atomic="true">
+    <div class="busy-mark"><span class="busy-spinner" aria-hidden="true"></span></div>
+    <h2 id="busyTitle" class="busy-title">Preparing your photo…</h2>
+    <p id="busyNote" class="busy-note">FieldTrait is working. Please keep this page open.</p>
+    <div class="busy-progress" aria-label="Processing in progress"></div>
+    <p class="busy-help">No action needed — the result will appear here.</p>
+  </div>
+</div>
+<div class="page">
+  <header class="topbar"><div class="brand">Field<span>Trait</span></div><div class="top-note">AI-assisted plant phenotyping</div><div class="topbar-actions"><button id="globalRestart" class="button button-secondary header-restart" type="button">↻ Start new analysis</button><div class="top-pill">Research prototype</div></div></header>
+  <section class="hero"><div class="eyebrow">Explore plants with AI</div><h1>From a plant photo to useful insights.</h1><p>Choose one plant from your photo, explore its predicted traits, and check possible species matches.</p></section>
+  <nav class="steps" aria-label="Analysis progress">
+    <div class="step active" id="stepPhoto"><span class="step-number">1</span> Add photo</div>
+    <div class="step" id="stepSelect"><span class="step-number">2</span> Select plant</div>
+    <div class="step" id="stepResults"><span class="step-number">3</span> Explore results</div>
+  </nav>
+
+  <section class="card" id="photoCard">
+    <div id="reviewPhotoBar" aria-label="Completed plant selection">
+      <img id="reviewThumb" class="review-thumb" alt="Analyzed plant">
+      <div class="review-description"><strong>Plant selected</strong><span id="reviewPhotoName">Ready to explore results</span></div>
+      <div class="review-actions"><button id="editSelectionButton" class="button button-plain" type="button">Change selection</button><button id="compactRestartButton" class="button button-secondary" type="button">↻ Start new</button></div>
+    </div>
+    <div class="card-head"><div><span class="card-tag" id="photoCardTag">Step 1</span><h2 class="section-title" id="photoCardTitle">Choose your plant photo</h2><p class="section-subtitle">One plant or several in the same image. JPG, PNG and WebP supported.</p></div></div>
+    <div class="upload-zone" id="uploadZone">
+      <div class="upload-icon" aria-hidden="true">↥</div>
+      <div class="upload-title">Add a photo to begin</div>
+      <p class="upload-subtitle">Choose a photo from your device, or take one with your phone.</p>
+      <label for="imageInput" class="button button-primary file-button" tabindex="0">Choose photo</label>
+      <input id="imageInput" type="file" accept="image/jpeg,image/png,image/webp">
+      <div class="upload-detail">You can also drag and drop a picture here.</div>
+    </div>
+    <div class="preview-wrapper" id="previewWrapper">
+      <div class="preview-top"><div id="previewName" class="preview-name"></div><button id="changePhotoButton" class="change-photo" type="button">Choose another photo</button></div>
+      <div class="photo-workspace">
+        <div class="photo-column"><div id="imageStage" class="image-stage">
+          <img id="previewImage" class="preview-image" alt="Original plant photograph">
+          <div id="detectedOverlays" class="detected-overlays"></div>
+          <div id="manualLayer" class="manual-layer" aria-label="Drag to select a plant"><div id="manualDraft" class="manual-draft"></div></div>
+        </div><p class="selection-hint" id="imageHint">Your original photo is shown here. Select a plant on the right to begin.</p></div>
+        <div class="workflow-column">
+          <div class="mode-label">What does your photo show?</div>
+          <div class="mode-switch" role="group" aria-label="Photo type">
+            <button id="singleModeButton" class="mode-option active" type="button" aria-pressed="true"><strong>One plant</strong><span>Analyze the whole image</span></button>
+            <button id="multiModeButton" class="mode-option" type="button" aria-pressed="false"><strong>Multiple plants</strong><span>Find and choose one</span></button>
+          </div>
+          <p id="actionHelp" class="action-help">Ready to analyze the plant in this photo.</p>
+          <div class="actions"><button id="analyzeButton" class="button button-primary primary-action" type="button">Analyze plant</button>
+          <button id="detectButton" class="button button-primary primary-action" type="button" style="display:none">Find plants in photo</button>
+          <div class="multi-tools" id="multiTools"><button id="manualButton" class="button button-secondary" type="button">Draw selection</button></div><button id="clearButton" class="button button-plain" type="button">↻ Clear &amp; start over</button></div>
+          <div id="selectionPanel" class="selection-panel"><div id="selectionPanelTitle" class="selection-panel-title"></div><div id="selectionPanelNote" class="selection-panel-note"></div><div id="selectionChoices" class="selection-choices"></div></div>
+          <div id="selectedCropPanel" class="selected-crop-panel"><div class="selected-crop-row"><img id="selectedCropImage" class="selected-crop-image" alt="Selected plant crop"><div class="selected-crop-info"><strong id="selectedCropTitle">Selected plant</strong><span id="selectedCropDetails"></span><button id="restoreFullButton" type="button" class="restore-link">Use whole photo instead</button></div></div></div>
+          <p class="workflow-next" id="workflowNext">The app predicts six functional traits and offers species suggestions.</p>
+        </div>
+      </div>
+    </div>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+  </section>
+
+  <div id="analysisSummary" class="analysis-summary" role="status"><button id="startAgainButton" type="button" class="button button-secondary">↻ Start new analysis</button><button id="changeIdentificationButton" class="button button-plain" type="button" style="display:none">Change identification</button><strong>Analysis complete</strong><p id="analysisSummaryText">Review the results below.</p></div>
+
+  <section id="personalMemoryResults" class="card personal-memory-section"><div class="card-head"><div><span class="card-tag">Personal history</span><h2 class="section-title">Have you seen this plant before?</h2><p class="section-subtitle">Your saved plants are compared by visual similarity. Always verify the match before confirming.</p></div></div><div id="personalMemoryCard"></div></section>
+
+  <section id="speciesResults" class="card results"><div class="card-head"><div><span class="card-tag">Species recognition</span><h2 class="section-title">Does one of these match your plant?</h2><p class="section-subtitle">These are suggestions from FieldTrait’s own 1,000-species model. Tap a matching plant to confirm it, or search more species below.</p></div></div>
+    <div id="predictionSummary" class="prediction-summary"></div><div id="confidenceWarning" class="warning"></div>
+    <div id="candidateGrid" class="candidate-grid collapsed"></div>
+    <button id="showMoreCandidates" type="button" class="button button-secondary show-more" style="display:none">Show all 5 suggestions</button>
+    <div class="fallback-actions"><p><strong>None of these look right?</strong><span id="fallbackModeNote">Try more species with Pl@ntNet, or enter a plant name yourself.</span></p><div style="display:flex;gap:9px;flex-wrap:wrap"><button id="noneMatchButton" class="button button-primary" type="button">No — show more species</button><button id="nameSearchButton" class="button button-plain" type="button">Search by name</button></div></div>
+    <div id="fallbackResults" class="fallback-results"><div class="fallback-heading"><h3>More possible plants</h3><span class="fallback-badge">Pl@ntNet</span></div><p class="fallback-info">The first set did not match your plant. Here are additional suggestions from Pl@ntNet. Compare their images before choosing.</p><div id="fallbackSummary" class="fallback-summary"></div><div id="fallbackGrid" class="candidate-grid"></div><div class="still-none-area"><button id="stillNoneButton" class="button button-secondary still-none-button" type="button">Still no match? Search by name</button></div></div>
+    <div id="manualPanel" class="manual-panel"><div class="manual-title">Find your plant by name</div><p id="manualFallbackNotice" class="manual-result-message" role="status" aria-live="polite" hidden></p><p class="manual-explanation">Search a common or scientific name. If no species can be resolved, you may add a personal label.</p><div class="manual-row"><input id="manualNameInput" class="manual-input" type="text" placeholder="For example, Lucky bamboo"><button id="resolveManualButton" class="button button-primary" type="button">Find species</button></div><div id="manualResults" class="manual-results"></div></div>
+  </section>
+
+  <section id="traitResults" class="card results"><div class="card-head"><div><span class="card-tag">Functional phenotyping</span><h2 class="section-title">Six predicted plant traits</h2><p class="section-subtitle">These values are image-based model estimates, not measurements of the individual plant.</p></div></div><div id="traitsGrid" class="traits-grid"></div><div class="footer-note">Units follow the original TRY trait definitions. Values are model estimates, not direct measurements of this plant. Leaf area refers to one leaf, not the whole plant.</div></section>
+
+  <section id="profileResults" class="card results"><div class="card-head"><div><span class="card-tag">After confirmation</span><h2 class="section-title">Plant information</h2><p class="section-subtitle">Reference information is loaded only after you choose a species.</p></div></div>
+    <div id="confirmationBanner" class="confirmation-banner"></div><div id="coverageBanner" class="coverage-banner"></div><div id="profileGrid" class="info-grid"></div><div id="gardenUse" class="use-box"></div><div id="plantDescription" class="description-box"></div><div id="distributionContainer" style="display:none"><div class="subsection-title">Distribution</div><div id="distributionBox" class="distribution-box"></div></div><div id="sourcesBox" class="sources-box"></div>
+  </section>
+  <details id="growingResults" class="card ref-detail"><summary><span>Preferred growing conditions<span class="detail-small">Light, water, soil and hardiness</span></span></summary><div class="detail-body"><div id="growingGrid" class="info-grid"></div></div></details>
+  <details id="careResults" class="card ref-detail"><summary><span>Growth &amp; care<span class="detail-small">Height, growth and propagation</span></span></summary><div class="detail-body"><div id="careGrid" class="info-grid"></div></div></details>
+  <div id="mobileRestartDock" aria-label="New analysis actions"><button id="mobileRestartButton" class="button button-primary" type="button">↻ Start new analysis</button><button id="mobileEditButton" class="button button-secondary" type="button">Edit</button></div>
+  <div class="bottom-note">FieldTrait · AI-assisted plant phenotyping · Research prototype · API fallback v2</div>
+</div>
+
+<script>
+
+const $=id=>document.getElementById(id);
+const imageInput=$("imageInput"),previewWrapper=$("previewWrapper"),previewImage=$("previewImage"),previewName=$("previewName");
+const analyzeButton=$("analyzeButton"),clearButton=$("clearButton"),statusBox=$("status");
+const personalMemoryResults=$("personalMemoryResults"),personalMemoryCard=$("personalMemoryCard");
+const noneMatchButton=$("noneMatchButton"),fallbackResults=$("fallbackResults"),stillNoneButton=$("stillNoneButton");
+const manualPanel=$("manualPanel"),manualNameInput=$("manualNameInput"),resolveManualButton=$("resolveManualButton"),manualResults=$("manualResults");
+const referenceSections=["profileResults","growingResults","careResults"];
+const detectButton=$("detectButton"),manualButton=$("manualButton"),restoreFullButton=$("restoreFullButton");
+const detectedOverlays=$("detectedOverlays"),manualLayer=$("manualLayer"),manualDraft=$("manualDraft");
+const selectionPanel=$("selectionPanel"),selectionChoices=$("selectionChoices");
+const selectedCropPanel=$("selectedCropPanel"),selectedCropImage=$("selectedCropImage");
+
+// selectedFile is deliberately the currently selected crop, not the original.
+// Every existing workflow (analysis, Pl@ntNet, manual identity, memory) uses it.
+let originalFile=null,selectedFile=null,originalURL=null,cropURL=null;
+let detectionData=null,selectedPlantId=null,manualMode=false,working=false;
+let dragStart=null,dragEnd=null;
+
+const singleModeButton=$("singleModeButton"),multiModeButton=$("multiModeButton");
+const changePhotoButton=$("changePhotoButton"),nameSearchButton=$("nameSearchButton");
+const showMoreCandidates=$("showMoreCandidates"),startAgainButton=$("startAgainButton");
+let photoMode="single";
+let busyTimer=null;
+let busyDepth=0;
+const photoCard=$("photoCard");
+const mobileRestartDock=$("mobileRestartDock");
+
+function showRestartAvailability(){
+ $("globalRestart").style.display=originalFile?"inline-flex":"none";
+}
+function collapseCompletedWorkspace(){
+ if(!originalFile)return;
+ photoCard.classList.add("compact");
+ $("reviewThumb").src=cropURL||originalURL||"";
+ $("reviewPhotoName").textContent=(selectedFile===originalFile?"Whole photo":"Selected plant crop")+" · "+(originalFile.name||"Photo");
+ mobileRestartDock.classList.add("visible");
+ showRestartAvailability();
+}
+function editPlantSelection(){
+ if(working||!originalFile)return;
+ photoCard.classList.remove("compact");
+ mobileRestartDock.classList.remove("visible");
+ hideAllResults();
+ updateModeUI();
+ setStatus("Choose another plant or crop, then analyze again.");
+ photoCard.scrollIntoView({behavior:"smooth",block:"start"});
+}
+function restartFieldTrait(){
+ if(working)return;
+ clearButton.click();
+ photoCard.scrollIntoView({behavior:"smooth",block:"start"});
+}
+["globalRestart","compactRestartButton","mobileRestartButton"].forEach(id=>$(id).addEventListener("click",restartFieldTrait));
+["editSelectionButton","mobileEditButton"].forEach(id=>$(id).addEventListener("click",editPlantSelection));
+function compactSpeciesChoices(name){
+ $("speciesResults").style.display="none";
+ personalMemoryResults.style.display="none";
+ $("changeIdentificationButton").style.display="inline-flex";
+ $("analysisSummaryText").textContent="Confirmed: "+name+". The identification choices are hidden to keep this page focused.";
+}
+$("changeIdentificationButton").addEventListener("click",()=>{
+ if(working)return;
+ hideReferenceSections();
+ $("speciesResults").style.display="block";
+ if(personalMemoryCard.children.length)personalMemoryResults.style.display="block";
+ $("changeIdentificationButton").style.display="none";
+ $("speciesResults").scrollIntoView({behavior:"smooth",block:"start"});
+});
+
+
+function setStep(position){
+ ["stepPhoto","stepSelect","stepResults"].forEach((id,i)=>{
+  $(id).classList.toggle("active",i===position);
+  $(id).classList.toggle("done",i<position);
+ });
+}
+function showAnalysisSummary(message){
+ $("analysisSummaryText").textContent=message;
+ $("analysisSummary").style.display="block";
+ setStep(2);
+ collapseCompletedWorkspace();
+}
+function choosePhotoMode(mode){
+ if(working||!originalFile)return;
+ photoMode=mode;
+ resetSelectionState();
+ hideAllResults();
+ statusBox.style.display="none";
+ updateModeUI();
+}
+function updateModeUI(){
+ const multi=photoMode==="multi";
+ singleModeButton.classList.toggle("active",!multi);
+ multiModeButton.classList.toggle("active",multi);
+ singleModeButton.setAttribute("aria-pressed",String(!multi));
+ multiModeButton.setAttribute("aria-pressed",String(multi));
+ $("multiTools").style.display=multi?"flex":"none";
+ if(!multi){
+  detectButton.style.display="none";
+  analyzeButton.style.display="flex";
+  analyzeButton.textContent="Analyze plant";
+  $("actionHelp").textContent="Ready to analyze the plant in this photo.";
+  $("imageHint").textContent="For best results, make sure the main plant is clearly visible.";
+  setStep(1);
+ }else{
+  const cropSelected=selectedFile && selectedFile!==originalFile;
+  detectButton.style.display=cropSelected?"none":"flex";
+  analyzeButton.style.display=cropSelected?"flex":"none";
+  analyzeButton.textContent="Analyze selected plant";
+  $("actionHelp").textContent=cropSelected?"Your selected plant is ready.":"Detect the plants, then choose the one you want to analyze.";
+  $("imageHint").textContent="Tap a detected frame or use Draw selection to mark your plant.";
+  setStep(1);
+ }
+}
+singleModeButton.addEventListener("click",()=>choosePhotoMode("single"));
+multiModeButton.addEventListener("click",()=>choosePhotoMode("multi"));
+changePhotoButton.addEventListener("click",()=>{if(!working)imageInput.click()});
+startAgainButton.addEventListener("click",restartFieldTrait);
+showMoreCandidates.addEventListener("click",()=>{
+ const grid=$("candidateGrid");
+ const expanded=grid.classList.toggle("collapsed")===false;
+ showMoreCandidates.textContent=expanded?"Show top 3 suggestions":"Show all 5 suggestions";
+});
+nameSearchButton.addEventListener("click",()=>openManualNamePanel());
+function openManualNamePanel(notice=""){
+ clearSelectedCards();hideReferenceSections();
+ // Show the panel before any optional UI operations.
+ $("speciesResults").style.display="block";
+ manualPanel.style.display="block";
+ const message=$("manualFallbackNotice");
+ if(message){message.textContent=notice;message.hidden=!notice;}
+ setStatus(notice||"Enter a plant name to search botanical taxonomy.");
+ manualPanel.scrollIntoView({behavior:"auto",block:"center"});
+ manualNameInput.focus({preventScroll:true});
+}
+let plantnetConfigured=null;
+async function loadCapabilities(){
+ try{
+  const response=await fetch("/capabilities",{cache:"no-store"});
+  if(!response.ok)return;
+  const data=await response.json();
+  if(typeof data.plantnet_configured!=="boolean")return;
+  plantnetConfigured=data.plantnet_configured;
+  noneMatchButton.textContent=plantnetConfigured?"No — show more species":"Search for another species";
+  $("fallbackModeNote").textContent=plantnetConfigured
+   ?"Try more species with Pl@ntNet, or enter a plant name yourself."
+   :"Additional image-based suggestions require a Pl@ntNet API key. You can search by name instead.";
+ }catch(_error){/* Unknown capability: use the regular fallback request. */}
+}
+loadCapabilities();
+const uploadZone=$("uploadZone");
+uploadZone.addEventListener("dragover",event=>{event.preventDefault();uploadZone.classList.add("dragging")});
+uploadZone.addEventListener("dragleave",()=>uploadZone.classList.remove("dragging"));
+uploadZone.addEventListener("drop",event=>{
+ event.preventDefault();uploadZone.classList.remove("dragging");
+ const file=Array.from(event.dataTransfer?.files||[]).find(f=>["image/jpeg","image/png","image/webp"].includes(f.type));
+ if(!file){setStatus("Please upload a JPEG, PNG or WebP image.",true);return}
+ if(working)return;
+ const dt=new DataTransfer();dt.items.add(file);imageInput.files=dt.files;
+ imageInput.dispatchEvent(new Event("change",{bubbles:true}));
+});
+document.querySelector(".file-button").addEventListener("keydown",event=>{
+ if(event.key==="Enter"||event.key===" "){event.preventDefault();imageInput.click()}
+});
+
+
+// A single visible loading state for photos, requests, and saving.
+// Nested operations (e.g., saving followed by reference lookup) stay busy.
+function setWorking(value){
+ busyDepth=Math.max(0,busyDepth+(value?1:-1));
+ working=busyDepth>0;
+ [analyzeButton,detectButton,manualButton,clearButton,restoreFullButton,imageInput,singleModeButton,multiModeButton,changePhotoButton,$("globalRestart"),$("compactRestartButton"),$("mobileRestartButton"),$("mobileEditButton"),$("editSelectionButton"),noneMatchButton,resolveManualButton,nameSearchButton].forEach(el=>{if(el)el.disabled=working});
+ document.querySelectorAll(".detected-box,.selection-choice,.candidate-select").forEach(el=>el.disabled=working);
+ $("busyOverlay").classList.toggle("visible",working);
+ $("busyOverlay").setAttribute("aria-hidden",String(!working));
+ document.body.classList.toggle("is-working",working);
+ if(working && !$("busyTitle").textContent.trim())$("busyTitle").textContent="Working on your photo…";
+}
+function updateBusyText(message){
+ if(!working)return;
+ let title="Working on your plant…";
+ let note="This can take a little while. Please keep this page open.";
+ if(/preparing photo|loading photo/i.test(message)){
+  title="Preparing your photo…";
+  note="Large phone photos can take a few seconds to load. No need to tap again.";
+ }else if(/selected plant crop|plant selection/i.test(message)){
+  title="Preparing your plant…";
+  note="Getting the selected plant ready for analysis.";
+ }else if(/finding individual|detecting plant/i.test(message)){
+  title="Finding plants in your photo…";
+  note="FieldTrait is looking for separate plants. Keep the page open.";
+ }else if(/running FieldTrait analysis|analyzing plant/i.test(message)){
+  title="Analyzing your plant…";
+  note="FieldTrait is processing the image. Your results will appear automatically.";
+ }else if(/searching a broader|fallback/i.test(message)){
+  title="Looking for more species…";
+  note="Checking additional plant matches. Please keep this page open.";
+ }else if(/saving|confirmed plant/i.test(message)){
+  title="Saving your plant…";
+  note="Adding your confirmed photo to personal plant memory.";
+ }else if(/resolving|checking the name/i.test(message)){
+  title="Looking up the plant name…";
+  note="Checking botanical names. This may take a moment.";
+ }else if(/assembling botanical|reference/i.test(message)){
+  title="Loading plant information…";
+  note="Retrieving the available plant reference details.";
+ }
+ $("busyTitle").textContent=title;
+ $("busyNote").textContent=note;
+}
+
+// Prevent silent hangs. The bar is indeterminate: no fake percentage.
+async function apiFetch(url,options={}){
+ const controller=new AbortController();
+ const timeout=setTimeout(()=>controller.abort(),150000);
+ try{
+  return await fetch(url,{...options,signal:controller.signal});
+ }catch(error){
+  if(error.name==="AbortError")throw new Error("This request took too long. Please try again. Your photo is still selected.");
+  if(error instanceof TypeError)throw new Error("Connection interrupted. Check your network and try again. Your photo is still selected.");
+  throw error;
+ }finally{clearTimeout(timeout)}
+}
+
+// Reducing very large phone photos speeds up uploads and helps the live demo.
+// Smaller JPEG/PNG/WebP images are kept unchanged.
+async function preparePhotoForUpload(file){
+ const decoded=await openSourceImage(file);
+ try{
+  const maxSide=Math.max(decoded.width,decoded.height);
+  if(maxSide<=2200 && file.size<=6*1024*1024)return file;
+  const scale=Math.min(1,2048/maxSide);
+  const canvas=document.createElement("canvas");
+  canvas.width=Math.max(1,Math.round(decoded.width*scale));
+  canvas.height=Math.max(1,Math.round(decoded.height*scale));
+  const ctx=canvas.getContext("2d",{alpha:false});
+  if(!ctx)throw new Error("This device could not prepare the photo.");
+  ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);
+  ctx.drawImage(decoded.source,0,0,canvas.width,canvas.height);
+  const blob=await new Promise((resolve,reject)=>canvas.toBlob(
+   value=>value?resolve(value):reject(new Error("Could not prepare JPEG image.")),"image/jpeg",0.88
+  ));
+  const filename=(file.name||"plant").replace(/\.[^.]+$/," ").trim()+"_fieldtrait.jpg";
+  return new File([blob],filename,{type:"image/jpeg",lastModified:file.lastModified||Date.now()});
+ }finally{decoded.close()}
+}
+
+function resetCropURL(){
+ selectedCropImage.removeAttribute("src");
+ if(cropURL){URL.revokeObjectURL(cropURL);cropURL=null}
+}
+
+function resetSelectionState(){
+ selectedFile=originalFile;
+ selectedPlantId=null;
+ detectionData=null;
+ manualMode=false;
+ dragStart=null;
+ dragEnd=null;
+ manualLayer.classList.remove("active");
+ manualDraft.style.display="none";
+ manualButton.textContent="Draw selection";
+ detectedOverlays.innerHTML="";
+ selectionChoices.innerHTML="";
+ selectionPanel.style.display="none";
+ selectedCropPanel.style.display="none";
+ analyzeButton.textContent="Analyze entire image";
+ resetCropURL();
+}
+
+imageInput.addEventListener("change",async()=>{
+ const file=imageInput.files?.[0];
+ if(!file||working)return;
+ if(!["image/jpeg","image/jpg","image/png","image/webp"].includes(file.type)){
+  imageInput.value="";
+  setStatus("Please choose a JPEG, PNG or WebP photo. On iPhone, try sharing your image as JPEG.",true);
+  return;
+ }
+ if(file.size>45*1024*1024){
+  imageInput.value="";
+  setStatus("This photo is too large. Please choose a smaller image (under 45 MB).",true);
+  return;
+ }
+ setWorking(true);
+ setStatus("Preparing photo...");
+ let nextURL=null;
+ try{
+  // Give mobile Safari a paint frame before image decoding begins.
+  await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+  const prepared=await preparePhotoForUpload(file);
+  nextURL=URL.createObjectURL(prepared);
+  previewImage.src=nextURL;
+  if(typeof previewImage.decode==="function")await previewImage.decode();
+  else await new Promise((resolve,reject)=>{
+   if(previewImage.complete&&previewImage.naturalWidth){resolve();return}
+   previewImage.onload=resolve;
+   previewImage.onerror=()=>reject(new Error("Could not show this photo."));
+  });
+  if(!previewImage.naturalWidth)throw new Error("The photo could not be decoded.");
+  if(originalURL)URL.revokeObjectURL(originalURL);
+  originalURL=nextURL;
+  nextURL=null;
+  originalFile=prepared;
+  previewName.textContent=file.name+(prepared!==file?" · Optimized for faster analysis":"");
+  resetSelectionState();
+  photoCard.classList.remove("compact");
+  mobileRestartDock.classList.remove("visible");
+  previewWrapper.style.display="block";
+  uploadZone.style.display="none";
+  $("photoCardTag").textContent="Step 2";
+  $("photoCardTitle").textContent="Choose the plant to analyze";
+  photoMode="single";updateModeUI();
+  hideAllResults();showRestartAvailability();
+  setStatus("Photo ready. Choose One plant or Multiple plants, then continue.");
+ }catch(error){
+  if(nextURL)URL.revokeObjectURL(nextURL);
+  if(originalURL)previewImage.src=originalURL;
+  else previewImage.removeAttribute("src");
+  setStatus("Could not prepare this photo: "+error.message,true);
+ }finally{setWorking(false);imageInput.value=""}
+});
+
+clearButton.addEventListener("click",()=>{
+ if(working)return;
+ photoCard.classList.remove("compact");
+ mobileRestartDock.classList.remove("visible");
+ originalFile=null;
+ resetSelectionState();
+ if(originalURL){URL.revokeObjectURL(originalURL);originalURL=null}
+ imageInput.value="";
+ previewImage.removeAttribute("src");
+ previewWrapper.style.display="none";
+ uploadZone.style.display="block";$("photoCardTag").textContent="Step 1";$("photoCardTitle").textContent="Choose your plant photo";
+ hideAllResults();statusBox.style.display="none";setStep(0);showRestartAvailability();
+});
+
+restoreFullButton.addEventListener("click",()=>{
+ if(working||!originalFile)return;
+ selectedFile=originalFile;
+ selectedPlantId=null;
+ resetCropURL();
+ selectedCropPanel.style.display="none";
+ analyzeButton.textContent="Analyze entire image";
+ document.querySelectorAll(".detected-box,.selection-choice").forEach(el=>el.classList.remove("active"));
+ photoMode="single";updateModeUI();hideAllResults();setStatus("Whole photo selected. Ready to analyze.");
+});
+
+function boxToStyle(normalized){
+ const [x1,y1,x2,y2]=normalized;
+ return {left:(100*x1)+"%",top:(100*y1)+"%",width:(100*(x2-x1))+"%",height:(100*(y2-y1))+"%"};
+}
+
+function updateActiveRegion(){
+ document.querySelectorAll("[data-plant-id]").forEach(el=>{
+  el.classList.toggle("active",String(el.dataset.plantId)===String(selectedPlantId));
+ });
+}
+
+async function openSourceImage(file){
+ if(typeof createImageBitmap==="function"){
+  try{
+   const bitmap=await createImageBitmap(file,{imageOrientation:"from-image"});
+   return {source:bitmap,width:bitmap.width,height:bitmap.height,close:()=>bitmap.close()};
+  }catch(_error){/* fallback for older browsers */}
+ }
+ const url=URL.createObjectURL(file),img=new Image();
+ try{
+  img.src=url;
+  await img.decode();
+  return {source:img,width:img.naturalWidth,height:img.naturalHeight,close:()=>URL.revokeObjectURL(url)};
+ }catch(error){URL.revokeObjectURL(url);throw error}
+}
+
+async function createSelectionFile(boxNormalized,label){
+ if(!originalFile)throw new Error("Select an image first.");
+ const decoded=await openSourceImage(originalFile);
+ try{
+  const [x1,y1,x2,y2]=boxNormalized;
+  const sx=Math.max(0,Math.min(decoded.width-1,Math.floor(x1*decoded.width)));
+  const sy=Math.max(0,Math.min(decoded.height-1,Math.floor(y1*decoded.height)));
+  const ex=Math.min(decoded.width,Math.ceil(x2*decoded.width));
+  const ey=Math.min(decoded.height,Math.ceil(y2*decoded.height));
+  const sw=ex-sx,sh=ey-sy;
+  if(sw<24||sh<24)throw new Error("Selected plant region is too small.");
+  const scale=Math.min(1,2048/Math.max(sw,sh));
+  const canvas=document.createElement("canvas");
+  canvas.width=Math.max(1,Math.round(sw*scale));
+  canvas.height=Math.max(1,Math.round(sh*scale));
+  const ctx=canvas.getContext("2d");
+  if(!ctx)throw new Error("Image cropping is unsupported in this browser.");
+  ctx.drawImage(decoded.source,sx,sy,sw,sh,0,0,canvas.width,canvas.height);
+  const blob=await new Promise((resolve,reject)=>canvas.toBlob(
+   b=>b?resolve(b):reject(new Error("Could not export the selected plant image.")),"image/jpeg",0.92
+  ));
+  const base=(originalFile.name||"plant").replace(/\.[^.]+$/," ").trim().replace(/[^a-z0-9_-]+/gi,"_");
+  return new File([blob],base+"_"+label+".jpg",{type:"image/jpeg"});
+ }finally{decoded.close()}
+}
+
+async function applySelection(boxNormalized,label,plantId,details){
+ if(working)return;
+ setWorking(true);
+ setStatus("Preparing the selected plant crop...");
+ try{
+  const crop=await createSelectionFile(boxNormalized,label);
+  resetCropURL();
+  selectedFile=crop;
+  selectedPlantId=plantId;
+  cropURL=URL.createObjectURL(crop);
+  selectedCropImage.src=cropURL;
+  $("selectedCropTitle").textContent=label.startsWith("manual")?"Manually selected plant":label.replaceAll("_"," ");
+  $("selectedCropDetails").textContent=details+" Only this JPEG crop will be used for analysis, fallback identification and memory confirmation.";
+  selectedCropPanel.style.display="block";
+  analyzeButton.textContent="Analyze selected plant";
+  updateModeUI();setStep(1);
+  updateActiveRegion();
+  hideAllResults();
+  setStatus("Plant selected. Click Analyze selected plant to continue.");
+ }catch(error){setStatus("Plant selection failed: "+error.message,true)}
+ finally{setWorking(false)}
+}
+
+function renderDetectedRegions(data){
+ detectionData=data;
+ detectedOverlays.innerHTML="";
+ selectionChoices.innerHTML="";
+ const regions=Array.isArray(data.regions)?data.regions:[];
+ $("selectionPanelTitle").textContent=regions.length
+  ?regions.length+" candidate plant region"+(regions.length===1?"":"s")+" found"
+  :"No individual plants detected";
+ $("selectionPanelNote").textContent=regions.length
+  ?"Tap a green frame or the corresponding button below. These are detector proposals, not verified individual plants."
+  :"Use Draw selection to mark the plant you want to analyze.";
+ for(const region of regions){
+  const normalized=region.box_normalized;
+  const score=Math.round(100*region.confidence);
+  const overlay=document.createElement("button");
+  overlay.type="button";
+  overlay.className="detected-box";
+  overlay.dataset.plantId=region.id;
+  overlay.setAttribute("aria-label",region.label+", detector score "+score+" percent");
+  Object.assign(overlay.style,boxToStyle(normalized));
+  const caption=document.createElement("span");
+  caption.textContent=region.label+" "+score+"%";
+  overlay.appendChild(caption);
+  const choice=document.createElement("button");
+  choice.type="button";
+  choice.className="selection-choice";
+  choice.dataset.plantId=region.id;
+  choice.textContent=region.label+" · "+score+"%";
+  const pick=()=>{
+   const crop=region.crop_xyxy;
+   const normalizedCrop=crop.map((v,i)=>v/(i%2===0?data.image_width:data.image_height));
+   applySelection(normalizedCrop,"plant_"+region.id,region.id,"Automatic detection: "+region.label+" (score "+score+"%).");
+  };
+  overlay.addEventListener("click",pick);
+  choice.addEventListener("click",pick);
+  detectedOverlays.appendChild(overlay);
+  selectionChoices.appendChild(choice);
+ }
+ selectionPanel.style.display="block";setStep(1);
+ updateActiveRegion();
+}
+
+detectButton.addEventListener("click",async()=>{
+ if(!originalFile||working)return;
+ if(manualMode)toggleManualMode(false);
+ setWorking(true);
+ setStatus("Finding individual plants in the original photo...");
+ try{
+  const fd=new FormData();fd.append("file",originalFile);
+  const response=await apiFetch("/memory/detect-plants",{method:"POST",body:fd});
+  const data=await readResponse(response,"Automatic plant detection failed.");
+  renderDetectedRegions(data);
+  setStatus(data.region_count
+   ?"Found "+data.region_count+" candidate plant regions. Tap a frame to select one."
+   :"No plant regions detected. Select a plant manually or analyze the entire photo.");
+ }catch(error){setStatus("Detection error: "+error.message,true)}
+ finally{setWorking(false)}
+});
+
+function toggleManualMode(enabled){
+ manualMode=enabled;
+ manualLayer.classList.toggle("active",enabled);
+ manualButton.textContent=enabled?"Cancel drawing":"Draw selection";
+ manualDraft.style.display="none";
+ dragStart=null;dragEnd=null;
+ if(enabled){
+  setStatus("Drag a rectangle around one plant. On a phone, drag your finger across the image.");
+  $("imageStage").scrollIntoView({behavior:"auto",block:"center"});
+ }
+}
+
+manualButton.addEventListener("click",()=>{
+ if(!originalFile||working)return;
+ toggleManualMode(!manualMode);
+});
+
+function eventPosition(event){
+ const rect=manualLayer.getBoundingClientRect();
+ return {
+  x:Math.min(1,Math.max(0,(event.clientX-rect.left)/rect.width)),
+  y:Math.min(1,Math.max(0,(event.clientY-rect.top)/rect.height))
+ };
+}
+
+function showManualDraft(a,b){
+ const x1=Math.min(a.x,b.x),x2=Math.max(a.x,b.x);
+ const y1=Math.min(a.y,b.y),y2=Math.max(a.y,b.y);
+ Object.assign(manualDraft.style,boxToStyle([x1,y1,x2,y2]));
+ manualDraft.style.display="block";
+}
+
+manualLayer.addEventListener("pointerdown",event=>{
+ if(!manualMode||working)return;
+ event.preventDefault();
+ dragStart=eventPosition(event);dragEnd=dragStart;
+ manualLayer.setPointerCapture(event.pointerId);
+ showManualDraft(dragStart,dragEnd);
+});
+
+manualLayer.addEventListener("pointermove",event=>{
+ if(!dragStart||!manualMode)return;
+ dragEnd=eventPosition(event);
+ showManualDraft(dragStart,dragEnd);
+});
+
+manualLayer.addEventListener("pointerup",event=>{
+ if(!dragStart||!manualMode)return;
+ const a=dragStart,b=eventPosition(event);
+ const box=[Math.min(a.x,b.x),Math.min(a.y,b.y),Math.max(a.x,b.x),Math.max(a.y,b.y)];
+ toggleManualMode(false);
+ if((box[2]-box[0])*previewImage.naturalWidth<30||(box[3]-box[1])*previewImage.naturalHeight<30){
+  setStatus("Selection too small. Try dragging a larger rectangle.",true);return;
+ }
+ applySelection(box,"manual_plant","manual","Manually selected area.");
+});
+
+manualLayer.addEventListener("pointercancel",()=>toggleManualMode(false));
+
+analyzeButton.addEventListener("click",async()=>{
+ if(!selectedFile||working)return;
+ setWorking(true);hideAllResults();setStep(1);setStatus("Running FieldTrait analysis on "+(selectedFile===originalFile?"the full photo":"the selected plant")+"...");
+ const fd=new FormData();fd.append("file",selectedFile);
+ try{
+  const response=await apiFetch("/analyze",{method:"POST",body:fd});
+  const data=await readResponse(response,"Analysis failed.");
+  renderPersonalMemory(data.personal_memory);
+  renderPrimaryCandidates(data.species);
+  renderTraits(data.traits);
+  $("speciesResults").style.display="block";$("traitResults").style.display="block";
+  showAnalysisSummary(selectedFile===originalFile?"Results for the whole photo.":"Results for your selected plant crop.");
+  $("analysisSummary").scrollIntoView({behavior:"smooth",block:"start"});
+  const memory=data.personal_memory;
+  if(memory&&(memory.match_level==="strong"||memory.match_level==="possible")){
+   setStatus("Analysis complete. Personal memory found a visual match. Compare it with your previously confirmed photos.");
+  }else setStatus("AI analysis complete. Compare the possible species matches below.");
+ }catch(error){setStatus("Error: "+error.message,true)}
+ finally{setWorking(false)}
+});
+
+function renderPersonalMemory(memoryData){
+ personalMemoryResults.style.display="none"; personalMemoryCard.innerHTML="";
+ if(!memoryData||!memoryData.top_match||!["strong","possible"].includes(memoryData.match_level))return;
+ const match=memoryData.top_match,isStrong=memoryData.match_level==="strong";
+ const commonName=match.common_name||match.scientific_name||"Previously confirmed plant";
+ const scientificName=match.scientific_name||"",family=match.family||"",similarity=Number(match.similarity||0);
+ const observationCount=Number(match.observation_count||match.confirmed_image_count||0);
+ const images=Array.isArray(match.confirmed_images)?match.confirmed_images:[];
+ const remaining=Number(match.remaining_image_count||0);
+
+ let gallery="";
+ if(images.length){
+  const thumbs=images.map((img,i)=>`
+   <div class="memory-thumb-wrapper">
+    <img class="memory-thumb" src="${escapeHTML(img.image_url)}" alt="Previously confirmed ${escapeHTML(commonName)}" loading="lazy">
+    <div class="memory-thumb-label">Confirmed photo ${i+1}</div>
+   </div>`).join("")+(remaining>0?`<div class="memory-more">+${remaining} more</div>`:"");
+  gallery=`<div class="memory-gallery"><div class="memory-gallery-title">Previously confirmed photos</div><div class="memory-thumbnails">${thumbs}</div></div>`;
+ }
+
+ personalMemoryCard.innerHTML=`
+ <div id="personalMemoryMatchCard" class="personal-memory-card ${isStrong?"":"possible"}">
+  <div class="personal-memory-header">
+   <div>
+    <div class="memory-eyebrow">${isStrong?"Seen before?":"Possible previous match"}</div>
+    <h3 class="memory-name">${escapeHTML(commonName)}</h3>
+    <div class="memory-scientific">${escapeHTML(scientificName)}</div>
+    ${family?`<div class="memory-family">${escapeHTML(family)}</div>`:""}
+   </div>
+   <div class="memory-score"><div class="memory-score-value">${(similarity*100).toFixed(1)}%</div><div class="memory-score-label">visual similarity</div></div>
+  </div>
+  <div class="memory-meta">
+   <span class="memory-chip">${observationCount} confirmed ${observationCount===1?"photo":"photos"}</span>
+   <span class="memory-chip">Personal visual prototype</span>
+   ${match.personal_only?`<span class="memory-chip">Personal label</span>`:""}
+  </div>
+  ${gallery}
+  <div class="memory-note">This similarity is calculated against your previously confirmed plant history. It is not a probability from the scientific species classifier. Compare the stored images before confirming the match.</div>
+  <div class="memory-actions">
+   <button id="confirmPersonalMemoryButton" class="button button-primary">Yes, this is my plant</button>
+   <button id="compareCandidatesButton" class="button button-secondary">No, compare other candidates</button>
+  </div>
+ </div>`;
+ personalMemoryResults.style.display="block";
+
+ $("confirmPersonalMemoryButton").addEventListener("click",async()=>confirmPersonalMemoryMatch(match,$("personalMemoryMatchCard")));
+ $("compareCandidatesButton").addEventListener("click",()=>$("speciesResults").scrollIntoView({behavior:"smooth",block:"start"}));
+}
+
+async function confirmPersonalMemoryMatch(match,selectedCard){
+ if(!selectedFile||working)return;
+ setWorking(true);
+ const button=$("confirmPersonalMemoryButton"); button.disabled=true; setStatus("Saving this photo to your personal plant memory...");
+ try{
+  let response;
+
+  if(match.personal_only){
+   const fd=new FormData();
+   fd.append("file",selectedFile);
+   fd.append("entered_name",match.common_name||match.scientific_name||"Personal plant");
+   fd.append("notes","User confirmed an existing personal-only visual memory match. Similarity: "+Number(match.similarity||0).toFixed(4));
+   response=await apiFetch("/memory/create-personal-species",{method:"POST",body:fd});
+  }else{
+   const fd=buildCanonicalMemoryForm(match,"personal_visual_memory_confirmation","FieldTrait personal visual memory",
+    "User confirmed personal visual memory match. Similarity: "+Number(match.similarity||0).toFixed(4));
+   response=await apiFetch("/memory/confirm-species-observation",{method:"POST",body:fd});
+  }
+
+  const result=await readResponse(response,"Could not save observation.");
+  const memoryMessage=result.duplicate
+   ?"This photo was already stored, so no duplicate was added."
+   :`Photo added to personal memory.${result.observation_count?` ${result.observation_count} confirmed photos are now stored.`:""}`;
+
+  clearSelectedCards();
+  if(selectedCard)selectedCard.classList.add("selected");
+
+  if(match.personal_only){
+   hideReferenceSections();
+   showAnalysisSummary("Personal plant confirmed.");
+   compactSpeciesChoices(match.common_name||match.scientific_name||"Personal plant");
+   setStatus("Personal plant confirmed. "+memoryMessage);
+  }else{
+   await confirmSpecies(match.scientific_name,"Personal visual memory",selectedCard);
+   setStatus("Plant confirmed. "+memoryMessage);
+  }
+ }catch(error){setStatus("Personal memory error: "+error.message,true)}
+ finally{setWorking(false);button.disabled=false}
+}
+
+function renderPrimaryCandidates(speciesData){
+ hideReferenceSections(); fallbackResults.style.display="none"; manualPanel.style.display="none";
+ if(!speciesData||!speciesData.top_prediction)return;
+ const top=speciesData.top_prediction;
+ $("predictionSummary").innerHTML=`<strong>AI top prediction:</strong> <em>${escapeHTML(top.species)}</em> · ${(top.confidence*100).toFixed(1)}%`;
+ const warning=$("confidenceWarning");
+ if(speciesData.confidence_level==="low"){
+  warning.textContent="The model is not confident in the identification. Do not assume the first result is correct. Use the reference images below to compare candidates.";
+  warning.style.display="block";
+ }else warning.style.display="none";
+
+ const grid=$("candidateGrid"); grid.innerHTML="";grid.classList.add("collapsed");showMoreCandidates.textContent="Show all 5 suggestions";showMoreCandidates.style.display=(speciesData.top5||[]).length>3?"flex":"none";
+ (speciesData.top5||[]).forEach(c=>{
+  const ref=c.candidate_reference||{};
+  grid.appendChild(createCandidateCard({
+   rank:c.rank,score:c.confidence,commonName:ref.common_name||"Common name unavailable",
+   scientificName:c.species,family:c.family,genus:c.genus,gbifKey:ref.gbif_key,
+   description:ref.wikipedia_description||"",imageURL:ref.image_url,
+   sourceText:"Reference image: "+(ref.image_source||"Unavailable"),selectionSource:"FieldTrait model"
+  }));
+ });
+}
+
+noneMatchButton.addEventListener("click",async()=>{
+ if(!selectedFile||working)return;
+ if(plantnetConfigured===false){
+  fallbackResults.style.display="none";manualResults.innerHTML="";
+  openManualNamePanel("Pl@ntNet is not configured. Search for another species by name below.");
+  return;
+ }
+ setWorking(true);
+ clearSelectedCards(); hideReferenceSections(); manualPanel.style.display="none"; manualResults.innerHTML="";
+ fallbackResults.style.display="none";
+ noneMatchButton.disabled=true; setStatus("Searching a broader plant database with Pl@ntNet...");
+ let manualNotice="";
+ try{
+  const fd=new FormData(); fd.append("file",selectedFile);
+  const response=await apiFetch("/identify-fallback",{method:"POST",body:fd});
+  if(!response.ok){
+   manualNotice=response.status===400
+    ?"Pl@ntNet could not process this photo. Try a JPEG or PNG image, or search by name below."
+    :"Pl@ntNet is not configured or is temporarily unavailable. You can still search for a plant by name below.";
+  }else{
+   const data=await readResponse(response,"Fallback identification failed.");
+   if(!data||!Array.isArray(data.candidates)||!data.candidates.length){
+    manualNotice="Pl@ntNet returned no additional matches. Search by name below.";
+   }else{
+    renderPlantNetCandidates(data); fallbackResults.style.display="block";
+    setStatus("Broader identification complete. Compare the new candidates below.");
+    fallbackResults.scrollIntoView({behavior:"smooth",block:"start"});
+   }
+  }
+ }catch(error){
+  // Avoid displaying raw external errors or request details.
+  manualNotice="More species could not be loaded. You can still search by name below, or try again later.";
+ }finally{setWorking(false);noneMatchButton.disabled=false}
+ if(manualNotice)openManualNamePanel(manualNotice);
+});
+
+function renderPlantNetCandidates(data){
+ $("fallbackSummary").innerHTML=`<strong>Pl@ntNet best match:</strong> ${escapeHTML(data.best_match||"Not available")}
+ <br><span style="color:#718077;font-size:11px">Model version: ${escapeHTML(data.model_version||"unknown")}</span>`;
+ const grid=$("fallbackGrid");grid.innerHTML="";
+ (data.candidates||[]).forEach(c=>{
+  const image=c.reference_image||{},other=(c.common_names||[]).slice(1,4);
+  grid.appendChild(createCandidateCard({
+   rank:c.rank,score:c.score,commonName:c.primary_common_name||"Common name unavailable",
+   scientificName:c.scientific_name,family:c.family,genus:c.genus,
+   description:other.length?"Also known as: "+other.join(", "):"",imageURL:image.url,
+   sourceText:image.citation?"Reference image: "+image.citation:"Reference image: Pl@ntNet",
+   selectionSource:"Pl@ntNet fallback"
+  }));
+ });
+}
+
+stillNoneButton.addEventListener("click",()=>openManualNamePanel());
+
+manualNameInput.addEventListener("keydown",event=>{if(event.key==="Enter"){event.preventDefault();resolveManualIdentity()}});
+resolveManualButton.addEventListener("click",resolveManualIdentity);
+
+async function resolveManualIdentity(){
+ if(working)return;
+ const query=manualNameInput.value.trim();
+ if(!query){setStatus("Please enter a common or scientific plant name.",true);return}
+ setWorking(true);
+ resolveManualButton.disabled=true;manualResults.innerHTML=`<div class="manual-result-message">Checking the name against the taxonomic resolver...</div>`;
+ setStatus(`Resolving "${query}"...`);
+ try{
+  const response=await apiFetch("/resolve-identity?query="+encodeURIComponent(query));
+  const data=await readResponse(response,"Could not resolve plant name.");
+  renderManualResolution(data,query);
+ }catch(error){
+  manualResults.innerHTML="";setStatus("Manual identification error: "+error.message,true);
+ }finally{setWorking(false);resolveManualButton.disabled=false}
+}
+
+function renderManualResolution(data,query){
+ const rawCandidates=Array.isArray(data.candidates)?data.candidates:(data.candidate?[data.candidate]:[]);
+ const candidates=rawCandidates.map(c=>normalizeResolvedCandidate(c,query)).filter(c=>c.scientificName);
+ const unresolved=data.status==="unresolved"||data.next_action==="allow_personal_species_creation"||candidates.length===0;
+
+ if(unresolved){
+  manualResults.innerHTML=`
+   <div class="manual-unresolved">
+    <div class="manual-unresolved-title">No existing species could be confirmed</div>
+    <div class="manual-unresolved-text">
+     FieldTrait could not reliably connect <strong>${escapeHTML(query)}</strong> to an existing taxonomic species.
+     You can still store the current plant under this personal name. It will receive its own visual prototype and can be recognized from your personal history later.
+    </div>
+    <div class="manual-actions">
+     <button id="savePersonalSpeciesButton" class="button button-primary">Save as my personal plant</button>
+     <button id="editManualNameButton" class="button button-secondary">Change name</button>
+    </div>
+   </div>`;
+  $("savePersonalSpeciesButton").addEventListener("click",()=>saveUnresolvedPersonalSpecies(query));
+  $("editManualNameButton").addEventListener("click",()=>{manualNameInput.focus();manualNameInput.select()});
+  setStatus("No taxonomic match was confirmed. You can save this plant as a personal entry.");
+  return;
+ }
+
+ const heading=candidates.length===1
+  ?"One taxonomic match was found. Confirm it only if it matches your plant."
+  :"Several possible taxonomic matches were found. Choose the one that matches your plant.";
+ const grid=document.createElement("div");grid.className="candidate-grid";
+ candidates.forEach((candidate,index)=>{
+  grid.appendChild(createCandidateCard({
+   rank:index+1,score:null,commonName:candidate.commonName||query,scientificName:candidate.scientificName,
+   family:candidate.family,genus:candidate.genus,gbifKey:candidate.gbifKey,taxonomicStatus:candidate.taxonomicStatus,
+   description:candidate.description||"",imageURL:candidate.imageURL,
+   sourceText:"Taxonomic resolution: GBIF"+(candidate.imageURL?" · Reference image: Wikipedia/Wikimedia":""),
+   selectionSource:"Manual taxonomic resolution",manualResolved:true
+  }));
+ });
+ manualResults.innerHTML=`<div class="manual-result-message">${escapeHTML(heading)}</div>`;
+ manualResults.appendChild(grid);setStatus("Taxonomic name resolution complete. Compare the candidate"+(candidates.length===1?"":"s")+" below.");
+}
+
+function normalizeResolvedCandidate(candidate,query){
+ const ref=candidate.candidate_reference||candidate.reference||candidate.enriched_reference||{};
+ return {
+  scientificName:candidate.accepted_scientific_name||candidate.scientific_name||candidate.canonical_name||candidate.accepted_name||ref.scientific_name||ref.canonical_scientific_name||"",
+  commonName:ref.common_name||candidate.common_name||candidate.vernacular_name||candidate.display_name||query,
+  family:ref.family||candidate.family||"",
+  genus:ref.genus||candidate.genus||"",
+  gbifKey:candidate.gbif_key??candidate.key??candidate.usage_key??ref.gbif_key??null,
+  taxonomicStatus:candidate.taxonomic_status||candidate.status||candidate.gbif_status||"",
+  imageURL:ref.image_url||candidate.image_url||"",
+  description:ref.wikipedia_description||candidate.description||""
+ };
+}
+
+async function saveUnresolvedPersonalSpecies(enteredName){
+ if(!selectedFile||working)return;
+ setWorking(true);
+ const button=$("savePersonalSpeciesButton");if(button)button.disabled=true;
+ setStatus(`Saving "${enteredName}" to your personal plant memory...`);
+ const fd=new FormData();fd.append("file",selectedFile);fd.append("entered_name",enteredName);
+ fd.append("notes","Created by user after automatic and taxonomic identification were not confirmed.");
+ try{
+  const response=await apiFetch("/memory/create-personal-species",{method:"POST",body:fd});
+  const result=await readResponse(response,"Could not create personal plant.");
+  manualResults.innerHTML=`
+   <div class="manual-result-message">
+    <strong>${escapeHTML(enteredName)}</strong> was saved to your personal plant memory.
+    FieldTrait can now build a user-specific visual prototype from confirmed photos of this plant.
+   </div>`;
+  setStatus(result.duplicate
+   ?`"${enteredName}" was already represented by this exact photo, so no duplicate was added.`
+   :`"${enteredName}" was saved as a personal plant.`);
+ }catch(error){setStatus("Personal plant error: "+error.message,true)}
+ finally{setWorking(false);if(button)button.disabled=false}
+}
+
+function createCandidateCard(candidate){
+ const card=document.createElement("div");card.className="candidate-card";card.dataset.species=candidate.scientificName;
+ const imageHTML=candidate.imageURL
+  ?`<img class="candidate-image" src="${escapeHTML(candidate.imageURL)}" alt="${escapeHTML(candidate.scientificName)}" loading="lazy">`
+  :`<div class="candidate-placeholder">No reference image available</div>`;
+ const scoreHTML=Number.isFinite(Number(candidate.score))&&candidate.score!==null
+  ?`<div class="candidate-score">${(Number(candidate.score)*100).toFixed(1)}%</div>`:"";
+ card.innerHTML=`
+ <div class="candidate-image-wrapper">${imageHTML}<div class="candidate-rank">${candidate.manualResolved?"Taxonomic match":"Candidate "+candidate.rank}</div>${scoreHTML}</div>
+ <div class="candidate-body">
+  <div class="candidate-common">${escapeHTML(candidate.commonName||"Common name unavailable")}</div>
+  <div class="candidate-scientific">${escapeHTML(candidate.scientificName)}</div>
+  ${candidate.family?`<div class="candidate-family">${escapeHTML(candidate.family)}</div>`:""}
+  ${candidate.description?`<div class="candidate-description">${escapeHTML(candidate.description)}</div>`:""}
+  <div class="candidate-source">${escapeHTML(candidate.sourceText||"")}</div>
+  <button class="button button-primary candidate-select">${candidate.manualResolved?"Confirm and save":"View plant profile"}</button>
+  <div class="candidate-selected-label">✓ Confirmed by user</div>
+ </div>`;
+
+ card.querySelector(".candidate-select").addEventListener("click",async()=>{
+  if(working)return;
+  try{
+   if(candidate.manualResolved)await confirmManualResolvedCandidate(candidate,card);
+   else await confirmSpecies(candidate.scientificName,candidate.selectionSource,card);
+  }catch(_error){/* confirmSpecies has already shown the message */}
+ });
+ return card;
+}
+
+async function confirmManualResolvedCandidate(candidate,card){
+ if(!selectedFile||working)return;
+ setWorking(true);
+ const button=card.querySelector(".candidate-select");button.disabled=true;
+ setStatus("Saving the confirmed plant to personal memory...");
+ try{
+  const fd=buildCanonicalMemoryForm(candidate,"manual_identity_resolution","GBIF manual identity resolution",
+   "User manually entered a plant name and confirmed the resolved taxonomic species.");
+  const response=await apiFetch("/memory/confirm-species-observation",{method:"POST",body:fd});
+  const memory=await readResponse(response,"Could not save confirmed plant.");
+  await confirmSpecies(candidate.scientificName,"Manual taxonomic resolution",card);
+  setStatus(memory.duplicate
+   ?`Plant confirmed as ${candidate.scientificName}. This exact photo was already stored.`
+   :`Plant confirmed as ${candidate.scientificName} and added to personal memory.`);
+ }catch(error){setStatus("Manual confirmation error: "+error.message,true)}
+ finally{setWorking(false);button.disabled=false}
+}
+
+function buildCanonicalMemoryForm(candidate,route,sourceModel,notes){
+ const fd=new FormData();fd.append("file",selectedFile);fd.append("scientific_name",candidate.scientific_name||candidate.scientificName);
+ const common=candidate.common_name||candidate.commonName,family=candidate.family,genus=candidate.genus;
+ const key=candidate.gbif_key??candidate.gbifKey,status=candidate.taxonomic_status||candidate.taxonomicStatus;
+ if(common)fd.append("common_name",common);if(family)fd.append("family",family);if(genus)fd.append("genus",genus);
+ if(key!==null&&key!==undefined&&key!=="")fd.append("gbif_key",key);if(status)fd.append("taxonomic_status",status);
+ fd.append("confirmation_route",route);fd.append("source_model",sourceModel);if(notes)fd.append("notes",notes);return fd;
+}
+
+async function confirmSpecies(scientificName,selectionSource,selectedCard){
+ setWorking(true);
+ clearSelectedCards();if(selectedCard)selectedCard.classList.add("selected");hideReferenceSections();
+ setStatus("Assembling botanical information for "+scientificName+"...");
+ try{
+  const response=await apiFetch("/reference?scientific_name="+encodeURIComponent(scientificName));
+  const data=await readResponse(response,"Reference lookup failed.");
+  if(!data.plant_reference||!data.plant_reference.available){
+   setStatus("Species confirmed, but detailed botanical reference information is unavailable.");return;
+  }
+  renderPlantReference(data.plant_reference,scientificName,data,selectionSource);
+  showAnalysisSummary("Plant profile loaded: "+scientificName+". Explore the details below.");
+  compactSpeciesChoices(scientificName);
+  setStatus("Species confirmed: "+scientificName);
+  $("profileResults").scrollIntoView({behavior:"smooth",block:"start"});
+ }catch(error){hideReferenceSections();setStatus("Reference error: "+error.message,true);throw error}
+ finally{setWorking(false)}
+}
+
+function renderPlantReference(reference,confirmedSpecies,responseMeta,selectionSource){
+ const identity=reference.identity||{},growing=reference.growing_conditions||{},care=reference.growth_and_care||{};
+ const ecology=reference.ecology||{},garden=reference.garden_use||{};
+ const distribution=reference.distribution||{},provenance=reference.provenance||{};
+
+ $("confirmationBanner").innerHTML=`<strong>Selected species:</strong> <em>${escapeHTML(confirmedSpecies)}</em><br>Identification route: ${escapeHTML(selectionSource||"User confirmation")}`;
+ const coverage=$("coverageBanner"),referenceStatus=responseMeta.reference_status||reference.reference_level||"unknown";
+ if(["basic","supplementary","temporary_fallback"].includes(referenceStatus)){
+  coverage.className="coverage-banner warning-coverage";coverage.textContent="Reference coverage is incomplete. Only information supported by the available sources is shown.";
+ }else{
+  coverage.className="coverage-banner";coverage.textContent=responseMeta.reference_cache
+   ?"Detailed reference information loaded from the local FieldTrait cache."
+   :"Detailed reference information assembled from multiple botanical sources.";
+ }
+
+ renderInfoGrid("profileGrid",[
+  ["Common name",identity.common_name],["Scientific name",identity.scientific_name],["Plant type",identity.type],["Life cycle",identity.cycle],
+  ["Family",identity.family],["Genus",identity.genus],["Origin",joinValue(identity.origin)],["Taxonomic status",identity.taxonomic_status],
+  ["Invasive",yesNo(ecology.invasive)],["Indoor plant",yesNo(growing.indoor)],["Toxic to humans",yesNo(ecology.poisonous_to_humans)],
+  ["Toxic to pets",yesNo(ecology.poisonous_to_pets)],["Edible",yesNo(ecology.edible)]
+ ]);
+
+ const gardenUse=$("gardenUse");
+ if(garden.label||garden.explanation){
+  gardenUse.innerHTML=`<div class="use-title">${escapeHTML(safeValue(garden.label))}</div><div class="use-description">${escapeHTML(safeValue(garden.explanation))}</div>`;
+  gardenUse.style.display="block";
+ }else gardenUse.style.display="none";
+
+ const description=$("plantDescription");
+ if(reference.description){description.textContent=reference.description;description.style.display="block"}else description.style.display="none";
+
+ let hardiness=null;
+ if(growing.hardiness&&(growing.hardiness.min!==null||growing.hardiness.max!==null))
+  hardiness=safeValue(growing.hardiness.min)+" to "+safeValue(growing.hardiness.max);
+ let wateringFrequency=null;
+ if(growing.watering_benchmark&&growing.watering_benchmark.value){
+  const cleaned=String(growing.watering_benchmark.value).replaceAll('"',"");
+  wateringFrequency="about every "+cleaned+" "+(growing.watering_benchmark.unit||"days");
+ }
+ let soilPH=null;
+ if(growing.soil_ph&&(growing.soil_ph.min!==null||growing.soil_ph.max!==null))
+  soilPH=safeValue(growing.soil_ph.min)+" – "+safeValue(growing.soil_ph.max);
+
+ renderInfoGrid("growingGrid",[
+  ["Sunlight",joinValue(growing.sunlight)],["Watering",growing.watering],["Watering benchmark",wateringFrequency],
+  ["Soil",joinValue(growing.soil)],["Preferred soil pH",soilPH],["USDA hardiness zones",hardiness],["Drought tolerant",yesNo(growing.drought_tolerant)]
+ ]);
+
+ renderInfoGrid("careGrid",[
+  ["Typical size",care.size],["Average height",formatCentimeters(care.average_height_cm)],["Maximum height",formatCentimeters(care.maximum_height_cm)],
+  ["Growth rate",care.growth_rate],["Maintenance",care.maintenance],["Care level",care.care_level],["Growth habit",care.growth_habit],
+  ["Biological type",care.biological_type],["Bloom period",formatMonths(care.bloom_months)],["Pruning months",joinValue(care.pruning_month)],
+  ["Propagation",joinValue(care.propagation)]
+ ]);
+
+ renderDistribution(distribution);renderSources(provenance);
+
+ referenceSections.forEach(id=>$(id).style.display="block");
+}
+
+
+function renderDistribution(distribution){
+ const container=$("distributionContainer"),box=$("distributionBox");
+ const nativeRegions=distribution.native||[],introduced=distribution.introduced||[],summary=distribution.observation_summary;
+ if(!nativeRegions.length&&!introduced.length&&!summary){container.style.display="none";return}
+ const preview=nativeRegions.slice(0,10);let nativeText=preview.join(", ");
+ if(nativeRegions.length>preview.length)nativeText+=` and ${nativeRegions.length-preview.length} more`;
+ box.innerHTML=`
+ ${summary?`<div class="distribution-summary">${escapeHTML(summary)}</div>`:""}
+ <div class="distribution-row"><span class="distribution-label">Native:</span> ${escapeHTML(nativeText||"Not available")}</div>
+ <div class="distribution-row"><span class="distribution-label">Introduced:</span> ${escapeHTML(introduced.length?introduced.join(", "):"None listed")}</div>`;
+ container.style.display="block";
+}
+
+function renderSources(provenance){
+ const box=$("sourcesBox"),chips=[];
+ if(provenance.canonical_taxonomy)chips.push("Taxonomy: "+provenance.canonical_taxonomy);
+ if(provenance.perenual)chips.push("Care data: Perenual");
+ if(provenance.trefle)chips.push("Ecology & distribution: Trefle");
+ if(provenance.wikipedia)chips.push("General reference: Wikipedia");
+ if(provenance.reference_image)chips.push("Image: "+provenance.reference_image);
+ if(!chips.length){box.style.display="none";return}
+ box.innerHTML=`<div class="sources-title">Reference sources</div><div class="source-chips">${chips.map(c=>`<span class="source-chip">${escapeHTML(c)}</span>`).join("")}</div>`;
+ box.style.display="block";
+}
+
+// The six outputs are inverse-transformed to TRY original units
+// by the existing Python backend. Convert only the display here.
+// X3112: mm² -> cm² (divide by 100); all other values retain
+// their source numerical scale.
+const TRAIT_UNITS = Object.freeze({
+ X4: {unit:"g/cm³"},       // SSD (numerically identical to mg/mm³)
+ X11: {unit:"mm²/mg"},     // Specific leaf area
+ X18: {unit:"m"},          // Plant height
+ X26: {unit:"mg"},         // Seed dry mass
+ X50: {unit:"g/m²"},       // Leaf nitrogen per area
+ X3112: {unit:"cm²", factor:0.01} // Original leaf area is mm²
+});
+
+function formatTraitForDisplay(trait){
+ const raw=trait.raw_value;
+ const number=(raw===null||raw===undefined||raw==="")?NaN:Number(raw);
+ const id=String(trait.target||"").trim().replace(/_mean$/i,"").toUpperCase();
+ const info=TRAIT_UNITS[id];
+ if(!Number.isFinite(number))return {value:"N/A",unit:"",note:""};
+ if(!info)return {value:formatTraitValue(number),unit:"",note:"Unit not specified"};
+ const converted=number*(info.factor||1);
+ // Small values keep enough decimals to stay distinguishable.
+ const digits=(Math.abs(converted)>=100?1:Math.abs(converted)>=1?2:3);
+ const value=new Intl.NumberFormat("en-US",{
+  maximumFractionDigits:digits,
+  minimumFractionDigits:Math.abs(converted)>=1?Math.min(digits,2):Math.min(digits,3)
+ }).format(converted);
+ const note=id==="X3112"
+  ?"Original: "+new Intl.NumberFormat("en-US",{maximumFractionDigits:1}).format(number)+" mm²"
+  :"";
+ return {value,unit:info.unit,note};
+}
+
+function renderTraits(traits){
+ const grid=$("traitsGrid");grid.innerHTML="";
+ (traits||[]).forEach(trait=>{
+  const display=formatTraitForDisplay(trait);
+  const card=document.createElement("div");card.className="trait-card";
+  card.innerHTML=`<div class="trait-name">${escapeHTML(trait.trait_name)}</div>`+
+   `<div class="trait-value">${escapeHTML(display.value)}${display.unit?` <span class="trait-unit">${escapeHTML(display.unit)}</span>`:""}</div>`+
+   `${display.note?`<div class="trait-original">${escapeHTML(display.note)}</div>`:""}`+
+   `<div class="trait-source">AI estimate · ${escapeHTML(trait.target)}</div>`;
+  grid.appendChild(card);
+ });
+}
+
+function renderInfoGrid(elementId,items){
+ const grid=$(elementId);grid.innerHTML="";
+ const available=items.filter(item=>hasValue(item[1]));
+ if(!available.length){grid.innerHTML=`<div class="info-card"><div class="info-label">Reference coverage</div><div class="info-value">No detailed data available</div></div>`;return}
+ available.forEach(item=>{
+  const card=document.createElement("div");card.className="info-card";
+  card.innerHTML=`<div class="info-label">${escapeHTML(item[0])}</div><div class="info-value">${escapeHTML(item[1])}</div>`;grid.appendChild(card);
+ });
+}
+
+function clearSelectedCards(){document.querySelectorAll(".candidate-card,.personal-memory-card").forEach(card=>card.classList.remove("selected"))}
+function hideReferenceSections(){referenceSections.forEach(id=>$(id).style.display="none");}
+function hideAllResults(){
+ $("manualFallbackNotice").hidden=true;$("manualFallbackNotice").textContent="";
+ personalMemoryResults.style.display="none";personalMemoryCard.innerHTML="";$("speciesResults").style.display="none";$("traitResults").style.display="none";
+ fallbackResults.style.display="none";manualPanel.style.display="none";manualResults.innerHTML="";$("analysisSummary").style.display="none";$("changeIdentificationButton").style.display="none";hideReferenceSections();
+}
+function setStatus(message,isError=false){
+ statusBox.classList.toggle("error",isError);
+ statusBox.classList.toggle("busy",working&&!isError);
+ statusBox.textContent=message;
+ statusBox.style.display="block";
+ if(!isError)updateBusyText(message);
+}
+async function readResponse(response,fallback){
+ let data=null;try{data=await response.json()}catch(_){}
+ if(!response.ok){
+  const detail=(data&&typeof data.detail==="string")?data.detail:
+   (response.status===413?"This photo is too large for the server. Try a smaller one.":
+    fallback+" (HTTP "+response.status+"). Please try again.");
+  throw new Error(detail);
+ }
+ return data;
+}
+function hasValue(value){return !(value===null||value===undefined||value===""||(Array.isArray(value)&&value.length===0))}
+function safeValue(value){return hasValue(value)?String(value):"Not available"}
+function joinValue(value){if(!hasValue(value))return null;return Array.isArray(value)?value.join(", "):value}
+function yesNo(value){if(value===null||value===undefined)return null;return value?"Yes":"No"}
+function formatCentimeters(value){return value===null||value===undefined?null:value+" cm"}
+function formatMonths(months){
+ if(!Array.isArray(months)||!months.length)return null;
+ const names={jan:"January",feb:"February",mar:"March",apr:"April",may:"May",jun:"June",jul:"July",aug:"August",sep:"September",oct:"October",nov:"November",dec:"December"};
+ return months.map(m=>names[String(m).toLowerCase()]||m).join(", ");
+}
+function formatTraitValue(value){
+ const n=Number(value);if(!Number.isFinite(n))return"N/A";const a=Math.abs(n);
+ if(a>=1000)return n.toFixed(0);if(a>=10)return n.toFixed(2);return n.toFixed(3);
+}
+function escapeHTML(value){
+ return String(value??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#039;");
+}
+
+</script>
+</body>
+</html>

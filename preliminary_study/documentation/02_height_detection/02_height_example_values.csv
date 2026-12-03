@@ -1,0 +1,4 @@
+stage,plant_id,day,top_y,baseline_y,height_px,filename
+early,Plant014-4,8,1533,1810,278,02_height_early_Plant014-4_Day008_Height278px.png
+intermediate,Plant001-9,14,1116,1810,695,02_height_intermediate_Plant001-9_Day014_Height695px.png
+late,Plant006-25,23,944,1810,867,02_height_late_Plant006-25_Day023_Height867px.png

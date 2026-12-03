@@ -1,0 +1,38 @@
+FAIR +3-DAY MODEL COMPARISON
+============================
+
+Dataset:
+Validation plants only
+
+Matched validation cases:
+111
+
+Forecast horizon:
+Exactly +3 days
+
+Ground truth:
+Actual measured plant height at the target day
+
+Models:
+- Linear Regression
+- Gradient Boosting
+- CNN-GRU
+
+Input lengths:
+3 observations
+7 observations
+
+Regression input:
+Extracted plant-height measurements
+
+CNN-GRU input:
+CNN image features plus temporal information
+
+All models use the same:
+- validation cases
+- last observation days
+- target days
+- forecast horizon
+
+Test split:
+Not used

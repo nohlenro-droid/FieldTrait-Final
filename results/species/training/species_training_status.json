@@ -1,0 +1,10 @@
+{
+    "stage": "full_finetuning",
+    "latest_completed_full_epoch": 10,
+    "total_planned_full_epochs": 10,
+    "best_epoch": 8,
+    "best_macro_recall": 0.3526077846725551,
+    "best_top1": 0.7793990036959666,
+    "training_complete": true,
+    "test_split_used": false
+}

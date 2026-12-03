@@ -1,0 +1,4 @@
+# Install the application environment first (see docs/installation.md).
+# Additional analysis/training dependencies; Kaggle versions were not exported.
+scikit-learn
+notebook

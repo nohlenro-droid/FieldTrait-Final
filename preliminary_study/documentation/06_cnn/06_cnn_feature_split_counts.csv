@@ -1,0 +1,4 @@
+split,images
+train,416
+validation,208
+test,208

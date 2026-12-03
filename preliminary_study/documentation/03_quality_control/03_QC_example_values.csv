@@ -1,0 +1,4 @@
+plant_id,previous_day,previous_height_px,flagged_day,flagged_height_px,change_px,change_percent,filename
+Plant006-25,22,996,23,867,-129,-12.951807228915662,03_QC_Plant006-25_Day022_996px_to_Day023_867px_Drop129px_13.0percent.png
+Plant026-27,18,592,19,470,-122,-20.60810810810811,03_QC_Plant026-27_Day018_592px_to_Day019_470px_Drop122px_20.6percent.png
+Plant190-1,16,645,17,564,-81,-12.558139534883722,03_QC_Plant190-1_Day016_645px_to_Day017_564px_Drop81px_12.6percent.png

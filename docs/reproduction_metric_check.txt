@@ -1,0 +1,29 @@
+Frozen trait split: no group overlap; counts verified.
+
+TRAIT TEST METRICS
+     target                  trait  baseline_standardized_MAE  standardized_MAE  standardized_RMSE  standardized_R2  improvement_vs_baseline_percent     raw_MAE     raw_RMSE    raw_R2
+   X4_mean  Stem specific density                   0.719176          0.620795           0.972427         0.121873                        13.679809    0.108366     0.169747  0.121873
+  X11_mean     Specific leaf area                   0.748743          0.648225           1.051921         0.162301                        13.424943   58.534111  1609.122322 -0.001177
+  X18_mean           Plant height                   0.795930          0.471535           0.759758         0.436438                        40.756778   84.408415  2491.511776 -0.001139
+  X26_mean          Seed dry mass                   0.787384          0.598708           0.821177         0.321017                        23.962345   84.008035   553.580897 -0.005706
+  X50_mean Leaf nitrogen per area                   0.686880          0.632043           1.014371         0.085260                         7.983418    0.676327     5.228395 -0.001475
+X3112_mean              Leaf area                   0.775002          0.623722           0.842734         0.271929                        19.520000 2403.710106 30674.149344 -0.000372
+Mean standardized MAE: 0.5991711957096738
+Mean standardized R2: 0.23313649173839626
+
+SPECIES TEST METRICS
+ {
+  "test_top1_accuracy": 0.7794959171863949,
+  "test_top5_accuracy": 0.936636018774513,
+  "test_macro_recall": 0.3442731203979089,
+  "test_macro_f1": 0.3504899322343133,
+  "test_weighted_f1": 0.7610875321372077
+}
+train_frequency_group  species_count  test_image_count  top1_accuracy  top5_accuracy  macro_recall
+                  <20            477               710       0.150704       0.415493      0.127883
+                20-49            149               671       0.377049       0.727273      0.361106
+               50-199            183              2499       0.524210       0.851941      0.503423
+              200-499             85              3238       0.620445       0.907659      0.611046
+                >=500            106             23988       0.857429       0.970652      0.805688
+
+All archived metric checks passed. No training or test inference was performed.

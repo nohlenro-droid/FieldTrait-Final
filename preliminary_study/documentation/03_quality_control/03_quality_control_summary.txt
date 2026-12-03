@@ -1,0 +1,67 @@
+HEIGHT EXTRACTION QUALITY CONTROL
+=================================
+
+Total measurements:
+832
+
+QC status counts:
+
+OK:
+709
+
+Pre-emergence:
+110
+
+Manual checks:
+13
+
+
+AUTOMATIC FLAGGING RULE
+-----------------------
+
+A measurement was flagged only when the detected height
+decreased by BOTH:
+
+more than 50 pixels
+
+AND
+
+more than 8.0% relative to
+the previous valid height measurement.
+
+
+PRE-EMERGENCE HANDLING
+----------------------
+
+Images before the first successful plant detection were
+classified as pre-emergence.
+
+These images were not treated as measurement failures and
+did not require manual inspection.
+
+
+MANUAL VALIDATION
+-----------------
+
+All 13 automatically flagged measurements were
+manually inspected using the original plant images and the
+stored fixed-baseline height measurement.
+
+All flagged measurements were considered visually plausible.
+
+No height values were manually corrected or removed.
+
+Observed short-term decreases in projected image height were
+retained because leaf bending and changes in leaf orientation
+can reduce the vertical image height even when biological
+growth has not reversed.
+
+
+PURPOSE
+-------
+
+The QC procedure was used as a safety check for segmentation
+failures.
+
+It was not used to enforce monotonically increasing plant
+height.

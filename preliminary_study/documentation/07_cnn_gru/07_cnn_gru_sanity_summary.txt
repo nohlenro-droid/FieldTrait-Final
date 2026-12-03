@@ -1,0 +1,98 @@
+VARIABLE-LENGTH CNN-GRU SANITY RUN
+==================================
+
+Purpose:
+Verify that the variable-length CNN-GRU pipeline can train
+successfully and learn from the plant-image feature sequences.
+
+
+MODEL INPUT
+-----------
+
+Each observation contains:
+
+576 CNN image features
++ normalized absolute day
++ normalized time gap to previous observation
+
+Total GRU input size:
+578 features per observation
+
+
+SEQUENCE DESIGN
+---------------
+
+Minimum sequence length:
+2 observations
+
+Sequence length:
+Variable
+
+Observation spacing:
+May be irregular
+
+Last observed day:
+Always included
+
+Targets:
+All valid future days after the last observation
+
+Training sequences:
+Dynamically resampled
+
+Validation sequences:
+Fixed
+
+
+TRAINING RESULT
+---------------
+
+Best validation epoch:
+9
+
+Train MAE at best epoch:
+72.740 px
+
+Best validation MAE:
+121.552 px
+
+
+IMPORTANT INTERPRETATION
+------------------------
+
+This MAE must NOT be directly compared with the existing
+regression MAE values.
+
+The regression baselines predict exactly +3 days using
+fixed consecutive 3-day or 7-day height histories.
+
+This CNN-GRU sanity run includes variable-length sequences,
+irregular observation spacing, and multiple future forecast
+horizons.
+
+A fair cross-model comparison will therefore be performed
+later using matched input schedules and matched target
+horizons.
+
+
+DATA SPLIT
+----------
+
+Training:
+Train plants only
+
+Validation:
+Validation plants only
+
+Test:
+Not used
+
+
+STATUS
+------
+
+The sanity run successfully demonstrated that the model
+learns from the training data.
+
+Validation MAE improved during training and reached its best
+value at epoch 9.

@@ -1,0 +1,63 @@
+VARIABLE-LENGTH CNN-GRU SANITY RUN
+==================================
+
+CNN:
+Frozen pretrained MobileNetV3-Small
+
+CNN feature size:
+576
+
+GRU input size:
+578
+
+GRU hidden size:
+128
+
+Minimum input sequence length:
+2
+
+Maximum input sequence length:
+All observations available before the selected final observation
+
+Training plants:
+16
+
+Validation plants:
+8
+
+Training sequences sampled per epoch:
+320
+
+Fixed validation sequences:
+80
+
+Epochs:
+10
+
+Learning rate:
+0.001
+
+Batch size:
+8
+
+Target:
+Future plant height in pixels
+
+Input timing:
+Absolute observation day + gap since previous observation
+
+Target timing:
+Absolute future target day + forecast horizon
+
+Loss:
+Smooth L1, averaged across targets within each sequence,
+then averaged across sequences.
+
+Best validation sequence MAE:
+121.552 px
+
+Best epoch:
+9
+
+IMPORTANT:
+The test split was not used during this run.

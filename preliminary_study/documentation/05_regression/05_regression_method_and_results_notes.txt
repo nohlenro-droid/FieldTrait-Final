@@ -1,0 +1,132 @@
+PRELIMINARY REGRESSION BASELINE RESULTS
+=======================================
+
+Purpose:
+Classical regression models were evaluated as baseline
+approaches for short-term plant growth prediction.
+
+
+TARGET
+------
+
+Prediction target:
+
+growth_px = target_height_px - current_height_px
+
+The target represents projected plant-height change over
+three future days.
+
+
+MODELS
+------
+
+1. Linear Regression
+
+The input features were standardized using StandardScaler
+before fitting LinearRegression.
+
+2. Gradient Boosting Regression
+
+GradientBoostingRegressor was used with:
+
+random_state = 42
+
+
+INPUT HISTORY
+-------------
+
+Two temporal history lengths were evaluated:
+
+3-day history:
+height(t-2)
+height(t-1)
+height(t)
+current_day
+
+7-day history:
+height(t-6)
+height(t-5)
+height(t-4)
+height(t-3)
+height(t-2)
+height(t-1)
+height(t)
+current_day
+
+
+AVAILABLE DATA
+--------------
+
+3-day regression dataset:
+562 usable sequences
+
+7-day regression dataset:
+434 usable sequences
+
+
+FAIR 3-DAY VS 7-DAY COMPARISON
+------------------------------
+
+Only sequences available in BOTH datasets were used for the
+direct 3-day versus 7-day comparison.
+
+Common sequences:
+434
+
+Train:
+212
+
+Validation:
+111
+
+Test:
+111
+
+
+IMPORTANT SPLIT INFORMATION
+---------------------------
+
+The train/validation/test split was performed at the PLANT
+level before sequence generation.
+
+Therefore, overlapping temporal sequences from one plant
+cannot appear in different dataset splits.
+
+The test split was NOT used for the preliminary regression
+comparison.
+
+All results below are VALIDATION results only.
+
+
+VALIDATION RESULTS
+------------------
+
+            Model History  Train Samples  Validation Samples       MAE       RMSE        R2
+Linear Regression  3 days            212                 111 79.190160 104.754444 -0.007122
+Linear Regression  7 days            212                 111 79.033798 103.826697  0.010638
+Gradient Boosting  3 days            212                 111 92.991517 112.971062 -0.171309
+Gradient Boosting  7 days            212                 111 98.264766 122.639924 -0.380387
+
+
+PRELIMINARY INTERPRETATION
+--------------------------
+
+The linear regression models achieved validation MAE values
+of approximately 79 pixels.
+
+Using seven days instead of three days produced only a very
+small improvement for linear regression.
+
+Gradient Boosting performed worse than Linear Regression on
+this validation set.
+
+The R² values were close to zero or negative, indicating that
+these preliminary classical regression models explained very
+little of the variation in future projected plant-height
+change.
+
+These results should therefore be treated as baseline results,
+not as final model performance.
+
+The untouched test split will only be used after model
+development and model-selection decisions are complete.

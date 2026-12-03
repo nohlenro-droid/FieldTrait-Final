@@ -1,0 +1,38 @@
+{
+    "X4_mean": {
+        "trait_name": "Stem specific density",
+        "transform": "raw",
+        "mean": 0.5228984250579124,
+        "std": 0.17455970911650137
+    },
+    "X11_mean": {
+        "trait_name": "Specific leaf area",
+        "transform": "log1p",
+        "mean": 2.718874423375651,
+        "std": 0.527552344059328
+    },
+    "X18_mean": {
+        "trait_name": "Plant height",
+        "transform": "log1p",
+        "mean": 0.9697943500392968,
+        "std": 0.957093348576812
+    },
+    "X26_mean": {
+        "trait_name": "Seed dry mass",
+        "transform": "log1p",
+        "mean": 1.8193667131389495,
+        "std": 1.7592079502722449
+    },
+    "X50_mean": {
+        "trait_name": "Leaf nitrogen per area",
+        "transform": "log1p",
+        "mean": 0.9412036251552317,
+        "std": 0.28767153210848156
+    },
+    "X3112_mean": {
+        "trait_name": "Leaf area",
+        "transform": "log1p",
+        "mean": 6.5655727324345445,
+        "std": 1.6100324690642536
+    }
+}

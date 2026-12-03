@@ -1,0 +1,26 @@
+# Application environment; direct packages selected from the recorded Windows environment.
+# Exact installation has not yet been tested in a clean environment.
+fastapi==0.162.3
+uvicorn==0.54.0
+python-multipart==0.0.33
+python-dotenv==1.2.4
+pydantic==2.14.3
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.4.220
+numpy==2.5.4
+pandas==3.1.1
+pillow==13.0.0
+opencv-python==5.1.0.95
+requests==2.34.2
+httpx==0.29.0
+openai==3.60.0
+matplotlib==3.11.2
+ftfy==6.3.1
+regex==2026.11.25
+tqdm==4.70.1
+PyYAML==6.0.3
+psutil==7.2.2
+polars==2.2.0
+# Official OpenAI CLIP source (requires Git; original commit not recorded yet).
+clip @ git+https://github.com/openai/CLIP.git

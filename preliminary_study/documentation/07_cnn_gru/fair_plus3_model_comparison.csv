@@ -1,0 +1,7 @@
+model,input,input_length,matched_validation_cases,forecast_horizon_days,MAE_px,RMSE_px
+Linear Regression,3 consecutive heights,3,111,3,79.19015959440235,104.75444358520406
+Gradient Boosting,3 consecutive heights,3,111,3,92.99151719221399,112.97106224949496
+CNN-GRU,3 consecutive images,3,111,3,97.8602540485288,137.0533796692418
+Linear Regression,7 consecutive heights,7,111,3,79.03379827536646,103.82669730482135
+Gradient Boosting,7 consecutive heights,7,111,3,98.26476554521093,122.6399241546108
+CNN-GRU,7 consecutive images,7,111,3,93.6661672130591,131.71573898991755

@@ -1,0 +1,89 @@
+CNN FEATURE EXTRACTION
+======================
+
+CNN backbone:
+MobileNetV3-Small
+
+Pretraining:
+ImageNet pretrained weights
+
+CNN status:
+Frozen
+
+Classification head:
+Removed
+
+Purpose:
+Convert each plant RGB image into a compact visual feature
+vector for later temporal modeling with the GRU.
+
+
+FEATURE OUTPUT
+--------------
+
+Images processed:
+832
+
+Features per image:
+576
+
+Feature matrix shape:
+(832, 576)
+
+Feature datatype:
+float32
+
+
+SPLIT COUNTS
+------------
+
+Train images:
+416
+
+Validation images:
+208
+
+Test images:
+208
+
+
+FEATURE VALIDATION
+------------------
+
+NaN values:
+False
+
+Infinite values:
+False
+
+Mean feature value:
+0.104826
+
+Standard deviation:
+0.380875
+
+Minimum feature value:
+-0.350057
+
+Maximum feature value:
+3.998589
+
+
+METHODOLOGICAL NOTE
+-------------------
+
+The pretrained CNN was used only as a fixed image feature
+extractor.
+
+No plant labels, growth targets, validation labels, or test
+labels were used to update CNN weights during this step.
+
+Therefore, train, validation, and test images could be
+encoded with the same frozen CNN without changing the
+plant-wise dataset split.
+
+The resulting 576-dimensional feature vectors will be used
+as the visual input for the variable-length GRU model.
+
+The GRU training stage will continue to respect the original
+plant-wise train/validation/test split.

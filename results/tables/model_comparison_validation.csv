@@ -1,0 +1,6 @@
+Model,Mean standardized MAE,Improvement vs baseline (%)
+Constant baseline,0.774526,0.0
+Frozen single-task,0.606174,21.73613280896962
+Frozen multi-task,0.60759,21.553311315565917
+Partial fine-tuning,0.603429,22.090543119275537
+Full fine-tuning,0.60179,22.302156415665838

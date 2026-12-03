@@ -1,0 +1,33 @@
+CONTROLLED +3-DAY INPUT-LENGTH ANALYSIS
+=======================================
+
+Dataset:
+Validation plants only
+
+Test split:
+Not used
+
+Forecast horizon:
+Exactly +3 days
+
+Input spacing:
+Consecutive daily images
+
+Compared sequence lengths:
+2 through 10 images
+
+Matched validation cases:
+112
+
+Important:
+Every sequence length was evaluated on the exact same
+plant / last-observation-day / target-day combinations.
+
+Therefore, differences between sequence lengths are not
+caused by different plants or different forecast horizons.
+
+Best sequence length by MAE:
+8 images
+
+Best MAE:
+92.117 px

@@ -1,0 +1,29 @@
+DEVELOPMENT DATASET AND SPLIT SUMMARY
+=============================================
+
+Total selected plants: 32
+Unique genotypes: 8
+Total images used: 832
+Days used: 1 to 26
+
+Plant-wise split:
+Train: 16 plants
+Validation: 8 plants
+Test: 8 plants
+
+Genotype distribution:
+split     train  validation  test  total
+genotype                                
+1             2           1     1      4
+4             2           1     1      4
+5             2           1     1      4
+8             2           1     1      4
+9             2           1     1      4
+21            2           1     1      4
+25            2           1     1      4
+27            2           1     1      4
+
+Important methodological note:
+Plants were split before temporal sequences were created.
+Therefore, all sequences from one plant remain in exactly one split.
+This prevents overlapping sequences from the same plant from appearing in both training and evaluation data.

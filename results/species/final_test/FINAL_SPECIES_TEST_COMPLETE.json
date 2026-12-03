@@ -1,0 +1,9 @@
+{
+    "complete": true,
+    "selected_epoch": 8,
+    "test_images": 31106,
+    "test_top1_accuracy": 0.7794959171863949,
+    "test_top5_accuracy": 0.936636018774513,
+    "test_macro_recall": 0.3442731203979089,
+    "timestamp_utc": "2026-11-08T05:58:14.555555+00:00"
+}

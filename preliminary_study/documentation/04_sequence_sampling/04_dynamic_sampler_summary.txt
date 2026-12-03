@@ -1,0 +1,75 @@
+VARIABLE-LENGTH FORECAST SAMPLER VALIDATION
+===========================================
+
+Data source:
+UNL Panicoid Phenomap-1 development subset
+
+Training plants used:
+16
+
+Validation plants used:
+0
+
+Test plants used:
+0
+
+
+SAMPLER RULES
+-------------
+
+1. Every temporal sequence contains images from exactly ONE plant.
+
+2. Sequence length is variable.
+
+Minimum sequence length:
+2
+
+3. Input days do not need to be consecutive.
+
+Examples may contain irregular gaps between observations.
+
+4. The most recent observation day is always included.
+
+5. Every target day occurs strictly AFTER the final input observation.
+
+6. All valid future days after the final input observation are returned as prediction targets.
+
+7. Validation and test plants are excluded from the training sampler.
+
+
+DOCUMENTATION TEST
+------------------
+
+Random seed:
+42
+
+Examples generated:
+15
+
+Minimum sampled sequence length:
+2
+
+Maximum sampled sequence length:
+15
+
+Median sampled sequence length:
+6.0
+
+
+PURPOSE
+-------
+
+The dynamic sampler allows the CNN-GRU model to encounter
+different sequence lengths and irregular observation schedules
+during training.
+
+Instead of learning only fixed three-day or seven-day windows,
+the model can learn from a large variety of temporal input
+patterns.
+
+A single sampled input sequence can generate supervision for
+multiple future target days.
+
+The plant-wise train/validation/test split remains unchanged,
+preventing temporal sequences from the same plant from leaking
+across dataset splits.

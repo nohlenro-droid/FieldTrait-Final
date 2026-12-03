@@ -1,0 +1,57 @@
+﻿# Private credentials
+.env
+.env.*
+!.env.example
+.kaggle/
+kaggle.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Personal application data
+app/backend/data/
+app/backend/cache/
+*.sqlite3
+*.sqlite
+*.db
+observations/
+
+# Backup files
+*_backup_*
+*.bak
+
+# Large model weights
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Raw datasets
+data/raw/
+data/processed/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+
+# Images pending redistribution review
+/preliminary_study/documentation/02_height_detection/*.png
+/preliminary_study/documentation/03_quality_control/*.png
+/documentation/08_app/multi_plant_detection_test/
+/documentation/08_app/02_fieldtrait_end_to_end.png
+
+# Preliminary study local data and generated artifacts
+/preliminary_study/Panicoid_Phenomap-1/
+/preliminary_study/features/
+/preliminary_study/results/height_quality_control/
+
+# Trait exports pending redistribution clearance
+/models/final/FieldTrait_final_test_export/final_test_predictions_v1.csv
+/models/final/FieldTrait_full_finetune_export/full_finetune_validation_predictions_v1.csv

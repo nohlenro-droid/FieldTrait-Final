@@ -1,0 +1,1001 @@
+species_id,train_images,test_images,test_recall,frequency_group,species,full_species,genus,family
+0,415,54,0.3888888888888889,200-499,Lactuca virosa,Lactuca virosa L.,Lactuca,Asteraceae
+1,2,1,0.0,<20,Pelargonium capitatum,Pelargonium capitatum (L.) L'Hér.,Pelargonium,Geraniaceae
+2,1736,218,0.7889908256880734,>=500,Pelargonium graveolens,Pelargonium graveolens L'Hér.,Pelargonium,Geraniaceae
+3,3419,428,0.8481308411214953,>=500,Cirsium arvense,Cirsium arvense (L.) Scop.,Cirsium,Asteraceae
+4,5176,648,0.8966049382716049,>=500,Cirsium vulgare,Cirsium vulgare (Savi) Ten.,Cirsium,Asteraceae
+5,14,2,0.0,<20,Pelargonium odoratissimum,Pelargonium odoratissimum (L.) L'Hér.,Pelargonium,Geraniaceae
+6,224,29,0.3448275862068966,200-499,Pelargonium peltatum,Pelargonium peltatum (L.) L'Hér.,Pelargonium,Geraniaceae
+7,7,1,0.0,<20,Pelargonium quercifolium,Pelargonium quercifolium (L.f.) L'Hér.,Pelargonium,Geraniaceae
+8,2653,332,0.8554216867469879,>=500,Pelargonium zonale,Pelargonium zonale (L.) L'Hér.,Pelargonium,Geraniaceae
+9,1225,155,0.8516129032258064,>=500,Mercurialis annua,Mercurialis annua L.,Mercurialis,Euphorbiaceae
+10,91,12,0.5,50-199,Phyllanthus tenellus,Phyllanthus tenellus Roxb.,Phyllanthus,Phyllanthaceae
+11,6140,767,0.9230769230769231,>=500,Hypericum perforatum,Hypericum perforatum L.,Hypericum,Hypericaceae
+12,15,3,0.0,<20,Elodea densa,Elodea densa (Planch.) Casp.,Elodea,Hydrocharitaceae
+13,4,1,0.0,<20,Ibicella lutea,Ibicella lutea (Lindl.) Van Eselt.,Ibicella,Martyniaceae
+14,1040,131,0.7175572519083969,>=500,Tradescantia fluminensis,Tradescantia fluminensis Vell.,Tradescantia,Commelinaceae
+15,1973,248,0.8951612903225806,>=500,Tradescantia zebrina,Tradescantia zebrina Bosse,Tradescantia,Commelinaceae
+16,823,104,0.5673076923076923,>=500,Lamium amplexicaule,Lamium amplexicaule L.,Lamium,Lamiaceae
+17,704,89,0.651685393258427,>=500,Lavandula dentata,Lavandula dentata L.,Lavandula,Lamiaceae
+18,13,2,0.0,<20,Striga asiatica,Striga asiatica (L.) Kuntze,Striga,Orobanchaceae
+19,1378,173,0.9190751445086706,>=500,Melilotus albus,Melilotus albus Medik.,Melilotus,Fabaceae
+20,131,17,0.4117647058823529,50-199,Trifolium fragiferum,Trifolium fragiferum L.,Trifolium,Fabaceae
+21,194,25,0.6,50-199,Asystasia gangetica,Asystasia gangetica (L.) T.Anderson,Asystasia,Acanthaceae
+22,47,7,0.5714285714285714,20-49,Nymphaea nouchali,Nymphaea nouchali Burm.f.,Nymphaea,Nymphaeaceae
+23,9,2,0.0,<20,Dryopteris aemula,Dryopteris aemula (Aiton) Kuntze,Dryopteris,Dryopteridaceae
+24,38,5,0.2,20-49,Dryopteris affinis,Dryopteris affinis (Lowe) Fraser-Jenk.,Dryopteris,Dryopteridaceae
+25,1031,130,0.8,>=500,Dryopteris filix-mas,Dryopteris filix-mas (L.) Schott,Dryopteris,Dryopteridaceae
+26,389,50,0.74,200-499,Nephrolepis cordifolia,Nephrolepis cordifolia (L.) C.Presl,Nephrolepis,Nephrolepidaceae
+27,550,69,0.7536231884057971,>=500,Nephrolepis exaltata,Nephrolepis exaltata (L.) Schott,Nephrolepis,Nephrolepidaceae
+28,312,39,0.717948717948718,200-499,Osmunda regalis,Osmunda regalis L.,Osmunda,Osmundaceae
+29,81,11,0.45454545454545453,50-199,Achyranthes aspera,Achyranthes aspera L.,Achyranthes,Amaranthaceae
+30,472,60,0.8666666666666667,200-499,Lithodora fruticosa,Lithodora fruticosa (L.) Griseb.,Lithodora,Boraginaceae
+31,2007,252,0.8849206349206349,>=500,Humulus lupulus,Humulus lupulus L.,Humulus,Cannabaceae
+32,292,37,0.7567567567567568,200-499,Gypsophila vaccaria,Gypsophila vaccaria (L.) Sm.,Gypsophila,Caryophyllaceae
+33,3,1,0.0,<20,Spergularia rubra,Spergularia rubra (L.) J.Presl & C.Presl,Spergularia,Caryophyllaceae
+34,84,11,0.18181818181818182,50-199,Moehringia trinervia,Moehringia trinervia (L.) Clairv.,Moehringia,Caryophyllaceae
+35,4836,605,0.9355371900826446,>=500,Calendula officinalis,Calendula officinalis L.,Calendula,Asteraceae
+36,79,10,0.0,50-199,Calendula stellata,Calendula stellata Cav.,Calendula,Asteraceae
+37,9,2,0.5,<20,Carthamus caeruleus,Carthamus caeruleus L.,Carthamus,Asteraceae
+38,261,33,0.7878787878787878,200-499,Phonus lanatus,Phonus lanatus (L.) Hill,Phonus,Asteraceae
+39,88,12,0.16666666666666666,50-199,Cirsium monspessulanum,Cirsium monspessulanum (L.) Hill.,Cirsium,Asteraceae
+40,1290,162,0.8395061728395061,>=500,Helminthotheca echioides,Helminthotheca echioides (L.) Holub,Helminthotheca,Asteraceae
+41,127,17,0.4117647058823529,50-199,Hyoseris radiata,Hyoseris radiata L.,Hyoseris,Asteraceae
+42,571,72,0.5555555555555556,>=500,Lactuca muralis,Lactuca muralis (L.) Gaertn.,Lactuca,Asteraceae
+43,27,4,0.0,20-49,Lactuca saligna,Lactuca saligna L.,Lactuca,Asteraceae
+44,18,3,0.0,<20,Lactuca tenerrima,Lactuca tenerrima Pourr.,Lactuca,Asteraceae
+45,292,37,0.5945945945945946,200-499,Limbarda crithmoides,Limbarda crithmoides (L.) Dumort.,Limbarda,Asteraceae
+46,1700,213,0.8262910798122066,>=500,Sedum acre,Sedum acre L.,Sedum,Crassulaceae
+47,2468,309,0.7022653721682848,>=500,Sedum album,Sedum album L.,Sedum,Crassulaceae
+48,24,4,0.0,20-49,Petrosedum amplexicaule,Petrosedum amplexicaule (DC.) Velayos,Petrosedum,Crassulaceae
+49,20,3,1.0,20-49,Sedum andegavense,Sedum andegavense (DC.) Desv.,Sedum,Crassulaceae
+50,63,8,0.375,50-199,Sedum brevifolium,Sedum brevifolium DC.,Sedum,Crassulaceae
+51,79,11,0.2727272727272727,50-199,Sedum caeruleum,Sedum caeruleum L.,Sedum,Crassulaceae
+52,4,1,0.0,<20,Sedum cespitosum,Sedum cespitosum (Cav.) DC.,Sedum,Crassulaceae
+53,79,10,0.0,50-199,Sedum cepaea,Sedum cepaea L.,Sedum,Crassulaceae
+54,620,78,0.717948717948718,>=500,Sedum dasyphyllum,Sedum dasyphyllum L.,Sedum,Crassulaceae
+55,184,24,0.08333333333333333,50-199,Petrosedum forsterianum,Petrosedum forsterianum (Sm.) Grulich,Petrosedum,Crassulaceae
+56,92,12,0.25,50-199,Sedum hirsutum,Sedum hirsutum All.,Sedum,Crassulaceae
+57,8,2,0.0,<20,Sedum litoreum,Sedum litoreum Guss.,Sedum,Crassulaceae
+58,8,2,0.5,<20,Sedum multiceps,Sedum multiceps Coss. & Durieu,Sedum,Crassulaceae
+59,64,8,0.375,50-199,Sedum rubens,Sedum rubens L.,Sedum,Crassulaceae
+60,1570,197,0.751269035532995,>=500,Petrosedum sediforme,Petrosedum sediforme (Jacq.) Grulich,Petrosedum,Crassulaceae
+61,6853,858,0.951048951048951,>=500,Alliaria petiolata,Alliaria petiolata (M.Bieb.) Cavara & Grande,Alliaria,Brassicaceae
+62,6,1,0.0,<20,Boscia integrifolia,Boscia integrifolia J.St.-Hil.,Boscia,Capparaceae
+63,21,3,0.6666666666666666,20-49,Fibigia clypeata,Fibigia clypeata (L.) Medik.,Fibigia,Brassicaceae
+64,5,1,0.0,<20,Maerua angolensis,Maerua angolensis DC.,Maerua,Capparaceae
+65,115,15,0.4,50-199,Acalypha virginica,Acalypha virginica L.,Acalypha,Euphorbiaceae
+66,728,91,0.7252747252747253,>=500,Mercurialis perennis,Mercurialis perennis L.,Mercurialis,Euphorbiaceae
+67,4,1,0.0,<20,Phyllanthus reticulatus,Phyllanthus reticulatus Poir.,Phyllanthus,Phyllanthaceae
+68,1359,170,0.888235294117647,>=500,Hypericum androsaemum,Hypericum androsaemum L.,Hypericum,Hypericaceae
+69,8,2,0.0,<20,Hypericum australe,Hypericum australe Ten.,Hypericum,Hypericaceae
+70,16,2,0.0,<20,Hypericum canariense,Hypericum canariense L.,Hypericum,Hypericaceae
+71,4,1,0.0,<20,Hypericum empetrifolium,Hypericum empetrifolium Willd.,Hypericum,Hypericaceae
+72,111,15,0.6,50-199,Hypericum hircinum,Hypericum hircinum L.,Hypericum,Hypericaceae
+73,247,31,0.22580645161290322,200-499,Hypericum hirsutum,Hypericum hirsutum L.,Hypericum,Hypericaceae
+74,106,14,0.2857142857142857,50-199,Hypericum humifusum,Hypericum humifusum L.,Hypericum,Hypericaceae
+75,11,2,0.0,<20,Hypericum linariifolium,Hypericum linariifolium Vahl,Hypericum,Hypericaceae
+76,43,6,0.0,20-49,Hypericum montanum,Hypericum montanum L.,Hypericum,Hypericaceae
+77,48,7,0.0,20-49,Hypericum perfoliatum,Hypericum perfoliatum L.,Hypericum,Hypericaceae
+78,133,17,0.058823529411764705,50-199,Hypericum tetrapterum,Hypericum tetrapterum Fr.,Hypericum,Hypericaceae
+79,13,2,0.5,<20,Hypericum tomentosum,Hypericum tomentosum L.,Hypericum,Hypericaceae
+80,15,2,0.0,<20,Lamium bifidum,Lamium bifidum Cirillo,Lamium,Lamiaceae
+81,65,9,0.0,50-199,Lamium flexuosum,Lamium flexuosum Ten.,Lamium,Lamiaceae
+82,10,2,0.0,<20,Lamium garganicum,Lamium garganicum L.,Lamium,Lamiaceae
+83,661,83,0.0,>=500,Lamium hybridum,Lamium hybridum Vill.,Lamium,Lamiaceae
+84,4502,563,0.9147424511545293,>=500,Lamium purpureum,Lamium purpureum L.,Lamium,Lamiaceae
+85,21,3,0.0,20-49,Lavandula canariensis,Lavandula canariensis Mill.,Lavandula,Lamiaceae
+86,2,1,0.0,<20,Lavandula minutolii,Lavandula minutolii Bolle,Lavandula,Lamiaceae
+87,55,8,0.375,50-199,Lavandula multifida,Lavandula multifida L.,Lavandula,Lamiaceae
+88,1532,192,0.8072916666666666,>=500,Lavandula stoechas,Lavandula stoechas L.,Lavandula,Lamiaceae
+89,24,3,0.3333333333333333,20-49,Senegalia mellifera,Senegalia mellifera (Vahl) Seigler & Ebinger,Senegalia,Fabaceae
+90,21,3,0.3333333333333333,20-49,Vachellia seyal,Vachellia seyal (Delile) P.J.H.Hurter,Vachellia,Fabaceae
+91,23,3,0.0,20-49,Vachellia tortilis,Vachellia tortilis (Forssk.) Galasso & Banfi,Vachellia,Fabaceae
+92,428,54,0.8333333333333334,200-499,Galega officinalis,Galega officinalis L.,Galega,Fabaceae
+93,2,1,0.0,<20,Lupinus cosentinii,Lupinus cosentinii Guss.,Lupinus,Fabaceae
+94,26,4,1.0,20-49,Lupinus gussoneanus,Lupinus gussoneanus J.Agardh,Lupinus,Fabaceae
+95,3,1,0.0,<20,Melilotus italicus,Melilotus italicus (L.) Lam.,Melilotus,Fabaceae
+96,10,2,0.0,<20,Melilotus sulcatus,Melilotus sulcatus Desf.,Melilotus,Fabaceae
+97,327,42,0.7142857142857143,200-499,Trifolium angustifolium,Trifolium angustifolium L.,Trifolium,Fabaceae
+98,648,82,0.7926829268292683,>=500,Trifolium arvense,Trifolium arvense L.,Trifolium,Fabaceae
+99,163,21,0.14285714285714285,50-199,Trifolium aureum,Trifolium aureum Pollich,Trifolium,Fabaceae
+100,723,91,0.7252747252747253,>=500,Trifolium campestre,Trifolium campestre Schreb.,Trifolium,Fabaceae
+101,10,2,0.0,<20,Trifolium cherleri,Trifolium cherleri L.,Trifolium,Fabaceae
+102,35,5,0.4,20-49,Trifolium hirtum,Trifolium hirtum All.,Trifolium,Fabaceae
+103,185,24,0.125,50-199,Trifolium hybridum,Trifolium hybridum L.,Trifolium,Fabaceae
+104,1319,166,0.9036144578313253,>=500,Trifolium incarnatum,Trifolium incarnatum L.,Trifolium,Fabaceae
+105,7,2,0.0,<20,Trifolium lappaceum,Trifolium lappaceum L.,Trifolium,Fabaceae
+106,3,1,0.0,<20,Trifolium michelianum,Trifolium michelianum Savi,Trifolium,Fabaceae
+107,4,1,0.0,<20,Trifolium micranthum,Trifolium micranthum Viv.,Trifolium,Fabaceae
+108,187,24,0.6666666666666666,50-199,Trifolium montanum,Trifolium montanum L.,Trifolium,Fabaceae
+109,39,6,0.8333333333333334,20-49,Trifolium ochroleucon,Trifolium ochroleucon Huds.,Trifolium,Fabaceae
+110,4,1,0.0,<20,Trifolium pannonicum,Trifolium pannonicum Jacq.,Trifolium,Fabaceae
+111,8,2,0.0,<20,Trifolium patens,Trifolium patens Schreb.,Trifolium,Fabaceae
+112,5063,633,0.9557661927330173,>=500,Trifolium pratense,Trifolium pratense L.,Trifolium,Fabaceae
+113,67,9,0.6666666666666666,50-199,Trifolium purpureum,Trifolium purpureum Loisel.,Trifolium,Fabaceae
+114,168,21,0.5714285714285714,50-199,Trifolium resupinatum,Trifolium resupinatum L.,Trifolium,Fabaceae
+115,8,1,0.0,<20,Trifolium scabrum,Trifolium scabrum L.,Trifolium,Fabaceae
+116,7,1,1.0,<20,Trifolium spumosum,Trifolium spumosum L.,Trifolium,Fabaceae
+117,3,1,0.0,<20,Trifolium squamosum,Trifolium squamosum L.,Trifolium,Fabaceae
+118,329,42,0.9285714285714286,200-499,Trifolium stellatum,Trifolium stellatum L.,Trifolium,Fabaceae
+119,8,2,0.0,<20,Trifolium striatum,Trifolium striatum L.,Trifolium,Fabaceae
+120,31,5,0.4,20-49,Trifolium subterraneum,Trifolium subterraneum L.,Trifolium,Fabaceae
+121,47,6,0.6666666666666666,20-49,Trifolium tomentosum,Trifolium tomentosum L.,Trifolium,Fabaceae
+122,2811,352,0.875,>=500,Punica granatum,Punica granatum L.,Punica,Lythraceae
+123,4285,536,0.9272388059701493,>=500,Alcea rosea,Alcea rosea L.,Alcea,Malvaceae
+124,234,30,0.5666666666666667,200-499,Althaea cannabina,Althaea cannabina L.,Althaea,Malvaceae
+125,744,94,0.7446808510638298,>=500,Althaea officinalis,Althaea officinalis L.,Althaea,Malvaceae
+126,903,114,0.8771929824561403,>=500,Nymphaea alba,Nymphaea alba L.,Nymphaea,Nymphaeaceae
+127,5,1,0.0,<20,Hunnemannia fumariifolia,Hunnemannia fumariifolia Sweet,Hunnemannia,Papaveraceae
+128,21,3,0.0,20-49,Papaver atlanticum,Papaver atlanticum (Ball) Coss.,Papaver,Papaveraceae
+129,5,1,1.0,<20,Papaver rupifragum,Papaver rupifragum Boiss. & Reut.,Papaver,Papaveraceae
+130,5,1,0.0,<20,Goniolimon tataricum,Goniolimon tataricum (L.) Boiss.,Goniolimon,Plumbaginaceae
+131,90,12,0.4166666666666667,50-199,Adonis aestivalis,Adonis aestivalis L.,Adonis,Ranunculaceae
+132,113,15,0.5333333333333333,50-199,Adonis annua,Adonis annua L.,Adonis,Ranunculaceae
+133,23,3,0.6666666666666666,20-49,Adonis flammea,Adonis flammea Jacq.,Adonis,Ranunculaceae
+134,7,1,0.0,<20,Adonis microcarpa,Adonis microcarpa DC.,Adonis,Ranunculaceae
+135,676,85,0.7647058823529411,>=500,Anemone coronaria,Anemone coronaria L.,Anemone,Ranunculaceae
+136,15,3,0.6666666666666666,<20,Anemone palmata,Anemone palmata L.,Anemone,Ranunculaceae
+137,33,5,0.4,20-49,Oldenlandia corymbosa,Oldenlandia corymbosa L.,Oldenlandia,Rubiaceae
+138,233,30,0.8333333333333334,200-499,Hyoscyamus albus,Hyoscyamus albus L.,Hyoscyamus,Solanaceae
+139,239,31,0.8064516129032258,200-499,Hyoscyamus niger,Hyoscyamus niger L.,Hyoscyamus,Solanaceae
+140,730,92,0.8913043478260869,>=500,Daphne gnidium,Daphne gnidium L.,Daphne,Thymelaeaceae
+141,661,83,0.8674698795180723,>=500,Daphne laureola,Daphne laureola L.,Daphne,Thymelaeaceae
+142,3,1,0.0,<20,Daphne oleoides,Daphne oleoides Schreb.,Daphne,Thymelaeaceae
+143,98,13,0.5384615384615384,50-199,Berula erecta,Berula erecta (Huds.) Coville,Berula,Apiaceae
+144,793,100,0.76,>=500,Chaerophyllum temulum,Chaerophyllum temulum L.,Chaerophyllum,Apiaceae
+145,4,1,0.0,<20,Daucus muricatus,Daucus muricatus (L.) L.,Daucus,Apiaceae
+146,170,22,0.6818181818181818,50-199,Meum athamanticum,Meum athamanticum Jacq.,Meum,Apiaceae
+147,25,4,0.25,20-49,Thapsia garganica,Thapsia garganica L.,Thapsia,Apiaceae
+148,485,61,0.7213114754098361,200-499,Thapsia villosa,Thapsia villosa L.,Thapsia,Apiaceae
+149,103,14,0.5,50-199,Valeriana calcitrapae,Valeriana calcitrapae L.,Valeriana,Caprifoliaceae
+150,15,2,0.0,<20,Valeriana cornucopiae,Valeriana cornucopiae L.,Valeriana,Caprifoliaceae
+151,2,1,0.0,<20,Pancratium canariense,Pancratium canariense Ker Gawl.,Pancratium,Amaryllidaceae
+152,1032,131,0.9389312977099237,>=500,Pancratium maritimum,Pancratium maritimum L.,Pancratium,Amaryllidaceae
+153,739,92,0.8260869565217391,>=500,Anthericum liliago,Anthericum liliago L.,Anthericum,Asparagaceae
+154,304,38,0.9473684210526315,200-499,Butomus umbellatus,Butomus umbellatus L.,Butomus,Butomaceae
+155,4,1,0.0,<20,Danthonia decumbens,Danthonia decumbens (L.) DC.,Danthonia,Poaceae
+156,16,3,0.6666666666666666,<20,Leersia oryzoides,Leersia oryzoides (L.) Sw.,Leersia,Poaceae
+157,14,2,0.5,<20,Phalaris coerulescens,Phalaris coerulescens Desf.,Phalaris,Poaceae
+158,122,16,0.8125,50-199,Scilla peruviana,Scilla peruviana L.,Scilla,Asparagaceae
+159,23,3,0.0,20-49,Elodea canadensis,Elodea canadensis Michx.,Elodea,Hydrocharitaceae
+160,15,2,0.5,<20,Neotinea maculata,Neotinea maculata (Desf.) Stearn,Neotinea,Orchidaceae
+161,1503,189,0.8835978835978836,>=500,Ophrys apifera,Ophrys apifera Huds.,Ophrys,Orchidaceae
+162,10,2,0.5,<20,Ophrys bombyliflora,Ophrys bombyliflora Link,Ophrys,Orchidaceae
+163,153,21,0.6190476190476191,50-199,Ophrys fusca,Ophrys fusca Link,Ophrys,Orchidaceae
+164,217,28,0.8571428571428571,200-499,Ophrys lutea,Ophrys lutea Cav.,Ophrys,Orchidaceae
+165,359,46,0.5434782608695652,200-499,Ophrys scolopax,Ophrys scolopax Cav.,Ophrys,Orchidaceae
+166,103,13,0.8461538461538461,50-199,Ophrys speculum,Ophrys speculum Link,Ophrys,Orchidaceae
+167,104,14,0.7857142857142857,50-199,Ophrys tenthredinifera,Ophrys tenthredinifera Willd.,Ophrys,Orchidaceae
+168,10,2,0.0,<20,Groenlandia densa,Groenlandia densa (L.) Fourr.,Groenlandia,Potamogetonaceae
+169,168,22,0.8636363636363636,50-199,Stellaria aquatica,Stellaria aquatica (L.) Scop.,Stellaria,Caryophyllaceae
+170,834,106,0.7075471698113207,>=500,Cirsium palustre,Cirsium palustre (L.) Scop.,Cirsium,Asteraceae
+171,2738,343,0.9591836734693877,>=500,Lamium galeobdolon,Lamium galeobdolon (L.) L.,Lamium,Lamiaceae
+172,2738,342,0.8450292397660819,>=500,Lavandula angustifolia,Lavandula angustifolia Mill.,Lavandula,Lamiaceae
+173,243,31,0.7741935483870968,200-499,Casuarina cunninghamiana,Casuarina cunninghamiana Miq.,Casuarina,Casuarinaceae
+174,242,31,0.6129032258064516,200-499,Trifolium rubens,Trifolium rubens L.,Trifolium,Fabaceae
+175,125,16,0.5,50-199,Falcaria vulgaris,Falcaria vulgaris Bernh.,Falcaria,Apiaceae
+176,8,2,0.0,<20,Hypericum triquetrifolium,Hypericum triquetrifolium Turra,Hypericum,Hypericaceae
+177,17,3,0.3333333333333333,<20,Wigandia urens,Wigandia urens (Ruiz & Pav.) Kunth,Wigandia,Namaceae
+178,26,4,0.25,20-49,Nymphaea lotus,Nymphaea lotus L.,Nymphaea,Nymphaeaceae
+179,8,2,0.0,<20,Sedum villosum,Sedum villosum L.,Sedum,Crassulaceae
+180,934,117,0.9145299145299145,>=500,Epipactis helleborine,Epipactis helleborine (L.) Crantz,Epipactis,Orchidaceae
+181,31,4,0.75,20-49,Thesium humifusum,Thesium humifusum DC.,Thesium,Thesiaceae
+182,7,1,0.0,<20,Vachellia etbaica,Vachellia etbaica (Schweinf.) Kyal. & Boatwr.,Vachellia,Fabaceae
+183,139,18,0.5,50-199,Valeriana angustifolia,Valeriana angustifolia Mill.,Valeriana,Caprifoliaceae
+184,31,4,0.0,20-49,Valeriana lecoqii,Valeriana lecoqii (Jord.) Christenh. & Byng,Valeriana,Caprifoliaceae
+185,117,15,0.4666666666666667,50-199,Sedum anglicum,Sedum anglicum Huds.,Sedum,Crassulaceae
+186,1303,163,0.5950920245398773,>=500,Petrosedum rupestre,Petrosedum rupestre (L.) P.V.Heath,Petrosedum,Crassulaceae
+187,204,27,0.9259259259259259,200-499,Ophrys insectifera,Ophrys insectifera L.,Ophrys,Orchidaceae
+188,210,28,0.5714285714285714,200-499,Freesia refracta,Freesia refracta (Jacq.) Klatt,Freesia,Iridaceae
+189,17,3,0.0,<20,Tuberaria lignosa,Tuberaria lignosa (Sweet) Samp.,Tuberaria,Cistaceae
+190,2017,253,0.9565217391304348,>=500,Tradescantia pallida,Tradescantia pallida (Rose) D.R.Hunt,Tradescantia,Commelinaceae
+191,8,2,0.0,<20,Cenchrus longispinus,Cenchrus longispinus (Hack.) Fernald,Cenchrus,Poaceae
+192,759,97,0.38144329896907214,>=500,Heptapleurum actinophyllum,Heptapleurum actinophyllum (Endl.) Lowry & G.M.Plunkett,Heptapleurum,Araliaceae
+193,2,1,0.0,<20,Cenchrus clandestinus,Cenchrus clandestinus (Hochst. ex Chiov.) Morrone,Cenchrus,Poaceae
+194,20,3,0.0,20-49,Cenchrus purpureus,Cenchrus purpureus (Schumach.) Morrone,Cenchrus,Poaceae
+195,309,39,0.7692307692307693,200-499,Cenchrus setaceus,Cenchrus setaceus (Forssk.) Morrone,Cenchrus,Poaceae
+196,351,44,0.7954545454545454,200-499,Anemone hortensis,Anemone hortensis L.,Anemone,Ranunculaceae
+197,100,13,0.3076923076923077,50-199,Tradescantia cerinthoides,Tradescantia cerinthoides Kunth,Tradescantia,Commelinaceae
+198,231,30,0.06666666666666667,200-499,Roemeria argemone,"Roemeria argemone (L.) C.Morales, R.Mend. & Romero García",Roemeria,Papaveraceae
+199,107,14,0.5,50-199,Roemeria sicula,"Roemeria sicula (Guss.) Galasso, Banfi, L.Sáez & Bartolucci",Roemeria,Papaveraceae
+200,4004,502,0.8605577689243028,>=500,Papaver rhoeas,Papaver rhoeas L.,Papaver,Papaveraceae
+201,410,52,0.23076923076923078,200-499,Papaver dubium,Papaver dubium L.,Papaver,Papaveraceae
+202,2447,307,0.8599348534201955,>=500,Papaver somniferum,Papaver somniferum L.,Papaver,Papaveraceae
+203,7207,901,0.9012208657047724,>=500,Daucus carota,Daucus carota L.,Daucus,Apiaceae
+204,1180,148,0.7837837837837838,>=500,Smilax aspera,Smilax aspera L.,Smilax,Smilacaceae
+205,10,2,0.5,<20,Aizoon canariense,Aizoon canariense L.,Aizoon,Aizoaceae
+206,3,1,0.0,<20,Zannichellia palustris,Zannichellia palustris L.,Zannichellia,Potamogetonaceae
+207,232,30,0.9333333333333333,200-499,Secale cereale,Secale cereale L.,Secale,Poaceae
+208,36,5,0.4,20-49,Cenchrus ciliaris,Cenchrus ciliaris L.,Cenchrus,Poaceae
+209,8,2,0.0,<20,Cenchrus echinatus,Cenchrus echinatus L.,Cenchrus,Poaceae
+210,32,4,0.0,20-49,Phalaris aquatica,Phalaris aquatica L.,Phalaris,Poaceae
+211,543,68,0.8382352941176471,>=500,Phalaris arundinacea,Phalaris arundinacea L.,Phalaris,Poaceae
+212,85,11,0.6363636363636364,50-199,Phalaris canariensis,Phalaris canariensis L.,Phalaris,Poaceae
+213,15,2,0.0,<20,Phalaris minor,Phalaris minor Retz.,Phalaris,Poaceae
+214,7,1,0.0,<20,Phalaris paradoxa,Phalaris paradoxa L.,Phalaris,Poaceae
+215,159,21,0.23809523809523808,50-199,Sedum hispanicum,Sedum hispanicum L.,Sedum,Crassulaceae
+216,19,3,0.3333333333333333,<20,Crotalaria juncea,Crotalaria juncea L.,Crotalaria,Fabaceae
+217,527,67,0.7164179104477612,>=500,Lupinus angustifolius,Lupinus angustifolius L.,Lupinus,Fabaceae
+218,70,9,0.7777777777777778,50-199,Lupinus luteus,Lupinus luteus L.,Lupinus,Fabaceae
+219,2,1,0.0,<20,Lupinus pilosus,Lupinus pilosus L.,Lupinus,Fabaceae
+220,65,9,0.5555555555555556,50-199,Lupinus albus,Lupinus albus L.,Lupinus,Fabaceae
+221,15,3,0.0,<20,Trifolium alexandrinum,Trifolium alexandrinum L.,Trifolium,Fabaceae
+222,622,78,0.7435897435897436,>=500,Trifolium dubium,Trifolium dubium Sibth.,Trifolium,Fabaceae
+223,7,2,0.5,<20,Trifolium glomeratum,Trifolium glomeratum L.,Trifolium,Fabaceae
+224,23,4,0.0,20-49,Trifolium nigrescens,Trifolium nigrescens Viv.,Trifolium,Fabaceae
+225,3353,420,0.9119047619047619,>=500,Trifolium repens,Trifolium repens L.,Trifolium,Fabaceae
+226,8,1,0.0,<20,Dalbergia melanoxylon,Dalbergia melanoxylon Guill. & Perr.,Dalbergia,Fabaceae
+227,566,71,0.352112676056338,>=500,Melilotus indicus,Melilotus indicus (L.) All.,Melilotus,Fabaceae
+228,788,99,0.7171717171717171,>=500,Melilotus officinalis,Melilotus officinalis (L.) Lam.,Melilotus,Fabaceae
+229,1028,128,0.8046875,>=500,Acacia dealbata,Acacia dealbata Link,Acacia,Fabaceae
+230,104,13,0.6153846153846154,50-199,Acacia longifolia,Acacia longifolia (Andrews) Willd.,Acacia,Fabaceae
+231,103,13,0.3076923076923077,50-199,Acacia mearnsii,Acacia mearnsii De Wild.,Acacia,Fabaceae
+232,45,6,0.0,20-49,Acacia pycnantha,Acacia pycnantha Benth.,Acacia,Fabaceae
+233,259,33,0.5757575757575758,200-499,Acacia retinodes,Acacia retinodes Schltdl.,Acacia,Fabaceae
+234,255,33,0.0,200-499,Barbarea verna,Barbarea verna (Mill.) Asch.,Barbarea,Brassicaceae
+235,26,4,0.0,20-49,Barbarea intermedia,Barbarea intermedia Boreau,Barbarea,Brassicaceae
+236,14,2,1.0,<20,Ranunculus minimus,Ranunculus minimus (L.) E.H.L.Krause,Ranunculus,Ranunculaceae
+237,3862,483,0.917184265010352,>=500,Fragaria vesca,Fragaria vesca L.,Fragaria,Rosaceae
+238,309,39,0.28205128205128205,200-499,Potentilla indica,Potentilla indica (Andrews) Th.Wolf,Potentilla,Rosaceae
+239,5333,668,0.9446107784431138,>=500,Valeriana rubra,Valeriana rubra L.,Valeriana,Caprifoliaceae
+240,97,14,0.35714285714285715,50-199,Guizotia abyssinica,Guizotia abyssinica (L.f.) Cass.,Guizotia,Asteraceae
+241,96,12,0.4166666666666667,50-199,Tagetes minuta,Tagetes minuta L.,Tagetes,Asteraceae
+242,3337,419,0.9379474940334129,>=500,Tagetes erecta,Tagetes erecta L.,Tagetes,Asteraceae
+243,1031,130,0.3076923076923077,>=500,Calendula arvensis,Calendula arvensis L.,Calendula,Asteraceae
+244,2787,348,0.8591954022988506,>=500,Lapsana communis,Lapsana communis L.,Lapsana,Asteraceae
+245,184,24,0.75,50-199,Carthamus tinctorius,Carthamus tinctorius L.,Carthamus,Asteraceae
+246,742,93,0.7849462365591398,>=500,Lactuca sativa,Lactuca sativa L.,Lactuca,Asteraceae
+247,3030,379,0.8073878627968337,>=500,Lactuca serriola,Lactuca serriola L.,Lactuca,Asteraceae
+248,3,1,0.0,<20,Arthraxon hispidus,Arthraxon hispidus (Thunb.) Makino,Arthraxon,Poaceae
+249,3,1,0.0,<20,Microchloa kunthii,Microchloa kunthii Desv.,Microchloa,Poaceae
+250,21,3,0.6666666666666666,20-49,Harpachne schimperi,Harpachne schimperi Hochst. ex A.Rich.,Harpachne,Poaceae
+251,19,3,0.3333333333333333,<20,Cedrela odorata,Cedrela odorata L.,Cedrela,Meliaceae
+252,10,2,0.0,<20,Aeschynomene americana,Aeschynomene americana L.,Aeschynomene,Fabaceae
+253,3,1,0.0,<20,Neltuma alba,Neltuma alba (Griseb.) C.E.Hughes & G.P.Lewis,Neltuma,Fabaceae
+254,14,2,0.5,<20,Neltuma juliflora,Neltuma juliflora (Sw.) Raf.,Neltuma,Fabaceae
+255,5,1,0.0,<20,Crotalaria spectabilis,Crotalaria spectabilis Roth,Crotalaria,Fabaceae
+256,5,1,0.0,<20,Crotalaria chrysochlora,Crotalaria chrysochlora Baker f. ex Harms,Crotalaria,Fabaceae
+257,4,1,0.0,<20,Crotalaria deflersii,Crotalaria deflersii Schweinf.,Crotalaria,Fabaceae
+258,24,3,1.0,20-49,Crotalaria polysperma,Crotalaria polysperma Kotschy,Crotalaria,Fabaceae
+259,4,1,0.0,<20,Crotalaria uguenensis,Crotalaria uguenensis Taub.,Crotalaria,Fabaceae
+260,5,1,0.0,<20,Crotalaria verrucosa,Crotalaria verrucosa L.,Crotalaria,Fabaceae
+261,9,2,0.0,<20,Lupinus perennis,Lupinus perennis L.,Lupinus,Fabaceae
+262,2243,281,0.9181494661921709,>=500,Lupinus polyphyllus,Lupinus polyphyllus Lindl.,Lupinus,Fabaceae
+263,5,1,0.0,<20,Dalbergia latifolia,Dalbergia latifolia Roxb.,Dalbergia,Fabaceae
+264,4,1,0.0,<20,Cordyla africana,Cordyla africana Lour.,Cordyla,Fabaceae
+265,15,2,0.0,<20,Vachellia xanthophloea,Vachellia xanthophloea (Benth.) Banfi & Galasso,Vachellia,Fabaceae
+266,21,3,0.3333333333333333,20-49,Vachellia drepanolobium,Vachellia drepanolobium (Harms ex Y.Sjöstedt) P.J.H.Hurter,Vachellia,Fabaceae
+267,8,1,0.0,<20,Vachellia hockii,Vachellia hockii (De Wild.) Seigler & Ebinger,Vachellia,Fabaceae
+268,8,1,0.0,<20,Acaciella angustissima,Acaciella angustissima (Mill.) Britton & Rose,Acaciella,Fabaceae
+269,15,3,0.3333333333333333,<20,Gomphocarpus integer,Gomphocarpus integer (N.E.Br.) Bullock,Gomphocarpus,Apocynaceae
+270,1952,245,0.8857142857142857,>=500,Trachelospermum jasminoides,Trachelospermum jasminoides (Lindl.) Lem.,Trachelospermum,Apocynaceae
+271,923,116,0.9224137931034483,>=500,Tradescantia spathacea,Tradescantia spathacea Sw.,Tradescantia,Commelinaceae
+272,48,6,0.16666666666666666,20-49,Gymnosporia putterlickioides,Gymnosporia putterlickioides Loes.,Gymnosporia,Celastraceae
+273,7,2,0.0,<20,Conostomium longitubum,Conostomium longitubum (Beck) Cufod.,Conostomium,Rubiaceae
+274,12,2,1.0,<20,Conostomium quadrangulare,Conostomium quadrangulare (Rendle) Cufod.,Conostomium,Rubiaceae
+275,10,2,0.5,<20,Mussaenda frondosa,Mussaenda frondosa L.,Mussaenda,Rubiaceae
+276,114,15,0.4666666666666667,50-199,Mussaenda erythrophylla,Mussaenda erythrophylla Schumach. & Thonn.,Mussaenda,Rubiaceae
+277,218,28,0.9285714285714286,200-499,Morinda citrifolia,Morinda citrifolia L.,Morinda,Rubiaceae
+278,3,1,0.0,<20,Pilocarpus racemosus,Pilocarpus racemosus Vahl,Pilocarpus,Rutaceae
+279,27,4,0.75,20-49,Pelargonium alchemilloides,Pelargonium alchemilloides (L.) L'Hér.,Pelargonium,Geraniaceae
+280,24,3,0.6666666666666666,20-49,Pelargonium quinquelobatum,Pelargonium quinquelobatum Hochst. ex A.Rich.,Pelargonium,Geraniaceae
+281,7,1,1.0,<20,Pelargonium glechomoides,Pelargonium glechomoides A.Rich.,Pelargonium,Geraniaceae
+282,139,19,0.7368421052631579,50-199,Gynura aurantiaca,Gynura aurantiaca (Blume) DC.,Gynura,Asteraceae
+283,12,2,0.0,<20,Gynura procumbens,Gynura procumbens (Lour.) Merr.,Gynura,Asteraceae
+284,21,3,0.0,20-49,Aspilia mossambicensis,Aspilia mossambicensis (Oliv.) Wild,Aspilia,Asteraceae
+285,4,1,0.0,<20,Aspilia pluriseta,Aspilia pluriseta Schweinf. ex Engl.,Aspilia,Asteraceae
+286,14,3,0.3333333333333333,<20,Schkuhria pinnata,Schkuhria pinnata (Lam.) Kuntze ex Thell.,Schkuhria,Asteraceae
+287,17,3,0.0,<20,Montanoa hibiscifolia,Montanoa hibiscifolia Benth.,Montanoa,Asteraceae
+288,8,2,0.0,<20,Acalypha crenata,Acalypha crenata Hochst. ex A.Rich.,Acalypha,Euphorbiaceae
+289,151,20,0.8,50-199,Acalypha hispida,Acalypha hispida Burm.f.,Acalypha,Euphorbiaceae
+290,2,1,0.0,<20,Phyllanthus fischeri,Phyllanthus fischeri Pax,Phyllanthus,Phyllanthaceae
+291,4,1,0.0,<20,Phyllanthus suffrutescens,Phyllanthus suffrutescens Pax,Phyllanthus,Phyllanthaceae
+292,40,5,0.8,20-49,Phyllanthus acidus,Phyllanthus acidus (L.) Skeels,Phyllanthus,Phyllanthaceae
+293,72,9,0.6666666666666666,50-199,Phyllanthus amarus,Phyllanthus amarus Schumach. & Thonn.,Phyllanthus,Phyllanthaceae
+294,75,10,0.7,50-199,Triadica sebifera,Triadica sebifera (L.) Small,Triadica,Euphorbiaceae
+295,37,5,0.2,20-49,Petiveria alliacea,Petiveria alliacea L.,Petiveria,Phytolaccaceae
+296,128,16,0.75,50-199,Peperomia pellucida,Peperomia pellucida (L.) Kunth,Peperomia,Piperaceae
+297,15,3,0.0,<20,Guaiacum officinale,Guaiacum officinale L.,Guaiacum,Zygophyllaceae
+298,32,5,0.0,20-49,Hypericum annulatum,Hypericum annulatum Moris,Hypericum,Hypericaceae
+299,140,19,0.631578947368421,50-199,Mussaenda philippica,Mussaenda philippica A.Rich.,Mussaenda,Rubiaceae
+300,6,1,1.0,<20,Boscia mossambicensis,Boscia mossambicensis Klotzsch,Boscia,Capparaceae
+301,7,1,0.0,<20,Boscia coriacea,Boscia coriacea Graells,Boscia,Capparaceae
+302,10,2,0.0,<20,Mecardonia procumbens,Mecardonia procumbens (Mill.) Small,Mecardonia,Plantaginaceae
+303,7,2,0.0,<20,Browallia americana,Browallia americana L.,Browallia,Solanaceae
+304,21,3,0.0,20-49,Acacia mangium,Acacia mangium Willd.,Acacia,Fabaceae
+305,97,13,0.3076923076923077,50-199,Casuarina equisetifolia,Casuarina equisetifolia L.,Casuarina,Casuarinaceae
+306,4,1,1.0,<20,Aristea abyssinica,Aristea abyssinica Pax,Aristea,Iridaceae
+307,3,1,0.0,<20,Aristea ecklonii,Aristea ecklonii Baker,Aristea,Iridaceae
+308,3,1,0.0,<20,Erianthemum dregei,Erianthemum dregei (Eckl. & Zeyh.) Tiegh.,Erianthemum,Loranthaceae
+309,5,1,0.0,<20,Cucurbita ficifolia,Cucurbita ficifolia Bouché,Cucurbita,Cucurbitaceae
+310,1438,181,0.6906077348066298,>=500,Cucurbita pepo,Cucurbita pepo L.,Cucurbita,Cucurbitaceae
+311,30,4,0.5,20-49,Luffa acutangula,Luffa acutangula (L.) Roxb.,Luffa,Cucurbitaceae
+312,112,15,0.3333333333333333,50-199,Lagenaria siceraria,Lagenaria siceraria (Molina) Standl.,Lagenaria,Cucurbitaceae
+313,8,2,0.5,<20,Lagenaria sphaerica,Lagenaria sphaerica (Sond.) Naudin,Lagenaria,Cucurbitaceae
+314,3,1,0.0,<20,Asystasia riparia,Asystasia riparia Lindau,Asystasia,Acanthaceae
+315,85,11,0.7272727272727273,50-199,Barringtonia asiatica,Barringtonia asiatica (L.) Kurz,Barringtonia,Lecythidaceae
+316,199,26,0.7692307692307693,50-199,Couroupita guianensis,Couroupita guianensis Aubl.,Couroupita,Lecythidaceae
+317,6,1,0.0,<20,Asystasia charmian,Asystasia charmian S.Moore,Asystasia,Acanthaceae
+318,8,1,0.0,<20,Raphia farinifera,Raphia farinifera (Gaertn.) Hyl.,Raphia,Arecaceae
+319,1730,217,0.9447004608294931,>=500,Zamioculcas zamiifolia,Zamioculcas zamiifolia (G.Lodd.) Engl.,Zamioculcas,Araceae
+320,24,3,0.0,20-49,Kniphofia linearifolia,Kniphofia linearifolia Baker,Kniphofia,Asphodelaceae
+321,7,1,0.0,<20,Smilax anceps,Smilax anceps Willd.,Smilax,Smilacaceae
+322,78,11,0.7272727272727273,50-199,Vanilla planifolia,Vanilla planifolia Andrews,Vanilla,Orchidaceae
+323,7,1,0.0,<20,Ansellia africana,Ansellia africana Lindl.,Ansellia,Orchidaceae
+324,14,2,0.5,<20,Hypericum balearicum,Hypericum balearicum L.,Hypericum,Hypericaceae
+325,319,41,0.5121951219512195,200-499,Ophrys holosericea,Ophrys holosericea (Burm.f.) Greuter,Ophrys,Orchidaceae
+326,5,1,0.0,<20,Odontites longiflorus,Odontites longiflorus (Vahl) Webb,Odontites,Orobanchaceae
+327,15,3,0.0,<20,Pyracantha koidzumii,Pyracantha koidzumii (Hayata) Rehder,Pyracantha,Rosaceae
+328,175,23,0.6956521739130435,50-199,Cicerbita plumieri,Cicerbita plumieri (L.) Kirschl.,Cicerbita,Asteraceae
+329,4,1,0.0,<20,Aizoanthemopsis hispanica,Aizoanthemopsis hispanica (L.) Klak,Aizoanthemopsis,Aizoaceae
+330,141,18,0.6666666666666666,50-199,Phedimus aizoon,Phedimus aizoon (L.) 't Hart,Phedimus,Crassulaceae
+331,219,28,0.4642857142857143,200-499,Phedimus spurius,Phedimus spurius (M.Bieb.) 't Hart,Phedimus,Crassulaceae
+332,229,29,0.3103448275862069,200-499,Cereus jamacaru,Cereus jamacaru DC.,Cereus,Cactaceae
+333,250,32,0.4375,200-499,Sedum pachyphyllum,Sedum pachyphyllum Rose,Sedum,Crassulaceae
+334,47,6,0.3333333333333333,20-49,Sedum dendroideum,Sedum dendroideum Moc. & Sessé ex DC.,Sedum,Crassulaceae
+335,3,1,0.0,<20,Liriodendron chinense,Liriodendron chinense (Hemsl.) Sarg.,Liriodendron,Magnoliaceae
+336,124,16,0.4375,50-199,Atocion rupestre,Atocion rupestre (L.) Oxelman,Atocion,Caryophyllaceae
+337,66,9,0.4444444444444444,50-199,Tagetes tenuifolia,Tagetes tenuifolia Cav.,Tagetes,Asteraceae
+338,2385,299,0.8461538461538461,>=500,Aegopodium podagraria,Aegopodium podagraria L.,Aegopodium,Apiaceae
+339,82,11,0.45454545454545453,50-199,Acacia melanoxylon,Acacia melanoxylon R.Br.,Acacia,Fabaceae
+340,83,11,0.36363636363636365,50-199,Acacia saligna,Acacia saligna (Labill.) H.L.Wendl.,Acacia,Fabaceae
+341,8,2,0.0,<20,Patzkea paniculata,Patzkea paniculata (L.) G.H.Loos,Patzkea,Poaceae
+342,75,10,0.0,50-199,Salvia abrotanoides,Salvia abrotanoides (Kar.) Sytsma,Salvia,Lamiaceae
+343,50,8,0.375,50-199,Ophrys × arachnitiformis,Ophrys × arachnitiformis Gren. & M.Philippe,Ophrys,Orchidaceae
+344,179,23,0.5217391304347826,50-199,Erechtites hieraciifolius,Erechtites hieraciifolius (L.) Raf. ex DC.,Erechtites,Asteraceae
+345,47,7,0.5714285714285714,20-49,Cenchrus longisetus,Cenchrus longisetus M.C.Johnst.,Cenchrus,Poaceae
+346,9,2,0.0,<20,Nothofagus obliqua,Nothofagus obliqua (Mirb.) Oerst.,Nothofagus,Nothofagaceae
+347,40,6,0.3333333333333333,20-49,Carthamus carduncellus,Carthamus carduncellus L.,Carthamus,Asteraceae
+348,64,9,0.8888888888888888,50-199,Carthamus mitissimus,Carthamus mitissimus L.,Carthamus,Asteraceae
+349,68,9,0.1111111111111111,50-199,Chaerophyllum aureum,Chaerophyllum aureum L.,Chaerophyllum,Apiaceae
+350,230,30,0.5333333333333333,200-499,Chaerophyllum hirsutum,Chaerophyllum hirsutum L.,Chaerophyllum,Apiaceae
+351,20,3,0.0,20-49,Chaerophyllum villarsii,Chaerophyllum villarsii W.D.J.Koch,Chaerophyllum,Apiaceae
+352,7,2,0.0,<20,Cirsium alsophilum,Cirsium alsophilum (Pollini) Soldano,Cirsium,Asteraceae
+353,10,2,0.0,<20,Cirsium canum,Cirsium canum (L.) All.,Cirsium,Asteraceae
+354,24,3,0.0,20-49,Cirsium dissectum,Cirsium dissectum (L.) Hill,Cirsium,Asteraceae
+355,784,99,0.8282828282828283,>=500,Lophiolepis eriophora,"Lophiolepis eriophora (L.) Del Guacchio, Bureš, Iamonico & P.Caputo",Lophiolepis,Asteraceae
+356,112,15,0.8666666666666667,50-199,Cirsium erisithales,Cirsium erisithales (Jacq.) Scop.,Cirsium,Asteraceae
+357,15,2,0.0,<20,Lophiolepis ferox,"Lophiolepis ferox (L.) Del Guacchio, Bureš, Iamonico & P.Caputo",Lophiolepis,Asteraceae
+358,4,1,0.0,<20,Cirsium filipendulum,Cirsium filipendulum Lange,Cirsium,Asteraceae
+359,2,1,0.0,<20,Cirsium glabrum,Cirsium glabrum DC.,Cirsium,Asteraceae
+360,179,23,0.782608695652174,50-199,Cirsium heterophyllum,Cirsium heterophyllum (L.) Hill,Cirsium,Asteraceae
+361,5,1,0.0,<20,Lophiolepis morisiana,"Lophiolepis morisiana (Rchb.f.) Del Guacchio, Bureš, Iamonico & P.Caputo",Lophiolepis,Asteraceae
+362,681,86,0.8837209302325582,>=500,Cirsium oleraceum,Cirsium oleraceum (L.) Scop.,Cirsium,Asteraceae
+363,101,13,0.38461538461538464,50-199,Cirsium rivulare,Cirsium rivulare (Jacq.) All.,Cirsium,Asteraceae
+364,46,6,0.0,20-49,Cirsium tuberosum,Cirsium tuberosum (L.) All.,Cirsium,Asteraceae
+365,34,5,0.8,20-49,Collomia grandiflora,Collomia grandiflora Douglas ex Lindl.,Collomia,Polemoniaceae
+366,889,112,0.48214285714285715,>=500,Cucurbita maxima,Cucurbita maxima Duchesne,Cucurbita,Cucurbitaceae
+367,11,2,0.0,<20,Cymbalaria aequitriloba,Cymbalaria aequitriloba (Viv.) A.Chev.,Cymbalaria,Plantaginaceae
+368,2,1,0.0,<20,Cymbalaria hepaticifolia,Cymbalaria hepaticifolia (Poir.) Wettst.,Cymbalaria,Plantaginaceae
+369,135,18,0.6666666666666666,50-199,Cytinus hypocistis,Cytinus hypocistis (L.) L.,Cytinus,Cytinaceae
+370,82,11,1.0,50-199,Cytinus ruber,Cytinus ruber (Fourr.) Fritsch,Cytinus,Cytinaceae
+371,63,8,0.375,50-199,Daphne alpina,Daphne alpina L.,Daphne,Thymelaeaceae
+372,180,23,0.6521739130434783,50-199,Daphne cneorum,Daphne cneorum L.,Daphne,Thymelaeaceae
+373,732,92,0.7608695652173914,>=500,Daphne mezereum,Daphne mezereum L.,Daphne,Thymelaeaceae
+374,31,4,0.25,20-49,Daphne striata,Daphne striata Tratt.,Daphne,Thymelaeaceae
+375,34,5,0.8,20-49,Cleretum bellidiforme,Cleretum bellidiforme (Burm.f.) G.D.Rowley,Cleretum,Aizoaceae
+376,329,42,0.9047619047619048,200-499,Dryas octopetala,Dryas octopetala L.,Dryas,Rosaceae
+377,42,6,0.16666666666666666,20-49,Dryopteris carthusiana,Dryopteris carthusiana (Vill.) H.P.Fuchs,Dryopteris,Dryopteridaceae
+378,28,4,0.0,20-49,Dryopteris cristata,Dryopteris cristata (L.) A.Gray,Dryopteris,Dryopteridaceae
+379,25,4,0.0,20-49,Dryopteris dilatata,Dryopteris dilatata (Hoffm.) A.Gray,Dryopteris,Dryopteridaceae
+380,14,2,0.5,<20,Dryopteris expansa,Dryopteris expansa (C.Presl) Fraser-Jenk. & Jermy,Dryopteris,Dryopteridaceae
+381,14,2,0.0,<20,Dryopteris villarii,Dryopteris villarii (Bellardi) Woyn. ex Schinz & Thell.,Dryopteris,Dryopteridaceae
+382,169,22,0.7272727272727273,50-199,Empetrum nigrum,Empetrum nigrum L.,Empetrum,Ericaceae
+383,354,45,0.7777777777777778,200-499,Epipactis atrorubens,Epipactis atrorubens (Hoffm.) Besser,Epipactis,Orchidaceae
+384,18,3,0.6666666666666666,<20,Epipactis leptochila,Epipactis leptochila (Godfery) Godfery,Epipactis,Orchidaceae
+385,15,2,0.0,<20,Epipactis microphylla,Epipactis microphylla (Ehrh.) Sw.,Epipactis,Orchidaceae
+386,21,3,0.6666666666666666,20-49,Epipactis muelleri,Epipactis muelleri Godfery,Epipactis,Orchidaceae
+387,245,31,0.9032258064516129,200-499,Epipactis palustris,Epipactis palustris (L.) Crantz,Epipactis,Orchidaceae
+388,4,1,0.0,<20,Epipactis phyllanthes,Epipactis phyllanthes G.E.Sm.,Epipactis,Orchidaceae
+389,21,3,0.0,20-49,Epipactis purpurata,Epipactis purpurata Sm.,Epipactis,Orchidaceae
+390,36,5,0.0,20-49,Erucastrum gallicum,Erucastrum gallicum (Willd.) O.E.Schulz,Erucastrum,Brassicaceae
+391,216,28,0.5714285714285714,200-499,Hirschfeldia incana,Hirschfeldia incana (L.) Lagr.-Foss.,Hirschfeldia,Brassicaceae
+392,78,10,0.0,50-199,Erucastrum nasturtiifolium,Erucastrum nasturtiifolium (Poir.) O.E.Schulz,Erucastrum,Brassicaceae
+393,23,3,0.3333333333333333,20-49,Valeriana graciliflora,Valeriana graciliflora (Fisch. & C.A.Mey.) Byng & Christenh.,Valeriana,Caprifoliaceae
+394,68,9,0.0,50-199,Fragaria moschata,Fragaria moschata Duchesne ex Weston,Fragaria,Rosaceae
+395,47,7,0.5714285714285714,20-49,Freesia × kewensis,Freesia × kewensis J.Wright bis,Freesia,Iridaceae
+396,9,2,0.0,<20,Galega orientalis,Galega orientalis Lam.,Galega,Fabaceae
+397,39,5,1.0,20-49,Geropogon hybridus,Geropogon hybridus (L.) Sch.Bip.,Geropogon,Asteraceae
+398,64,9,0.3333333333333333,50-199,Gomphocarpus fruticosus,Gomphocarpus fruticosus (L.) W.T.Aiton,Gomphocarpus,Apocynaceae
+399,219,28,0.7857142857142857,200-499,Gomphocarpus physocarpus,Gomphocarpus physocarpus E.Mey.,Gomphocarpus,Apocynaceae
+400,179,24,0.16666666666666666,50-199,Veronica × andersonii,Veronica × andersonii Hérincq,Veronica,Plantaginaceae
+401,28,4,0.25,20-49,Veronica brachysiphon,Veronica brachysiphon (Summerh.) Bean,Veronica,Plantaginaceae
+402,3,1,0.0,<20,Veronica ochracea,Veronica ochracea (Ashwin) Garn.-Jones,Veronica,Plantaginaceae
+403,502,63,0.8888888888888888,>=500,Veronica salicifolia,Veronica salicifolia G.Forst.,Veronica,Plantaginaceae
+404,7,1,1.0,<20,Helicodiceros muscivorus,Helicodiceros muscivorus (L.f.) Engl.,Helicodiceros,Araceae
+405,420,53,0.7358490566037735,200-499,Hippophae rhamnoides,Hippophae rhamnoides L.,Hippophae,Elaeagnaceae
+406,1941,244,0.7868852459016393,>=500,Hypericum calycinum,Hypericum calycinum L.,Hypericum,Hypericaceae
+407,6,1,0.0,<20,Hypericum coris,Hypericum coris L.,Hypericum,Hypericaceae
+408,27,4,0.75,20-49,Hypericum elodes,Hypericum elodes L.,Hypericum,Hypericaceae
+409,6,1,0.0,<20,Hypericum × inodorum,Hypericum × inodorum Mill.,Hypericum,Hypericaceae
+410,289,37,0.24324324324324326,200-499,Hypericum maculatum,Hypericum maculatum Crantz,Hypericum,Hypericaceae
+411,31,5,0.2,20-49,Hypericum nummularium,Hypericum nummularium L.,Hypericum,Hypericaceae
+412,73,10,0.3,50-199,Hypericum pulchrum,Hypericum pulchrum L.,Hypericum,Hypericaceae
+413,61,8,0.125,50-199,Hypericum richeri,Hypericum richeri Vill.,Hypericum,Hypericaceae
+414,38,5,0.6,20-49,Dierama pulcherrimum,Dierama pulcherrimum (Hook.f.) Baker,Dierama,Iridaceae
+415,10,2,0.5,<20,Euphrosyne xanthiifolia,Euphrosyne xanthiifolia (Nutt.) A.Gray,Iva,Asteraceae
+416,1504,190,1.0,>=500,Kniphofia uvaria,Kniphofia uvaria (L.) Oken,Kniphofia,Asphodelaceae
+417,350,45,0.8888888888888888,200-499,Cicerbita alpina,Cicerbita alpina (L.) Wallr.,Cicerbita,Asteraceae
+418,7,1,0.0,<20,Cicerbita macrophylla,Cicerbita macrophylla (Willd.) Wallr.,Cicerbita,Asteraceae
+419,102,13,0.46153846153846156,50-199,Lactuca viminea,Lactuca viminea (L.) J.Presl & C.Presl,Lactuca,Asteraceae
+420,1671,208,0.9134615384615384,>=500,Lamium album,Lamium album L.,Lamium,Lamiaceae
+421,1811,227,0.7312775330396476,>=500,Lamium maculatum,Lamium maculatum (L.) L.,Lamium,Lamiaceae
+422,450,57,0.9473684210526315,200-499,Lathraea clandestina,Lathraea clandestina L.,Lathraea,Orobanchaceae
+423,271,35,0.9428571428571428,200-499,Lathraea squamaria,Lathraea squamaria L.,Lathraea,Orobanchaceae
+424,2,1,0.0,<20,Lavandula × intermedia,Lavandula × intermedia Emeric ex Loisel.,Lavandula,Lamiaceae
+425,379,48,0.2708333333333333,200-499,Lavandula latifolia,Lavandula latifolia Medik.,Lavandula,Lamiaceae
+426,49,7,1.0,20-49,Limnanthes douglasii,Limnanthes douglasii R.Br.,Limnanthes,Limnanthaceae
+427,2100,263,0.908745247148289,>=500,Liriodendron tulipifera,Liriodendron tulipifera L.,Liriodendron,Magnoliaceae
+428,103,14,0.21428571428571427,50-199,Lupinus arboreus,Lupinus arboreus Sims,Lupinus,Fabaceae
+429,21,3,0.0,20-49,Lupinus × regalis,Lupinus × regalis Bergmans,Lupinus,Fabaceae
+430,347,44,0.7272727272727273,200-499,Maianthemum bifolium,Maianthemum bifolium (L.) F.W.Schmidt,Maianthemum,Asparagaceae
+431,76,10,0.0,50-199,Melilotus altissimus,Melilotus altissimus Thuill.,Melilotus,Fabaceae
+432,8,1,0.0,<20,Melilotus neapolitanus,Melilotus neapolitanus Ten.,Melilotus,Fabaceae
+433,48,6,0.5,20-49,Mercurialis tomentosa,Mercurialis tomentosa L.,Mercurialis,Euphorbiaceae
+434,163,21,0.6666666666666666,50-199,Moehringia ciliata,Moehringia ciliata (Scop.) Dalla Torre,Moehringia,Caryophyllaceae
+435,74,10,0.9,50-199,Moehringia muscosa,Moehringia muscosa L.,Moehringia,Caryophyllaceae
+436,5,1,0.0,<20,Moehringia pentandra,Moehringia pentandra J.Gay,Moehringia,Caryophyllaceae
+437,117,15,0.8,50-199,Narthecium ossifragum,Narthecium ossifragum (L.) Huds.,Narthecium,Nartheciaceae
+438,28,4,0.75,20-49,Neotinea lactea,"Neotinea lactea (Poir.) R.M.Bateman, Pridgeon & M.W.Chase",Neotinea,Orchidaceae
+439,344,44,0.9772727272727273,200-499,Neotinea ustulata,"Neotinea ustulata (L.) R.M.Bateman, Pridgeon & M.W.Chase",Neotinea,Orchidaceae
+440,32,5,0.6,20-49,Noccaea caerulescens,Noccaea caerulescens (J.Presl & C.Presl) F.K.Mey.,Noccaea,Brassicaceae
+441,8,1,0.0,<20,Noccaea montana,Noccaea montana (L.) F.K.Mey.,Noccaea,Brassicaceae
+442,65,9,0.8888888888888888,50-199,Noccaea rotundifolia,Noccaea rotundifolia (L.) Moench,Noccaea,Brassicaceae
+443,74,10,0.1,50-199,Nymphaea candida,Nymphaea candida C.Presl,Nymphaea,Nymphaeaceae
+444,72,10,0.6,50-199,Nymphoides peltata,Nymphoides peltata (S.G.Gmel.) Kuntze,Nymphoides,Menyanthaceae
+445,247,32,0.40625,200-499,Ophrys sphegodes,Ophrys sphegodes Mill.,Ophrys,Orchidaceae
+446,6,1,0.0,<20,Ophrys sphegodes,Ophrys sphegodes J.J.Wood,Ophrys,Orchidaceae
+447,2,1,0.0,<20,Bourreria andrieuxii,Bourreria andrieuxii (A.DC.) Hemsl.,Bourreria,Ehretiaceae
+448,104,14,0.8571428571428571,50-199,Ophrys bertolonii,Ophrys bertolonii Moretti,Ophrys,Orchidaceae
+449,13,2,0.0,<20,Ophrys × flavicans,Ophrys × flavicans Vis.,Ophrys,Orchidaceae
+450,27,4,0.5,20-49,Ophrys sphegodes,Ophrys sphegodes (Rchb.f.) A.Bolòs,Ophrys,Orchidaceae
+451,3,1,0.0,<20,Alibertia edulis,Alibertia edulis (Rich.) A.Rich. ex DC.,Alibertia,Rubiaceae
+452,120,16,0.375,50-199,Ophrys sphegodes,Ophrys sphegodes (Sennen) Sanz & Nuet,Ophrys,Orchidaceae
+453,4,1,0.0,<20,Ophrys sphegodes,Ophrys sphegodes (H.Baumann & Künkele) P.J.Cribb,Ophrys,Orchidaceae
+454,5,1,1.0,<20,Ophrys fusca,Ophrys fusca (Viv.) Arcang.,Ophrys,Orchidaceae
+455,38,5,0.0,20-49,Thelypteris limbosperma,Thelypteris limbosperma (All.) H.P.Fuchs,Thelypteris,Thelypteridaceae
+456,23,3,0.0,20-49,Eriocapitella × hybrida,Eriocapitella × hybrida (L.H.Bailey) Christenh. & Byng,Eriocapitella,Ranunculaceae
+457,1348,169,0.8520710059171598,>=500,Pulsatilla alpina,Pulsatilla alpina (L.) Chaz.,Pulsatilla,Ranunculaceae
+458,44,6,0.5,20-49,Pancratium illyricum,Pancratium illyricum L.,Pancratium,Amaryllidaceae
+459,123,16,0.4375,50-199,Anemonoides apennina,Anemonoides apennina (L.) Holub,Anemonoides,Ranunculaceae
+460,35,5,0.0,20-49,Anemonoides baldensis,"Anemonoides baldensis (L.) Galasso, Banfi & Soldano",Anemonoides,Ranunculaceae
+461,318,41,0.5365853658536586,200-499,Oreomecon alpina,"Oreomecon alpina (L.) Banfi, Bartolucci, J.-M.Tison & Galasso",Oreomecon,Papaveraceae
+462,30,4,0.0,20-49,Oreomecon crocea,"Oreomecon crocea (Ledeb.) Banfi, Bartolucci, J.-M.Tison & Galasso",Oreomecon,Papaveraceae
+463,873,110,0.5545454545454546,>=500,Papaver orientale,Papaver orientale L.,Papaver,Papaveraceae
+464,96,12,0.0,50-199,Papaver setiferum,Papaver setiferum Goldblatt,Papaver,Papaveraceae
+465,3,1,0.0,<20,Didymopanax morototoni,Didymopanax morototoni (Aubl.) Decne. & Planch.,Didymopanax,Araliaceae
+466,16,3,0.0,<20,Pulsatilla halleri,Pulsatilla halleri (All.) Willd.,Pulsatilla,Ranunculaceae
+467,1949,245,0.9387755102040817,>=500,Hepatica nobilis,Hepatica nobilis Schreb.,Hepatica,Ranunculaceae
+468,362,46,0.15217391304347827,200-499,Pelargonium × hybridum,Pelargonium × hybridum (L.) L'Hér.,Pelargonium,Geraniaceae
+469,1022,128,0.2734375,>=500,Pelargonium inquinans,Pelargonium inquinans (L.) L'Hér.,Pelargonium,Geraniaceae
+470,14,2,0.0,<20,Pulsatilla montana,Pulsatilla montana (Hoppe) Rchb.,Pulsatilla,Ranunculaceae
+471,3388,423,0.9361702127659575,>=500,Anemonoides nemorosa,Anemonoides nemorosa (L.) Holub,Anemonoides,Ranunculaceae
+472,646,81,0.6172839506172839,>=500,Pulsatilla vulgaris,Pulsatilla vulgaris Mill.,Pulsatilla,Ranunculaceae
+473,71,10,0.4,50-199,Pulsatilla rubra,Pulsatilla rubra (Lam.) Delarbre,Pulsatilla,Ranunculaceae
+474,3,1,0.0,<20,Phedimus stellatus,Phedimus stellatus (L.) Raf.,Phedimus,Crassulaceae
+475,471,60,0.13333333333333333,200-499,Anemonoides sylvestris,"Anemonoides sylvestris (L.) Galasso, Banfi & Soldano",Anemonoides,Ranunculaceae
+476,34,5,0.2,20-49,Anemonoides trifolia,Anemonoides trifolia (L.) Holub,Anemonoides,Ranunculaceae
+477,178,23,0.6086956521739131,50-199,Pulsatilla vernalis,Pulsatilla vernalis (L.) Mill.,Pulsatilla,Ranunculaceae
+478,2,1,0.0,<20,Angelica heterocarpa,Angelica heterocarpa M.J.Lloyd,Angelica,Apiaceae
+479,14,2,0.0,<20,Angelica razulii,Angelica razulii Gouan,Angelica,Apiaceae
+480,1756,220,0.7545454545454545,>=500,Angelica sylvestris,Angelica sylvestris L.,Angelica,Apiaceae
+481,2,1,0.0,<20,Pleurospermum austriacum,Pleurospermum austriacum (L.) Hoffm.,Pleurospermum,Apiaceae
+482,15,3,0.3333333333333333,<20,Sasa palmata,Sasa palmata (Burb.) E.G.Camus,Sasa,Poaceae
+483,151,20,0.35,50-199,Anthericum ramosum,Anthericum ramosum L.,Anthericum,Asparagaceae
+484,3260,409,0.9095354523227384,>=500,Pyracantha coccinea,Pyracantha coccinea M.Roem.,Pyracantha,Rosaceae
+485,41,6,0.0,20-49,Pyracantha crenulata,Pyracantha crenulata (D.Don) M.Roem.,Pyracantha,Rosaceae
+486,120,15,0.4,50-199,Holodiscus discolor,Holodiscus discolor (Pursh) Maxim.,Holodiscus,Rosaceae
+487,15,2,0.0,<20,Sagittaria graminea,Sagittaria graminea Michx.,Sagittaria,Alismataceae
+488,79,10,0.6,50-199,Sagittaria latifolia,Sagittaria latifolia Willd.,Sagittaria,Alismataceae
+489,63,9,0.4444444444444444,50-199,Sagittaria sagittifolia,Sagittaria sagittifolia L.,Sagittaria,Alismataceae
+490,109,14,0.5714285714285714,50-199,Diascia rigescens,Diascia rigescens E.Mey. ex Benth.,Diascia,Scrophulariaceae
+491,2,1,0.0,<20,Diascia vigilis,Diascia vigilis Hilliard & B.L.Burtt,Diascia,Scrophulariaceae
+492,104,14,0.42857142857142855,50-199,Sedum sarmentosum,Sedum sarmentosum Bunge,Sedum,Crassulaceae
+493,22,3,0.3333333333333333,20-49,Sedum alpestre,Sedum alpestre Vill.,Sedum,Crassulaceae
+494,3,1,0.0,<20,Sedum annuum,Sedum annuum L.,Sedum,Crassulaceae
+495,105,14,0.35714285714285715,50-199,Phedimus kamtschaticus,Phedimus kamtschaticus (Fisch.) 't Hart,Phedimus,Crassulaceae
+496,63,8,0.375,50-199,Sedum mexicanum,Sedum mexicanum Britton,Sedum,Crassulaceae
+497,94,12,0.08333333333333333,50-199,Petrosedum ochroleucum,Petrosedum ochroleucum (Chaix) Niederle,Petrosedum,Crassulaceae
+498,258,33,0.18181818181818182,200-499,Sedum sexangulare,Sedum sexangulare L.,Sedum,Crassulaceae
+499,433,55,0.8,200-499,Metasequoia glyptostroboides,Metasequoia glyptostroboides Hu & W.C.Cheng,Metasequoia,Cupressaceae
+500,235,30,0.6666666666666666,200-499,Telekia speciosa,Telekia speciosa (Schreb.) Baumg.,Telekia,Asteraceae
+501,18,3,0.0,<20,Thesium alpinum,Thesium alpinum L.,Thesium,Thesiaceae
+502,8,1,0.0,<20,Thesium linophyllon,Thesium linophyllon L.,Thesium,Thesiaceae
+503,30,5,0.0,20-49,Tradescantia × andersoniana,Tradescantia × andersoniana W.Ludw. & Rohweder,Tradescantia,Commelinaceae
+504,1118,141,0.9432624113475178,>=500,Tradescantia virginiana,Tradescantia virginiana L.,Tradescantia,Commelinaceae
+505,145,19,0.42105263157894735,50-199,Trifolium alpestre,Trifolium alpestre L.,Trifolium,Fabaceae
+506,290,37,0.972972972972973,200-499,Trifolium alpinum,Trifolium alpinum L.,Trifolium,Fabaceae
+507,11,2,0.0,<20,Trifolium pallescens,Trifolium pallescens Schreb.,Trifolium,Fabaceae
+508,8,2,0.0,<20,Trifolium spadiceum,Trifolium spadiceum L.,Trifolium,Fabaceae
+509,2,1,0.0,<20,Trifolium thalii,Trifolium thalii Vill.,Trifolium,Fabaceae
+510,13,2,0.0,<20,Viscaria alpina,Viscaria alpina (L.) G.Don,Viscaria,Caryophyllaceae
+511,132,17,0.7058823529411765,50-199,Viscaria vulgaris,Viscaria vulgaris Bernh.,Viscaria,Caryophyllaceae
+512,2199,274,0.9014598540145985,>=500,Eriocapitella hupehensis,Eriocapitella hupehensis (É.Lemoine) Christenh. & Byng,Eriocapitella,Ranunculaceae
+513,6,1,0.0,<20,Eriocapitella vitifolia,Eriocapitella vitifolia (Buch.-Ham. ex DC.) Nakai,Eriocapitella,Ranunculaceae
+514,399,51,0.5490196078431373,200-499,Adenostyles alpina,Adenostyles alpina (L.) Bluff & Fingerh.,Adenostyles,Asteraceae
+515,65,9,0.0,50-199,Alcea biennis,Alcea biennis Winterl,Alcea,Malvaceae
+516,202,26,0.8846153846153846,200-499,Anemonastrum narcissiflorum,Anemonastrum narcissiflorum (L.) Holub,Anemonastrum,Ranunculaceae
+517,479,60,0.8666666666666667,200-499,Anemonoides ranunculoides,Anemonoides ranunculoides (L.) Holub,Anemonoides,Ranunculaceae
+518,238,30,0.3,200-499,Angelica archangelica,Angelica archangelica L.,Angelica,Apiaceae
+519,51,6,0.0,50-199,Chaerophyllum bulbosum,Chaerophyllum bulbosum L.,Chaerophyllum,Apiaceae
+520,262,33,0.6666666666666666,200-499,Cirsium acaulon,Cirsium acaulon (L.) Scop.,Cirsium,Asteraceae
+521,217,28,0.8214285714285714,200-499,Cirsium spinosissimum,Cirsium spinosissimum (L.) Scop.,Cirsium,Asteraceae
+522,2708,339,0.9734513274336283,>=500,Cymbalaria muralis,"Cymbalaria muralis G.Gaertn., B.Mey. & Scherb.",Cymbalaria,Plantaginaceae
+523,25,4,0.5,20-49,Eritrichium nanum,Eritrichium nanum (L.) Gaudin,Eritrichium,Boraginaceae
+524,255,32,0.0,200-499,Fragaria viridis,Fragaria viridis Weston,Fragaria,Rosaceae
+525,194,24,0.75,50-199,Honckenya peploides,Honckenya peploides (L.) Ehrh.,Honckenya,Caryophyllaceae
+526,3,1,0.0,<20,Hypericum hyssopifolium,Hypericum hyssopifolium Chaix,Hypericum,Hypericaceae
+527,8,1,0.0,<20,Hypericum mutilum,Hypericum mutilum L.,Hypericum,Hypericaceae
+528,511,65,0.8153846153846154,>=500,Lactuca perennis,Lactuca perennis L.,Lactuca,Asteraceae
+529,64,9,0.7777777777777778,50-199,Sedum atratum,Sedum atratum L.,Sedum,Crassulaceae
+530,8,2,0.5,<20,Thesium pyrenaicum,Thesium pyrenaicum Pourr.,Thesium,Thesiaceae
+531,244,31,0.22580645161290322,200-499,Trifolium medium,Trifolium medium L.,Trifolium,Fabaceae
+532,24,3,0.3333333333333333,20-49,Trinia glauca,Trinia glauca (L.) Dumort.,Trinia,Apiaceae
+533,22,3,0.0,20-49,Petrosedum montanum,Petrosedum montanum (Songeon & E.P.Perrier) Grulich,Petrosedum,Crassulaceae
+534,135,17,0.5882352941176471,50-199,Trifolium badium,Trifolium badium Schreb.,Trifolium,Fabaceae
+535,107,14,0.5714285714285714,50-199,Freesia leichtlinii,Freesia leichtlinii Klatt,Freesia,Iridaceae
+536,62,8,0.875,50-199,Cobaea scandens,Cobaea scandens Cav.,Cobaea,Polemoniaceae
+537,21,3,0.0,20-49,Fragaria virginiana,Fragaria virginiana Mill.,Fragaria,Rosaceae
+538,27,4,0.25,20-49,Pulsatilla pratensis,Pulsatilla pratensis (L.) Mill.,Pulsatilla,Ranunculaceae
+539,10,2,0.0,<20,Sagittaria lancifolia,Sagittaria lancifolia L.,Sagittaria,Alismataceae
+540,145,19,0.8421052631578947,50-199,Neotinea tridentata,"Neotinea tridentata (Scop.) R.M.Bateman, Pridgeon & M.W.Chase",Neotinea,Orchidaceae
+541,263,34,0.3235294117647059,200-499,Adenostyles alliariae,Adenostyles alliariae (Gouan) Kern.,Adenostyles,Asteraceae
+542,3,1,0.0,<20,Ophrys × minuticauda,Ophrys × minuticauda Duffort,Ophrys,Orchidaceae
+543,1273,161,0.8012422360248447,>=500,Sedum palmeri,Sedum palmeri S.Watson,Sedum,Crassulaceae
+544,37,5,0.4,20-49,Hypericum olympicum,Hypericum olympicum L.,Hypericum,Hypericaceae
+545,46,6,0.8333333333333334,20-49,Dryopteris erythrosora,Dryopteris erythrosora (D.C.Eaton) Kuntze,Dryopteris,Dryopteridaceae
+546,72,10,0.6,50-199,Adenostyles leucophylla,Adenostyles leucophylla Rchb.,Adenostyles,Asteraceae
+547,288,36,0.7777777777777778,200-499,Calycanthus floridus,Calycanthus floridus L.,Calycanthus,Calycanthaceae
+548,25,4,0.25,20-49,Phyllanthus niruri,Phyllanthus niruri L.,Phyllanthus,Phyllanthaceae
+549,98,14,0.6428571428571429,50-199,Ophrys sphegodes,Ophrys sphegodes (Rchb.) M.Laínz,Ophrys,Orchidaceae
+550,455,57,0.8421052631578947,200-499,Anemonoides blanda,Anemonoides blanda (Schott & Kotschy) Holub,Anemonoides,Ranunculaceae
+551,84,11,0.6363636363636364,50-199,Aralia elata,Aralia elata (Miq.) Seem.,Aralia,Araliaceae
+552,119,16,0.5,50-199,Clethra alnifolia,Clethra alnifolia L.,Clethra,Clethraceae
+553,6,1,1.0,<20,Corispermum pallasii,Corispermum pallasii Steven,Corispermum,Amaranthaceae
+554,200,26,0.038461538461538464,200-499,Hypericum patulum,Hypericum patulum Thunb.,Hypericum,Hypericaceae
+555,835,105,0.780952380952381,>=500,Hypericum × hidcoteense,Hypericum × hidcoteense Geerinck,Hypericum,Hypericaceae
+556,13,2,0.0,<20,Lupinus nootkatensis,Lupinus nootkatensis Donn ex Sims,Lupinus,Fabaceae
+557,116,15,0.6666666666666666,50-199,Smilax rotundifolia,Smilax rotundifolia L.,Smilax,Smilacaceae
+558,1597,199,0.8994974874371859,>=500,Salvia yangii,Salvia yangii B.T.Drew,Salvia,Lamiaceae
+559,47,7,0.5714285714285714,20-49,Nothofagus antarctica,Nothofagus antarctica (G.Forst.) Oerst.,Nothofagus,Nothofagaceae
+560,7,2,0.0,<20,Iva annua,Iva annua L.,Iva,Asteraceae
+561,13,2,0.0,<20,Dryopteris fragrans,Dryopteris fragrans (L.) Schott,Dryopteris,Dryopteridaceae
+562,7,1,0.0,<20,Neotinea conica,Neotinea conica (Willd.) R.M.Bateman,Neotinea,Orchidaceae
+563,37,5,0.4,20-49,Tetraclinis articulata,Tetraclinis articulata (Vahl) Mast.,Tetraclinis,Cupressaceae
+564,18,3,0.0,<20,Alcea setosa,Alcea setosa (Boiss.) Alef.,Alcea,Malvaceae
+565,2,1,0.0,<20,Chaerophyllum aromaticum,Chaerophyllum aromaticum L.,Chaerophyllum,Apiaceae
+566,325,41,0.1951219512195122,200-499,Cucurbita moschata,Cucurbita moschata Duchesne,Cucurbita,Cucurbitaceae
+567,10,2,0.0,<20,Daphne sericea,Daphne sericea Vahl,Daphne,Thymelaeaceae
+568,83,11,0.9090909090909091,50-199,Lamium orvala,Lamium orvala L.,Lamium,Lamiaceae
+569,5,1,1.0,<20,Paederota bonarota,Paederota bonarota (L.) L.,Paederota,Plantaginaceae
+570,26,4,1.0,20-49,Rhodothamnus chamaecistus,Rhodothamnus chamaecistus (L.) Rchb.,Rhodothamnus,Ericaceae
+571,3,1,1.0,<20,Ophrys lunulata,Ophrys lunulata Parl.,Ophrys,Orchidaceae
+572,7,2,0.0,<20,Astydamia latifolia,Astydamia latifolia (L.f.) Baill.,Astydamia,Apiaceae
+573,9,2,0.0,<20,Lavandula pinnata,Lavandula pinnata Lundmark,Lavandula,Lamiaceae
+574,53,7,0.0,50-199,Angelica atropurpurea,Angelica atropurpurea L.,Angelica,Apiaceae
+575,2,1,0.0,<20,Acacia pravissima,Acacia pravissima F.Muell. ex Benth.,Acacia,Fabaceae
+576,7,2,0.0,<20,Adonis pyrenaica,Adonis pyrenaica DC.,Adonis,Ranunculaceae
+577,130,17,0.9411764705882353,50-199,Adonis vernalis,Adonis vernalis L.,Adonis,Ranunculaceae
+578,5,1,0.0,<20,Barbarea rupicola,Barbarea rupicola Moris,Barbarea,Brassicaceae
+579,1081,137,0.8978102189781022,>=500,Barbarea vulgaris,Barbarea vulgaris W.T.Aiton,Barbarea,Brassicaceae
+580,55,8,0.625,50-199,Acacia baileyana,Acacia baileyana F.Muell.,Acacia,Fabaceae
+581,8,1,0.0,<20,Bellium bellidioides,Bellium bellidioides L.,Bellium,Asteraceae
+582,44,6,0.6666666666666666,20-49,Bocoa prouacensis,Bocoa prouacensis Aubl.,Bocoa,Fabaceae
+583,127,17,0.17647058823529413,50-199,Nephrolepis biserrata,Nephrolepis biserrata (Sw.) Schott,Nephrolepis,Nephrolepidaceae
+584,8,2,0.0,<20,Vanilla pompona,Vanilla pompona Schiede,Vanilla,Orchidaceae
+585,5,1,0.0,<20,Guatteria anteridifera,Guatteria anteridifera Scharf & Maas,Guatteria,Annonaceae
+586,4,1,0.0,<20,Caraipa densifolia,Caraipa densifolia Mart.,Caraipa,Calophyllaceae
+587,2,1,0.0,<20,Caraipa punctulata,Caraipa punctulata Ducke,Caraipa,Calophyllaceae
+588,5,1,0.0,<20,Vismia cayennensis,Vismia cayennensis (Jacq.) Pers.,Vismia,Hypericaceae
+589,2,1,0.0,<20,Vismia macrophylla,Vismia macrophylla Kunth,Vismia,Hypericaceae
+590,2,1,0.0,<20,Vismia sessilifolia,Vismia sessilifolia (Aubl.) Choisy,Vismia,Hypericaceae
+591,4,1,0.0,<20,Dryopteris wallichiana,Dryopteris wallichiana (Spreng.) Hyl.,Dryopteris,Dryopteridaceae
+592,4,1,0.0,<20,Xylopia frutescens,Xylopia frutescens Aubl.,Xylopia,Annonaceae
+593,10,2,0.0,<20,Xylopia nitida,Xylopia nitida Dunal,Xylopia,Annonaceae
+594,7,1,0.0,<20,Xylopia sericea,Xylopia sericea A.St.-Hil.,Xylopia,Annonaceae
+595,65,9,0.3333333333333333,50-199,Phyllanthus urinaria,Phyllanthus urinaria L.,Phyllanthus,Phyllanthaceae
+596,8,1,0.0,<20,Pogonophora schomburgkiana,Pogonophora schomburgkiana Miers ex Benth.,Pogonophora,Peraceae
+597,24,4,0.75,20-49,Sagotia racemosa,Sagotia racemosa Baill.,Sagotia,Euphorbiaceae
+598,3,1,1.0,<20,Tabernaemontana undulata,Tabernaemontana undulata Vahl,Tabernaemontana,Apocynaceae
+599,7,1,0.0,<20,Guarea gomma,Guarea gomma Pulle,Guarea,Meliaceae
+600,15,2,1.0,<20,Nymphoides indica,Nymphoides indica (L.) Kuntze,Nymphoides,Menyanthaceae
+601,34,5,1.0,20-49,Anthurium hookeri,Anthurium hookeri Kunth,Anthurium,Araceae
+602,8,1,1.0,<20,Anthurium jenmanii,Anthurium jenmanii Engl.,Anthurium,Araceae
+603,2,1,0.0,<20,Anthurium scandens,Anthurium scandens (Aubl.) Engl.,Anthurium,Araceae
+604,2,1,0.0,<20,Dracontium polyphyllum,Dracontium polyphyllum L.,Dracontium,Araceae
+605,63,9,0.7777777777777778,50-199,Crotalaria retusa,Crotalaria retusa L.,Crotalaria,Fabaceae
+606,230,29,0.13793103448275862,200-499,Peperomia magnoliifolia,Peperomia magnoliifolia (Jacq.) A.Dietr.,Peperomia,Piperaceae
+607,570,73,0.7534246575342466,>=500,Peperomia obtusifolia,Peperomia obtusifolia (L.) A.Dietr.,Peperomia,Piperaceae
+608,42,6,0.8333333333333334,20-49,Peperomia quadrangularis,Peperomia quadrangularis (J.V.Thomps.) A.Dietr.,Peperomia,Piperaceae
+609,88,12,0.4166666666666667,50-199,Peperomia rotundifolia,Peperomia rotundifolia (L.) Kunth,Peperomia,Piperaceae
+610,213,27,0.6296296296296297,200-499,Peperomia serpens,Peperomia serpens (Sw.) G.Don,Peperomia,Piperaceae
+611,2,1,0.0,<20,Declieuxia fruticosa,Declieuxia fruticosa (Willd.) Kuntze,Declieuxia,Rubiaceae
+612,7,2,0.5,<20,Mauritia flexuosa,Mauritia flexuosa L.f.,Mauritia,Arecaceae
+613,14,2,0.5,<20,Urera baccifera,Urera baccifera (L.) Gaudich. ex Wedd.,Urera,Urticaceae
+614,48,6,0.5,20-49,Leuenbergeria bleo,Leuenbergeria bleo (Kunth) Lodé,Leuenbergeria,Cactaceae
+615,111,14,0.42857142857142855,50-199,Cereus hexagonus,Cereus hexagonus (L.) Mill.,Cereus,Cactaceae
+616,3,1,0.0,<20,Xylopia crinita,Xylopia crinita R.E.Fr.,Xylopia,Annonaceae
+617,3,1,0.0,<20,Aciotis rubricaulis,Aciotis rubricaulis (Mart. ex DC.) Triana,Aciotis,Melastomataceae
+618,2,1,0.0,<20,Guatteria amplifolia,Guatteria amplifolia Triana & Planch.,Guatteria,Annonaceae
+619,16,3,0.3333333333333333,<20,Cucumis melo,Cucumis melo L.,Cucumis,Cucurbitaceae
+620,33,5,0.6,20-49,Cryptostegia madagascariensis,Cryptostegia madagascariensis Bojer ex Decne.,Cryptostegia,Apocynaceae
+621,7,2,0.5,<20,Didymopanax decaphyllus,Didymopanax decaphyllus (Seem.) Fiaschi & G.M.Plunkett,Didymopanax,Araliaceae
+622,5,1,0.0,<20,Aphelandra scabra,Aphelandra scabra (Vahl) Sm.,Aphelandra,Acanthaceae
+623,4,1,0.0,<20,Piriqueta cistoides,Piriqueta cistoides (L.) Griseb.,Piriqueta,Turneraceae
+624,239,30,0.8,200-499,Acalypha wilkesiana,Acalypha wilkesiana Müll.Arg.,Acalypha,Euphorbiaceae
+625,127,16,0.8125,50-199,Breynia disticha,Breynia disticha J.R.Forst. & G.Forst.,Breynia,Phyllanthaceae
+626,11,2,0.0,<20,Crotalaria incana,Crotalaria incana L.,Crotalaria,Fabaceae
+627,35,5,0.4,20-49,Crotalaria pallida,Crotalaria pallida Aiton,Crotalaria,Fabaceae
+628,97,13,0.3076923076923077,50-199,Kigelia africana,Kigelia africana (Lam.) Benth.,Kigelia,Bignoniaceae
+629,4,1,0.0,<20,Guatteria citriodora,Guatteria citriodora Ducke,Guatteria,Annonaceae
+630,86,11,0.09090909090909091,50-199,Acalypha indica,Acalypha indica L.,Acalypha,Euphorbiaceae
+631,3,1,0.0,<20,Guatteria punctata,Guatteria punctata (Aubl.) R.A.Howard,Guatteria,Annonaceae
+632,3,1,0.0,<20,Anthurium crystallinum,Anthurium crystallinum Linden & André,Anthurium,Araceae
+633,2,1,0.0,<20,Cryptopus elatus,Cryptopus elatus (Thouars) Lindl.,Cryptopus,Orchidaceae
+634,2,1,0.0,<20,Cryptostegia grandiflora,Cryptostegia grandiflora Roxb. ex R.Br.,Cryptostegia,Apocynaceae
+635,9,2,0.0,<20,Eranthemum pulchellum,Eranthemum pulchellum Andrews,Eranthemum,Acanthaceae
+636,107,15,0.8,50-199,Alocasia cucullata,Alocasia cucullata (Lour.) G.Don,Alocasia,Araceae
+637,60,8,0.75,50-199,Alocasia longiloba,Alocasia longiloba Miq.,Alocasia,Araceae
+638,298,38,0.7368421052631579,200-499,Alocasia macrorrhizos,Alocasia macrorrhizos (L.) G.Don,Alocasia,Araceae
+639,9,2,0.0,<20,Faujasia salicifolia,Faujasia salicifolia (Juss. ex Pers.) C.Jeffrey,Faujasia,Asteraceae
+640,5,1,0.0,<20,Fernelia buxifolia,Fernelia buxifolia Lam.,Fernelia,Rubiaceae
+641,271,36,0.25,200-499,Fragaria × ananassa,Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier,Fragaria,Rosaceae
+642,7,2,0.0,<20,Geniostoma borbonicum,Geniostoma borbonicum (Lam.) Spreng.,Geniostoma,Loganiaceae
+643,4,1,0.0,<20,Hernandia mascarenensis,Hernandia mascarenensis (Meisn.) Kubitzki,Hernandia,Hernandiaceae
+644,48,7,0.42857142857142855,20-49,Hypericum lanceolatum,Hypericum lanceolatum Lam.,Hypericum,Hypericaceae
+645,26,4,0.0,20-49,Acacia auriculiformis,Acacia auriculiformis A.Cunn. ex Benth.,Acacia,Fabaceae
+646,16,2,0.5,<20,Leonotis nepetifolia,Leonotis nepetifolia (L.) R.Br.,Leonotis,Lamiaceae
+647,3,1,0.0,<20,Mussaenda arcuata,Mussaenda arcuata Poir.,Mussaenda,Rubiaceae
+648,28,4,0.0,20-49,Nephrolepis abrupta,Nephrolepis abrupta (Bory) Mett.,Nephrolepis,Nephrolepidaceae
+649,40,5,0.0,20-49,Acacia heterophylla,Acacia heterophylla (Lam.) Willd.,Acacia,Fabaceae
+650,18,3,0.6666666666666666,<20,Paederia foetida,Paederia foetida L.,Paederia,Rubiaceae
+651,55,8,0.25,50-199,Rhodocactus grandifolius,Rhodocactus grandifolius (Haw.) F.M.Knuth,Rhodocactus,Cactaceae
+652,15,2,0.0,<20,Antirhea borbonica,Antirhea borbonica J.F.Gmel.,Antirhea,Rubiaceae
+653,21,3,0.3333333333333333,20-49,Phyllanthus emblica,Phyllanthus emblica L.,Phyllanthus,Phyllanthaceae
+654,5,1,0.0,<20,Phyllanthus niruroides,Phyllanthus niruroides Müll.Arg.,Phyllanthus,Phyllanthaceae
+655,11,2,0.0,<20,Phyllanthus phillyreifolius,Phyllanthus phillyreifolius Poir.,Phyllanthus,Phyllanthaceae
+656,60,8,0.25,50-199,Pongamia pinnata,Pongamia pinnata (L.) Pierre,Pongamia,Fabaceae
+657,11,3,0.3333333333333333,<20,Acacia podalyriifolia,Acacia podalyriifolia A.Cunn. ex G.Don,Acacia,Fabaceae
+658,7,1,1.0,<20,Acalypha integrifolia,Acalypha integrifolia Willd.,Acalypha,Euphorbiaceae
+659,6,1,0.0,<20,Stemodia verticillata,Stemodia verticillata (Mill.) Hassl.,Stemodia,Plantaginaceae
+660,16,3,0.6666666666666666,<20,Seriphium passerinoides,Seriphium passerinoides Lam.,Seriphium,Asteraceae
+661,47,6,0.8333333333333334,20-49,Strongylodon macrobotrys,Strongylodon macrobotrys A.Gray,Strongylodon,Fabaceae
+662,94,12,0.9166666666666666,50-199,Trimezia martinicensis,Trimezia martinicensis (Jacq.) Herb.,Trimezia,Iridaceae
+663,15,3,0.0,<20,Vangueria madagascariensis,Vangueria madagascariensis J.F.Gmel.,Vangueria,Rubiaceae
+664,4,1,0.0,<20,Vepris lanceolata,Vepris lanceolata (Lam.) G.Don,Vepris,Rutaceae
+665,4,1,0.0,<20,Zaleya pentandra,Zaleya pentandra (L.) C.Jeffrey,Zaleya,Aizoaceae
+666,90,12,0.4166666666666667,50-199,Cereus repandus,Cereus repandus (L.) Mill.,Cereus,Cactaceae
+667,55,8,0.875,50-199,Bismarckia nobilis,Bismarckia nobilis Hildebrandt & H.Wendl.,Bismarckia,Arecaceae
+668,8,1,0.0,<20,Vachellia nilotica,Vachellia nilotica (L.) P.J.H.Hurter & Mabb.,Vachellia,Fabaceae
+669,1578,198,0.9040404040404041,>=500,Heptapleurum arboricola,Heptapleurum arboricola Hayata,Heptapleurum,Araliaceae
+670,63,9,0.1111111111111111,50-199,Fragaria chiloensis,Fragaria chiloensis (L.) Mill.,Fragaria,Rosaceae
+671,227,29,0.9655172413793104,200-499,Aphelandra squarrosa,Aphelandra squarrosa Nees,Aphelandra,Acanthaceae
+672,48,6,0.16666666666666666,20-49,Pereskia aculeata,Pereskia aculeata Mill.,Pereskia,Cactaceae
+673,178,23,0.8695652173913043,50-199,Peperomia argyraea,Peperomia argyraea W.Bull,Peperomia,Piperaceae
+674,266,34,0.8529411764705882,200-499,Peperomia caperata,Peperomia caperata Yunck.,Peperomia,Piperaceae
+675,2240,281,0.9644128113879004,>=500,Anthurium andraeanum,Anthurium andraeanum Linden ex André,Anthurium,Araceae
+676,22,3,0.0,20-49,Anthurium scherzerianum,Anthurium scherzerianum Schott,Anthurium,Araceae
+677,53,8,0.5,50-199,Zamia furfuracea,Zamia furfuracea L.f. ex Aiton,Zamia,Zamiaceae
+678,492,62,0.7096774193548387,200-499,Dendrobium nobile,Dendrobium nobile Lindl.,Dendrobium,Orchidaceae
+679,923,116,0.8362068965517241,>=500,Nandina domestica,Nandina domestica Thunb.,Nandina,Berberidaceae
+680,6,1,1.0,<20,Falcataria falcata,Falcataria falcata (L.) Greuter & R.Rankin,Falcataria,Fabaceae
+681,7,1,0.0,<20,Vachellia tortuosa,Vachellia tortuosa (L.) Seigler & Ebinger,Vachellia,Fabaceae
+682,2,1,0.0,<20,Bourreria succulenta,Bourreria succulenta Jacq.,Bourreria,Ehretiaceae
+683,6,1,0.0,<20,Crotalaria brevidens,Crotalaria brevidens Benth.,Crotalaria,Fabaceae
+684,4,1,0.0,<20,Crotalaria pumila,Crotalaria pumila Ortega,Crotalaria,Fabaceae
+685,8,1,0.0,<20,Dendrobium chrysotoxum,Dendrobium chrysotoxum Lindl.,Dendrobium,Orchidaceae
+686,13,2,0.0,<20,Dendrobium crumenatum,Dendrobium crumenatum Sw.,Dendrobium,Orchidaceae
+687,6,1,0.0,<20,Dendrobium moschatum,Dendrobium moschatum (Banks) Sw.,Dendrobium,Orchidaceae
+688,3,1,0.0,<20,Entada gigas,Entada gigas (L.) Fawc. & Rendle,Entada,Fabaceae
+689,1084,137,0.9708029197080292,>=500,Fittonia albivenis,Fittonia albivenis (Lindl. ex Veitch) Brummitt,Fittonia,Acanthaceae
+690,8,2,1.0,<20,Illicium verum,Illicium verum Hook.f.,Illicium,Schisandraceae
+691,40,6,0.0,20-49,Lactuca floridana,Lactuca floridana (L.) Gaertn.,Lactuca,Asteraceae
+692,2,1,0.0,<20,Mussaenda pubescens,Mussaenda pubescens Dryand.,Mussaenda,Rubiaceae
+693,19,3,0.6666666666666666,<20,Neolamarckia cadamba,Neolamarckia cadamba (Roxb.) Bosser,Neolamarckia,Rubiaceae
+694,15,2,0.0,<20,Nymphaea ampla,Nymphaea ampla (Salisb.) DC.,Nymphaea,Nymphaeaceae
+695,4,1,0.0,<20,Phyllanthus epiphyllanthus,Phyllanthus epiphyllanthus L.,Phyllanthus,Phyllanthaceae
+696,8,2,0.5,<20,Phyllanthus mimosoides,Phyllanthus mimosoides Sw.,Phyllanthus,Phyllanthaceae
+697,2,1,0.0,<20,Pilosocereus polygonus,Pilosocereus polygonus (Lam.) Byles & G.D.Rowley,Pilosocereus,Cactaceae
+698,185,24,0.6666666666666666,50-199,Selenicereus anthonyanus,Selenicereus anthonyanus (Alexander) D.R.Hunt,Selenicereus,Cactaceae
+699,12,2,1.0,<20,Selenicereus grandiflorus,Selenicereus grandiflorus (L.) Britton & Rose,Selenicereus,Cactaceae
+700,17,3,0.3333333333333333,<20,Zamia pumila,Zamia pumila L.,Zamia,Zamiaceae
+701,11,2,0.0,<20,Acalypha alopecuroidea,Acalypha alopecuroidea Jacq.,Acalypha,Euphorbiaceae
+702,5,1,0.0,<20,Epilobium latifolium,Epilobium latifolium L.,Epilobium,Onagraceae
+703,15,2,0.0,<20,Cirsium discolor,Cirsium discolor (Muhl. ex Willd.) Spreng.,Cirsium,Asteraceae
+704,6,1,0.0,<20,Cirsium foliosum,Cirsium foliosum DC.,Cirsium,Asteraceae
+705,6,1,0.0,<20,Cirsium muticum,Cirsium muticum Michx.,Cirsium,Asteraceae
+706,8,1,0.0,<20,Cirsium undulatum,Cirsium undulatum (Nutt.) Spreng.,Cirsium,Asteraceae
+707,16,3,0.6666666666666666,<20,Comptonia peregrina,Comptonia peregrina (L.) Coult.,Comptonia,Myricaceae
+708,143,19,0.631578947368421,50-199,Conoclinium coelestinum,Conoclinium coelestinum (L.) DC.,Conoclinium,Asteraceae
+709,31,4,0.0,20-49,Dalea purpurea,Dalea purpurea Vent.,Dalea,Fabaceae
+710,15,3,0.0,<20,Daucus pusillus,Daucus pusillus Michx.,Daucus,Apiaceae
+711,63,8,0.25,50-199,Diervilla lonicera,Diervilla lonicera Mill.,Diervilla,Caprifoliaceae
+712,52,7,0.2857142857142857,50-199,Dryopteris intermedia,Dryopteris intermedia A.Gray,Dryopteris,Dryopteridaceae
+713,25,4,0.0,20-49,Dryopteris marginalis,Dryopteris marginalis (L.) A.Gray,Dryopteris,Dryopteridaceae
+714,2,1,0.0,<20,Epipactis gigantea,Epipactis gigantea Douglas,Epipactis,Orchidaceae
+715,9,2,0.0,<20,Hypericum kalmianum,Hypericum kalmianum L.,Hypericum,Hypericaceae
+716,21,3,0.0,20-49,Hypericum prolificum,Hypericum prolificum L.,Hypericum,Hypericaceae
+717,16,3,0.0,<20,Hypericum punctatum,Hypericum punctatum Lam.,Hypericum,Hypericaceae
+718,139,18,0.5555555555555556,50-199,Anemonastrum canadense,Anemonastrum canadense (L.) Mosyakin,Anemonastrum,Ranunculaceae
+719,6,1,0.0,<20,Iva frutescens,Iva frutescens L.,Iva,Asteraceae
+720,5,1,0.0,<20,Anemone multifida,Anemone multifida Poir.,Anemone,Ranunculaceae
+721,56,7,0.2857142857142857,50-199,Anemone virginiana,Anemone virginiana L.,Anemone,Ranunculaceae
+722,15,3,0.0,<20,Lactuca biennis,Lactuca biennis (Moench) Fernald,Lactuca,Asteraceae
+723,39,6,0.16666666666666666,20-49,Lactuca canadensis,Lactuca canadensis L.,Lactuca,Asteraceae
+724,2,1,0.0,<20,Leersia virginica,Leersia virginica Willd.,Leersia,Poaceae
+725,3,1,0.0,<20,Angelica lucida,Angelica lucida L.,Angelica,Apiaceae
+726,8,2,0.0,<20,Lupinus argenteus,Lupinus argenteus Pursh,Lupinus,Fabaceae
+727,15,2,0.0,<20,Lupinus bicolor,Lupinus bicolor Lindl.,Lupinus,Fabaceae
+728,183,24,0.25,50-199,Maianthemum canadense,Maianthemum canadense Desf.,Maianthemum,Asparagaceae
+729,198,25,0.68,50-199,Maianthemum racemosum,Maianthemum racemosum (L.) Link,Maianthemum,Asparagaceae
+730,56,7,0.5714285714285714,50-199,Maianthemum stellatum,Maianthemum stellatum (L.) Link,Maianthemum,Asparagaceae
+731,2,1,0.0,<20,Maianthemum trifolium,Maianthemum trifolium (L.) Sloboda,Maianthemum,Asparagaceae
+732,56,8,0.5,50-199,Mertensia maritima,Mertensia maritima (L.) Gray,Mertensia,Boraginaceae
+733,6,1,0.0,<20,Mertensia paniculata,Mertensia paniculata (Aiton) G.Don,Mertensia,Boraginaceae
+734,117,15,1.0,50-199,Mertensia virginica,Mertensia virginica (L.) Pers. ex Link,Mertensia,Boraginaceae
+735,6,1,0.0,<20,Mitella diphylla,Mitella diphylla L.,Mitella,Saxifragaceae
+736,3,1,0.0,<20,Moehringia lateriflora,Moehringia lateriflora (L.) Fenzl,Moehringia,Caryophyllaceae
+737,14,2,0.0,<20,Nymphaea mexicana,Nymphaea mexicana Zucc.,Nymphaea,Nymphaeaceae
+738,63,8,0.25,50-199,Nymphaea odorata,Nymphaea odorata Aiton,Nymphaea,Nymphaeaceae
+739,7,2,0.0,<20,Nymphaea tetragona,Nymphaea tetragona Georgi,Nymphaea,Nymphaeaceae
+740,16,2,0.0,<20,Osmundastrum cinnamomeum,Osmundastrum cinnamomeum (L.) C.Presl,Osmundastrum,Osmundaceae
+741,57,8,0.125,50-199,Osmunda claytoniana,Osmunda claytoniana L.,Osmunda,Osmundaceae
+742,55,8,0.375,50-199,Oreomecon nudicaulis,"Oreomecon nudicaulis (L.) Banfi, Bartolucci, J.-M.Tison & Galasso",Oreomecon,Papaveraceae
+743,7,1,0.0,<20,Aralia hispida,Aralia hispida Vent.,Aralia,Araliaceae
+744,137,18,0.3888888888888889,50-199,Aralia nudicaulis,Aralia nudicaulis L.,Aralia,Araliaceae
+745,36,5,0.8,20-49,Aralia racemosa,Aralia racemosa L.,Aralia,Araliaceae
+746,3,1,0.0,<20,Sedum divergens,Sedum divergens S.Watson,Sedum,Crassulaceae
+747,9,2,0.0,<20,Sedum lanceolatum,Sedum lanceolatum Torr.,Sedum,Crassulaceae
+748,8,1,0.0,<20,Sedum oreganum,Sedum oreganum Nutt.,Sedum,Crassulaceae
+749,267,34,0.35294117647058826,200-499,Sedum spathulifolium,Sedum spathulifolium Hook.,Sedum,Crassulaceae
+750,47,7,0.14285714285714285,20-49,Sedum ternatum,Sedum ternatum Michx.,Sedum,Crassulaceae
+751,18,3,0.3333333333333333,<20,Smilax herbacea,Smilax herbacea L.,Smilax,Smilacaceae
+752,13,2,0.5,<20,Smilax tamnoides,Smilax tamnoides L.,Smilax,Smilacaceae
+753,16,2,0.0,<20,Tradescantia occidentalis,Tradescantia occidentalis (Britton) Smyth,Tradescantia,Commelinaceae
+754,147,19,0.21052631578947367,50-199,Tradescantia ohiensis,Tradescantia ohiensis Raf.,Tradescantia,Commelinaceae
+755,21,3,0.6666666666666666,20-49,Wyethia sagittata,Wyethia sagittata (Pursh) Mabb.,Wyethia,Asteraceae
+756,53,7,0.14285714285714285,50-199,Barbarea orthoceras,Barbarea orthoceras Ledeb.,Barbarea,Brassicaceae
+757,10,2,0.5,<20,Calochortus macrocarpus,Calochortus macrocarpus Douglas,Calochortus,Liliaceae
+758,3,1,0.0,<20,Entada phaseoloides,Entada phaseoloides (L.) Merr.,Entada,Fabaceae
+759,20,3,0.0,20-49,Cerbera manghas,Cerbera manghas L.,Cerbera,Apocynaceae
+760,2,1,0.0,<20,Hernandia cordigera,Hernandia cordigera Vieill.,Hernandia,Hernandiaceae
+761,2,1,0.0,<20,Acacia simplex,Acacia simplex (Sparrm.) Pedley,Acacia,Fabaceae
+762,2,1,0.0,<20,Dubouzetia confusa,Dubouzetia confusa Guillaumin & Virot,Dubouzetia,Elaeocarpaceae
+763,2,1,0.0,<20,Dubouzetia campanulata,Dubouzetia campanulata Pancher ex Brongn. & Gris,Dubouzetia,Elaeocarpaceae
+764,8,1,0.0,<20,Acacia spirorbis,Acacia spirorbis Labill.,Acacia,Fabaceae
+765,2,1,0.0,<20,Atractocarpus platixylon,Atractocarpus platixylon (Vieill. ex Pancher & Sebert) Guillaumin,Atractocarpus,Rubiaceae
+766,33,5,0.0,20-49,Nepenthes vieillardii,Nepenthes vieillardii Hook.f.,Nepenthes,Nepenthaceae
+767,12,2,0.0,<20,Dendrobium closterium,Dendrobium closterium Rchb.f.,Dendrobium,Orchidaceae
+768,4,1,0.0,<20,Dracophyllum verticillatum,Dracophyllum verticillatum Labill.,Dracophyllum,Ericaceae
+769,5,1,0.0,<20,Schefflera spp.,Schefflera spp.,Schefflera,Araliaceae
+770,7,2,0.0,<20,Tagetes lucida,Tagetes lucida Cav.,Tagetes,Asteraceae
+771,12,2,0.5,<20,Athyrium niponicum,Athyrium niponicum (Mett.) Hance,Athyrium,Athyriaceae
+772,9,2,0.0,<20,Mertensia ciliata,Mertensia ciliata (E.James ex Torr.) G.Don,Mertensia,Boraginaceae
+773,7,1,0.0,<20,Lithops fulviceps,Lithops fulviceps (N.E.Br.) N.E.Br.,Lithops,Aizoaceae
+774,7,2,0.0,<20,Lithops karasmontana,Lithops karasmontana (Dinter & Schwantes) N.E.Br.,Lithops,Aizoaceae
+775,10,2,0.5,<20,Lithops marmorata,Lithops marmorata (N.E.Br.) N.E.Br.,Lithops,Aizoaceae
+776,128,16,0.625,50-199,Lithops pseudotruncatella,Lithops pseudotruncatella (A.Berger) N.E.Br.,Lithops,Aizoaceae
+777,59,8,0.75,50-199,Lithops spp.,Lithops spp.,Lithops,Aizoaceae
+778,21,4,0.5,20-49,Cereus hildmannianus,Cereus hildmannianus K.Schum.,Cereus,Cactaceae
+779,7,2,0.5,<20,Cephalocereus polylophus,Cephalocereus polylophus (DC.) Britton & Rose,Cephalocereus,Cactaceae
+780,4,1,0.0,<20,Calycanthus occidentalis,Calycanthus occidentalis Hook. & Arn.,Calycanthus,Calycanthaceae
+781,4,1,0.0,<20,Tradescantia subaspera,Tradescantia subaspera Ker Gawl.,Tradescantia,Commelinaceae
+782,90,12,0.6666666666666666,50-199,Sedum lineare,Sedum lineare Thunb.,Sedum,Crassulaceae
+783,504,63,0.873015873015873,>=500,Sedum morganianum,Sedum morganianum E.Walther,Sedum,Crassulaceae
+784,16,2,0.0,<20,Cucurbita foetidissima,Cucurbita foetidissima Kunth,Cucurbita,Cucurbitaceae
+785,16,2,0.0,<20,Eucryphia cordifolia,Eucryphia cordifolia Cav.,Eucryphia,Cunoniaceae
+786,3,1,0.0,<20,Dryopteris cycadina,Dryopteris cycadina (Franch. & Sav.) C.Chr.,Dryopteris,Dryopteridaceae
+787,2,1,0.0,<20,Dryopteris sieboldii,Dryopteris sieboldii (T.Moore) Kuntze,Dryopteris,Dryopteridaceae
+788,32,5,0.6,20-49,Rumohra adiantiformis,Rumohra adiantiformis (G.Forst.) Ching,Rumohra,Dryopteridaceae
+789,19,3,0.0,<20,Oxydendrum arboreum,Oxydendrum arboreum (L.) DC.,Oxydendrum,Ericaceae
+790,55,8,0.0,50-199,Lupinus albifrons,Lupinus albifrons Benth.,Lupinus,Fabaceae
+791,72,9,0.8888888888888888,50-199,Lycoris radiata,Lycoris radiata (L'Hér.) Herb.,Lycoris,Amaryllidaceae
+792,40,5,0.8,20-49,Garrya elliptica,Garrya elliptica Douglas ex Lindl.,Garrya,Garryaceae
+793,79,10,1.0,50-199,Lycoris squamigera,Lycoris squamigera Maxim.,Lycoris,Amaryllidaceae
+794,8,2,0.0,<20,Pelargonium crispum,Pelargonium crispum (P.J.Bergius) L'Hér.,Pelargonium,Geraniaceae
+795,159,21,0.8095238095238095,50-199,Loropetalum chinense,Loropetalum chinense (R.Br.) Oliv.,Loropetalum,Hamamelidaceae
+796,9,2,0.0,<20,Hypericum frondosum,Hypericum frondosum Michx.,Hypericum,Hypericaceae
+797,251,32,0.8125,200-499,Liriope muscari,Liriope muscari (Decne.) L.H.Bailey,Liriope,Asparagaceae
+798,6,1,0.0,<20,Nothofagus alpina,Nothofagus alpina (Poepp. & Endl.) Oerst.,Nothofagus,Nothofagaceae
+799,26,4,0.25,20-49,Nothofagus pumilio,Nothofagus pumilio (Poepp. & Endl.) Krasser,Nothofagus,Nothofagaceae
+800,4,1,0.0,<20,Abeliophyllum distichum,Abeliophyllum distichum Nakai,Abeliophyllum,Oleaceae
+801,6,1,0.0,<20,Dendrobium aphyllum,Dendrobium aphyllum (Roxb.) C.E.C.Fisch.,Dendrobium,Orchidaceae
+802,16,2,0.0,<20,Dendrobium spp.,Dendrobium spp.,Dendrobium,Orchidaceae
+803,2,1,0.0,<20,Heteromorpha arborescens,Heteromorpha arborescens (Spreng.) Cham. & Schltdl.,Heteromorpha,Apiaceae
+804,10,2,0.5,<20,Lapageria rosea,Lapageria rosea Ruiz & Pav.,Lapageria,Philesiaceae
+805,2,1,0.0,<20,Peperomia dolabriformis,Peperomia dolabriformis Kunth,Peperomia,Piperaceae
+806,15,3,0.6666666666666666,<20,Veronica × franciscana,Veronica × franciscana Eastw.,Veronica,Plantaginaceae
+807,2,1,0.0,<20,Maurandya barclayana,Maurandya barclayana Lindl.,Maurandya,Plantaginaceae
+808,15,3,0.0,<20,Pulsatilla patens,Pulsatilla patens (L.) Mill.,Pulsatilla,Ranunculaceae
+809,2,1,0.0,<20,Senegalia senegal,Senegalia senegal (L.) Britton,Senegalia,Fabaceae
+810,3,1,0.0,<20,Limonia acidissima,Limonia acidissima L.,Limonia,Rutaceae
+811,8,2,0.0,<20,Illicium floridanum,Illicium floridanum J.Ellis,Illicium,Schisandraceae
+812,2,1,0.0,<20,Browallia speciosa,Browallia speciosa Hook.,Browallia,Solanaceae
+813,7,1,0.0,<20,Alocasia cuprea,Alocasia cuprea (K.Koch & C.D.Bouché) K.Koch,Alocasia,Araceae
+814,47,6,1.0,20-49,Alocasia micholitziana,Alocasia micholitziana Sander,Alocasia,Araceae
+815,47,6,0.3333333333333333,20-49,Alocasia odora,Alocasia odora (G.Lodd.) Spach,Alocasia,Araceae
+816,47,7,0.5714285714285714,20-49,Daphne odora,Daphne odora Thunb.,Daphne,Thymelaeaceae
+817,357,45,0.9777777777777777,200-499,Alocasia sanderiana,Alocasia sanderiana W.Bull,Alocasia,Araceae
+818,9,2,0.0,<20,Daphne tangutica,Daphne tangutica Maxim.,Daphne,Thymelaeaceae
+819,8,2,0.0,<20,Guaiacum sanctum,Guaiacum sanctum L.,Guaiacum,Zygophyllaceae
+820,7,2,0.0,<20,Nepenthes spp.,Nepenthes spp.,Nepenthes,Nepenthaceae
+821,27,4,0.0,20-49,Pelargonium spp.,Pelargonium spp.,Pelargonium,Geraniaceae
+822,4,1,0.0,<20,Aphelandra sinclairiana,Aphelandra sinclairiana Nees,Aphelandra,Acanthaceae
+823,4,1,0.0,<20,Acacia confusa,Acacia confusa Merr.,Acacia,Fabaceae
+824,6,1,0.0,<20,Acacia koa,Acacia koa A.Gray,Acacia,Fabaceae
+825,23,3,0.3333333333333333,20-49,Nephrolepis falcata,Nephrolepis falcata (Cav.) C.Chr.,Nephrolepis,Nephrolepidaceae
+826,7,2,0.5,<20,Calodendrum capense,Calodendrum capense (L.f.) Thunb.,Calodendrum,Rutaceae
+827,31,5,0.2,20-49,Pelargonium grandiflorum,Pelargonium grandiflorum Willd.,Pelargonium,Geraniaceae
+828,3,1,0.0,<20,Hypericum revolutum,Hypericum revolutum Vahl,Hypericum,Hypericaceae
+829,12,2,0.0,<20,Maytenus boaria,Maytenus boaria Molina,Maytenus,Celastraceae
+830,2,1,0.0,<20,Melampodium perfoliatum,Melampodium perfoliatum (Cav.) Kunth,Melampodium,Asteraceae
+831,2,1,0.0,<20,Hernandia nymphaeifolia,Hernandia nymphaeifolia (C.Presl) Kubitzki,Hernandia,Hernandiaceae
+832,9,2,0.0,<20,Mazus pumilus,Mazus pumilus (Burm.f.) Steenis,Mazus,Mazaceae
+833,41,7,0.5714285714285714,20-49,Melampodium divaricatum,Melampodium divaricatum (Rich.) DC.,Melampodium,Asteraceae
+834,4,1,0.0,<20,Breynia vitis-idaea,Breynia vitis-idaea (Burm.f.) C.E.C.Fisch.,Breynia,Phyllanthaceae
+835,7,2,0.5,<20,Prosopis farcta,Prosopis farcta (Banks & Sol.) J.F.Macbr.,Prosopis,Fabaceae
+836,3,1,0.0,<20,Vachellia farnesiana,Vachellia farnesiana (L.) Wight & Arn.,Vachellia,Fabaceae
+837,2,1,0.0,<20,Freycinetia cumingiana,Freycinetia cumingiana Gaudich.,Freycinetia,Pandanaceae
+838,19,3,0.0,<20,Crotalaria laburnifolia,Crotalaria laburnifolia L.,Crotalaria,Fabaceae
+839,3,1,0.0,<20,Dalbergia sissoo,Dalbergia sissoo Roxb. ex DC.,Dalbergia,Fabaceae
+840,12,2,0.0,<20,Dischidia nummularia,Dischidia nummularia R.Br.,Dischidia,Apocynaceae
+841,6,1,0.0,<20,Heptapleurum heptaphyllum,Heptapleurum heptaphyllum (L.) Y.F.Deng,Heptapleurum,Araliaceae
+842,2,1,0.0,<20,Schinopsis balansae,Schinopsis balansae Engl.,Schinopsis,Anacardiaceae
+843,2,1,0.0,<20,Smilax china,Smilax china L.,Smilax,Smilacaceae
+844,2,1,0.0,<20,Barringtonia acutangula,Barringtonia acutangula (L.) Gaertn.,Barringtonia,Lecythidaceae
+845,4,1,0.0,<20,Maerua triphylla,Maerua triphylla A.Rich.,Maerua,Capparaceae
+846,8,2,0.0,<20,Asystasia mysorensis,Asystasia mysorensis (Roth) T.Anderson,Asystasia,Acanthaceae
+847,21,3,1.0,20-49,Herbertia lahue,Herbertia lahue (Molina) Goldblatt,Herbertia,Iridaceae
+848,26,4,0.25,20-49,Hypericum hypericoides,Hypericum hypericoides (L.) Crantz,Hypericum,Hypericaceae
+849,4,1,0.0,<20,Hypericum tetrapetalum,Hypericum tetrapetalum Lam.,Hypericum,Hypericaceae
+850,2,1,0.0,<20,Keckiella cordifolia,Keckiella cordifolia (Benth.) Straw,Keckiella,Plantaginaceae
+851,4,1,0.0,<20,Lupinus chamissonis,Lupinus chamissonis Eschsch.,Lupinus,Fabaceae
+852,2,1,0.0,<20,Lupinus diffusus,Lupinus diffusus Nutt.,Lupinus,Fabaceae
+853,4,1,0.0,<20,Lupinus formosus,Lupinus formosus Greene,Lupinus,Fabaceae
+854,2,1,1.0,<20,Lupinus hirsutissimus,Lupinus hirsutissimus Benth.,Lupinus,Fabaceae
+855,2,1,0.0,<20,Lupinus subcarnosus,Lupinus subcarnosus Hook.,Lupinus,Fabaceae
+856,18,3,0.0,<20,Lupinus texensis,Lupinus texensis Hook.,Lupinus,Fabaceae
+857,2,1,0.0,<20,Lyonothamnus floribundus,Lyonothamnus floribundus A.Gray,Lyonothamnus,Rosaceae
+858,8,1,0.0,<20,Melampodium leucanthum,Melampodium leucanthum Torr. & A.Gray,Melampodium,Asteraceae
+859,6,1,0.0,<20,Aralia californica,Aralia californica S.Watson,Aralia,Araliaceae
+860,3,1,0.0,<20,Nyctaginia capitata,Nyctaginia capitata Choisy,Nyctaginia,Nyctaginaceae
+861,46,6,0.16666666666666666,20-49,Aralia spinosa,Aralia spinosa L.,Aralia,Araliaceae
+862,3,1,0.0,<20,Pelargonium panduriforme,Pelargonium panduriforme Eckl. & Zeyh.,Pelargonium,Geraniaceae
+863,34,5,0.2,20-49,Neltuma glandulosa,Neltuma glandulosa (Torr.) Britton & Rose,Neltuma,Fabaceae
+864,2,1,0.0,<20,Strombocarpa pubescens,Strombocarpa pubescens (Benth.) A.Gray,Strombocarpa,Fabaceae
+865,12,2,0.0,<20,Sagittaria montevidensis,Sagittaria montevidensis Cham. & Schltdl.,Sagittaria,Alismataceae
+866,8,2,0.0,<20,Sedum albomarginatum,Sedum albomarginatum R.T.Clausen,Sedum,Crassulaceae
+867,14,2,0.0,<20,Sedum glaucophyllum,Sedum glaucophyllum R.T.Clausen,Sedum,Crassulaceae
+868,7,2,0.0,<20,Sedum laxum,Sedum laxum (Britton) A.Berger,Sedum,Crassulaceae
+869,2,1,0.0,<20,Sedum moranense,Sedum moranense Kunth,Sedum,Crassulaceae
+870,2,1,0.0,<20,Sedum niveum,Sedum niveum Davidson,Sedum,Crassulaceae
+871,5,1,0.0,<20,Sedum obtusatum,Sedum obtusatum A.Gray,Sedum,Crassulaceae
+872,4,1,0.0,<20,Sedum pulchellum,Sedum pulchellum Michx.,Sedum,Crassulaceae
+873,108,14,0.42857142857142855,50-199,Smilax bona-nox,Smilax bona-nox L.,Smilax,Smilacaceae
+874,10,2,0.0,<20,Smilax glauca,Smilax glauca Walter,Smilax,Smilacaceae
+875,2,1,0.0,<20,Smilax laurifolia,Smilax laurifolia L.,Smilax,Smilacaceae
+876,7,2,0.5,<20,Stanleya pinnata,Stanleya pinnata (Pursh) Britton,Stanleya,Brassicaceae
+877,15,3,0.3333333333333333,<20,Tagetes lemmonii,Tagetes lemmonii A.Gray,Tagetes,Asteraceae
+878,2,1,0.0,<20,Tradescantia crassifolia,Tradescantia crassifolia Cav.,Tradescantia,Commelinaceae
+879,2,1,0.0,<20,Xylococcus bicolor,Xylococcus bicolor Nutt.,Xylococcus,Ericaceae
+880,9,2,0.0,<20,Brodiaea elegans,Brodiaea elegans Hoover,Brodiaea,Asparagaceae
+881,2,1,0.0,<20,Calochortus eurycarpus,Calochortus eurycarpus S.Watson,Calochortus,Liliaceae
+882,5,1,0.0,<20,Calochortus gunnisonii,Calochortus gunnisonii S.Watson,Calochortus,Liliaceae
+883,4,1,0.0,<20,Calochortus leichtlinii,Calochortus leichtlinii Hook.f.,Calochortus,Liliaceae
+884,4,1,0.0,<20,Calochortus luteus,Calochortus luteus Douglas ex Lindl.,Calochortus,Liliaceae
+885,2,1,0.0,<20,Calochortus splendens,Calochortus splendens Douglas ex Benth.,Calochortus,Liliaceae
+886,4,1,0.0,<20,Calochortus tolmiei,Calochortus tolmiei Hook. & Arn.,Calochortus,Liliaceae
+887,3,1,0.0,<20,Oenothera hartwegii,Oenothera hartwegii Benth.,Oenothera,Onagraceae
+888,11,2,0.0,<20,Chaerophyllum tainturieri,Chaerophyllum tainturieri Hook. & Arn.,Chaerophyllum,Apiaceae
+889,25,4,0.0,20-49,Cirsium altissimum,Cirsium altissimum (L.) Spreng.,Cirsium,Asteraceae
+890,18,3,0.3333333333333333,<20,Cirsium horridulum,Cirsium horridulum Michx.,Cirsium,Asteraceae
+891,30,4,0.0,20-49,Cirsium texanum,Cirsium texanum Buckley,Cirsium,Asteraceae
+892,7,1,0.0,<20,Diervilla sessilifolia,Diervilla sessilifolia Buckley,Diervilla,Caprifoliaceae
+893,4,1,0.0,<20,Senegalia berlandieri,Senegalia berlandieri (Benth.) Britton & Rose,Senegalia,Fabaceae
+894,22,4,1.0,20-49,Elephantopus elatus,Elephantopus elatus Bertol.,Elephantopus,Asteraceae
+895,4,1,0.0,<20,Acacia redolens,Acacia redolens Maslin,Acacia,Fabaceae
+896,2,1,0.0,<20,Vachellia rigidula,Vachellia rigidula (Benth.) Seigler & Ebinger,Vachellia,Fabaceae
+897,15,3,0.6666666666666666,<20,Hackelia velutina,Hackelia velutina (Piper) I.M.Johnst.,Hackelia,Boraginaceae
+898,7,1,1.0,<20,Haplophyton crooksii,Haplophyton crooksii (L.D.Benson) L.D.Benson,Haplophyton,Apocynaceae
+899,5,1,1.0,<20,Aextoxicon punctatum,Aextoxicon punctatum Ruiz & Pav.,Aextoxicon,Aextoxicaceae
+900,12,2,0.5,<20,Lithops aucampiae,Lithops aucampiae L.Bolus,Lithops,Aizoaceae
+901,15,3,0.3333333333333333,<20,Lithops olivacea,Lithops olivacea L.Bolus,Lithops,Aizoaceae
+902,11,2,0.0,<20,Cyrtanthus elatus,Cyrtanthus elatus (Jacq.) Traub,Cyrtanthus,Amaryllidaceae
+903,6,1,0.0,<20,Guatteria aeruginosa,Guatteria aeruginosa Standl.,Guatteria,Annonaceae
+904,5,1,0.0,<20,Dischidia ovata,Dischidia ovata Benth.,Dischidia,Apocynaceae
+905,14,2,0.0,<20,Trachelospermum asiaticum,Trachelospermum asiaticum (Siebold & Zucc.) Nakai,Trachelospermum,Apocynaceae
+906,2,1,0.0,<20,Alocasia baginda,Alocasia baginda Kurniawan & P.C.Boyce,Alocasia,Araceae
+907,14,2,1.0,<20,Alocasia lauterbachiana,Alocasia lauterbachiana (Engl.) A.Hay,Alocasia,Araceae
+908,24,4,0.75,20-49,Alocasia reginula,Alocasia reginula A.Hay,Alocasia,Araceae
+909,8,1,0.0,<20,Alocasia wentii,Alocasia wentii Engl. & K.Krause,Alocasia,Araceae
+910,49,7,0.5714285714285714,20-49,Alocasia zebrina,Alocasia zebrina G.W.Johnson & R.Hogg,Alocasia,Araceae
+911,63,8,1.0,50-199,Anthurium clarinervium,Anthurium clarinervium Matuda,Anthurium,Araceae
+912,5,1,1.0,<20,Anthurium faustomirandae,Anthurium faustomirandae Pérez-Farr. & Croat,Anthurium,Araceae
+913,7,2,0.5,<20,Anthurium salvinii,Anthurium salvinii Hemsl.,Anthurium,Araceae
+914,6,1,0.0,<20,Anthurium schlechtendalii,Anthurium schlechtendalii Kunth,Anthurium,Araceae
+915,8,1,1.0,<20,Anthurium veitchii,Anthurium veitchii Mast.,Anthurium,Araceae
+916,5,1,0.0,<20,Anthurium warocqueanum,Anthurium warocqueanum T.Moore,Anthurium,Araceae
+917,9,2,0.5,<20,Wodyetia bifurcata,Wodyetia bifurcata A.K.Irvine,Wodyetia,Arecaceae
+918,21,3,0.0,20-49,Cereus forbesii,Cereus forbesii C.F.Först.,Cereus,Cactaceae
+919,5,1,0.0,<20,Bourreria costaricensis,Bourreria costaricensis (Standl.) A.H.Gentry,Bourreria,Ehretiaceae
+920,2,1,0.0,<20,Coryphantha elephantidens,Coryphantha elephantidens (Lem.) Lem.,Coryphantha,Cactaceae
+921,8,1,1.0,<20,Pilosocereus chrysostele,Pilosocereus chrysostele (Vaupel) Byles & G.D.Rowley,Pilosocereus,Cactaceae
+922,129,17,0.8823529411764706,50-199,Pilosocereus pachycladus,Pilosocereus pachycladus F.Ritter,Pilosocereus,Cactaceae
+923,24,3,1.0,20-49,Stenocactus multicostatus,Stenocactus multicostatus (Daul) A.Berger,Stenocactus,Cactaceae
+924,4,1,0.0,<20,Tephrocactus alexanderi,Tephrocactus alexanderi (Britton & Rose) Backeb.,Tephrocactus,Cactaceae
+925,3,1,0.0,<20,Pterocephalus pterocephala,Pterocephalus pterocephala (L.) Dörfl.,Pterocephalus,Caprifoliaceae
+926,6,1,0.0,<20,Maytenus ilicifolia,Maytenus ilicifolia Mart. ex Reissek,Maytenus,Celastraceae
+927,56,8,1.0,50-199,Cyanotis somaliensis,Cyanotis somaliensis C.B.Clarke,Cyanotis,Commelinaceae
+928,260,33,0.9696969696969697,200-499,Tradescantia sillamontana,Tradescantia sillamontana Matuda,Tradescantia,Commelinaceae
+929,8,1,0.0,<20,Senecio minimus,Senecio minimus Poir.,Senecio,Asteraceae
+930,8,1,1.0,<20,Leptinella potentillina,Leptinella potentillina F.Muell.,Leptinella,Asteraceae
+931,40,6,0.6666666666666666,20-49,Leucophyta brownii,Leucophyta brownii Cass.,Leucophyta,Asteraceae
+932,79,10,0.8,50-199,Crassothonna capensis,Crassothonna capensis (L.H.Bailey) B.Nord.,Crassothonna,Asteraceae
+933,7,1,0.0,<20,Rhodanthe chlorocephala,Rhodanthe chlorocephala (Turcz.) Paul G.Wilson,Rhodanthe,Asteraceae
+934,2,1,0.0,<20,Tagetes lunulata,Tagetes lunulata Ortega,Tagetes,Asteraceae
+935,658,84,0.75,>=500,Sedum adolphi,Sedum adolphi Raym.-Hamet,Sedum,Crassulaceae
+936,9,2,0.0,<20,Sedum allantoides,Sedum allantoides Rose,Sedum,Crassulaceae
+937,255,32,0.28125,200-499,Sedum burrito,Sedum burrito Moran,Sedum,Crassulaceae
+938,114,15,0.6666666666666666,50-199,Sedum clavatum,Sedum clavatum R.T.Clausen,Sedum,Crassulaceae
+939,4,1,1.0,<20,Hylotelephium cyaneum,Hylotelephium cyaneum (Rudolph) H.Ohba,Hylotelephium,Crassulaceae
+940,4,1,1.0,<20,Sedum kimnachii,Sedum kimnachii V.V.Byalt,Sedum,Crassulaceae
+941,9,2,0.0,<20,Sedum furfuraceum,Sedum furfuraceum Moran,Sedum,Crassulaceae
+942,26,4,0.75,20-49,Sedum hernandezii,Sedum hernandezii J.Meyrán,Sedum,Crassulaceae
+943,74,10,0.6,50-199,Sedum japonicum,Sedum japonicum Siebold ex Miq.,Sedum,Crassulaceae
+944,95,13,0.6153846153846154,50-199,Sedum makinoi,Sedum makinoi Maxim.,Sedum,Crassulaceae
+945,31,4,0.25,20-49,Sedum praealtum,Sedum praealtum A.DC.,Sedum,Crassulaceae
+946,352,44,0.5454545454545454,200-499,Sedum × rubrotinctum,Sedum × rubrotinctum R.T.Clausen,Sedum,Crassulaceae
+947,2,1,0.0,<20,Carex punicea,Carex punicea K.A.Ford,Carex,Cyperaceae
+948,4,1,0.0,<20,Empetrum rubrum,Empetrum rubrum Vahl ex Willd.,Empetrum,Ericaceae
+949,12,2,0.0,<20,Acalypha macrostachya,Acalypha macrostachya Jacq.,Acalypha,Euphorbiaceae
+950,3,1,0.0,<20,Pelargonium echinatum,Pelargonium echinatum Curtis,Pelargonium,Geraniaceae
+951,9,2,0.0,<20,Pelargonium sidoides,Pelargonium sidoides DC.,Pelargonium,Geraniaceae
+952,10,2,0.5,<20,Pelargonium tomentosum,Pelargonium tomentosum Jacq.,Pelargonium,Geraniaceae
+953,9,2,0.0,<20,Senegalia brevispica,Senegalia brevispica (Harms) Seigler & Ebinger,Senegalia,Fabaceae
+954,8,2,0.0,<20,Vachellia caven,Vachellia caven (Molina) Seigler & Ebinger,Vachellia,Fabaceae
+955,3,1,0.0,<20,Acacia cognata,Acacia cognata Domin,Acacia,Fabaceae
+956,7,1,0.0,<20,Acacia confluens,Acacia confluens Maiden & Blakely,Acacia,Fabaceae
+957,6,1,0.0,<20,Dalbergia retusa,Dalbergia retusa Hemsl.,Dalbergia,Fabaceae
+958,4,1,0.0,<20,Neltuma pallida,Neltuma pallida (Humb. & Bonpl. ex Willd.) C.E.Hughes & G.P.Lewis,Neltuma,Fabaceae
+959,2,1,0.0,<20,Cedrela fissilis,Cedrela fissilis Vell.,Cedrela,Meliaceae
+960,7,2,0.0,<20,Nepenthes mirabilis,Nepenthes mirabilis (Lour.) Druce,Nepenthes,Nepenthaceae
+961,7,1,0.0,<20,Nepenthes × neglecta,Nepenthes × neglecta Macfarl.,Nepenthes,Nepenthaceae
+962,6,1,0.0,<20,Nothofagus betuloides,Nothofagus betuloides (Mirb.) Oerst.,Nothofagus,Nothofagaceae
+963,31,4,0.5,20-49,Nothofagus dombeyi,Nothofagus dombeyi (Mirb.) Oerst.,Nothofagus,Nothofagaceae
+964,9,2,0.5,<20,Nothofagus nitida,Nothofagus nitida (Phil.) Krasser,Nothofagus,Nothofagaceae
+965,2,1,0.0,<20,Nymphaea rubra,Nymphaea rubra Roxb. ex Andrews,Nymphaea,Nymphaeaceae
+966,11,2,1.0,<20,Dendrobium anosmum,Dendrobium anosmum Lindl.,Dendrobium,Orchidaceae
+967,2,1,0.0,<20,Dendrobium kingianum,Dendrobium kingianum Bidwill ex Lindl.,Dendrobium,Orchidaceae
+968,5,1,0.0,<20,Dendrobium munificum,Dendrobium munificum (Finet) Schltr.,Dendrobium,Orchidaceae
+969,8,2,0.0,<20,Dendrobium thyrsiflorum,Dendrobium thyrsiflorum B.S.Williams,Dendrobium,Orchidaceae
+970,63,8,0.125,50-199,Dendrobium victoriae-reginae,Dendrobium victoriae-reginae Loher,Dendrobium,Orchidaceae
+971,7,1,1.0,<20,Erycina pusilla,Erycina pusilla (L.) N.H.Williams & M.W.Chase,Erycina,Orchidaceae
+972,2,1,0.0,<20,Adlumia fungosa,"Adlumia fungosa (Aiton) Britton, Sterns & Poggenb.",Adlumia,Papaveraceae
+973,95,13,0.7692307692307693,50-199,Peperomia albovittata,Peperomia albovittata C.DC.,Peperomia,Piperaceae
+974,21,3,0.3333333333333333,20-49,Peperomia clusiifolia,Peperomia clusiifolia (Jacq.) Hook.,Peperomia,Piperaceae
+975,3,1,0.0,<20,Peperomia columella,Peperomia columella Rauh & Hutchison,Peperomia,Piperaceae
+976,97,13,1.0,50-199,Peperomia ferreyrae,Peperomia ferreyrae Yunck.,Peperomia,Piperaceae
+977,26,4,0.75,20-49,Peperomia graveolens,Peperomia graveolens Rauh & Barthlott,Peperomia,Piperaceae
+978,3,1,0.0,<20,Peperomia maculosa,Peperomia maculosa (L.) Hook.,Peperomia,Piperaceae
+979,19,3,0.3333333333333333,<20,Peperomia pecuniifolia,Peperomia pecuniifolia Trel. & Standl.,Peperomia,Piperaceae
+980,86,11,0.8181818181818182,50-199,Peperomia polybotrya,Peperomia polybotrya Kunth,Peperomia,Piperaceae
+981,39,6,0.5,20-49,Peperomia prostrata,Peperomia prostrata B.S.Williams ex Mast. & T.Moore,Peperomia,Piperaceae
+982,5,1,1.0,<20,Peperomia tetragona,Peperomia tetragona Ruiz & Pav.,Peperomia,Piperaceae
+983,23,3,0.6666666666666666,20-49,Peperomia verticillata,Peperomia verticillata (L.) A.Dietr.,Peperomia,Piperaceae
+984,24,4,0.25,20-49,Lomatia ferruginea,Lomatia ferruginea (Cav.) R.Br.,Lomatia,Proteaceae
+985,2,1,0.0,<20,Anemone pavoniana,Anemone pavoniana Boiss.,Anemone,Ranunculaceae
+986,28,4,0.0,20-49,Eriocapitella tomentosa,Eriocapitella tomentosa (Maxim.) Christenh. & Byng,Eriocapitella,Ranunculaceae
+987,2,1,0.0,<20,Eumachia haematocarpa,Eumachia haematocarpa (Standl.) C.M.Taylor & Razafim.,Eumachia,Rubiaceae
+988,4,1,0.0,<20,Angostura granulosa,Angostura granulosa (Kallunki) Kallunki,Angostura,Rutaceae
+989,4,1,0.0,<20,Smilax excelsa,Smilax excelsa L.,Smilax,Smilacaceae
+990,2,1,0.0,<20,Coussapoa villosa,Coussapoa villosa Poepp. & Endl.,Coussapoa,Urticaceae
+991,8,1,1.0,<20,Cyphostemma cyphopetalum,Cyphostemma cyphopetalum (Fresen.) Desc. ex Wild & R.B.Drumm.,Cyphostemma,Vitaceae
+992,7,2,0.0,<20,Cyphostemma juttae,Cyphostemma juttae (Dinter & Gilg) Desc.,Cyphostemma,Vitaceae
+993,19,3,0.3333333333333333,<20,Cyphostemma serpens,Cyphostemma serpens (Hochst. ex A.Rich.) Desc.,Cyphostemma,Vitaceae
+994,7,1,0.0,<20,Nepenthes alata,Nepenthes alata Blanco,Nepenthes,Nepenthaceae
+995,3,1,0.0,<20,Nepenthes truncata,Nepenthes truncata Macfarl.,Nepenthes,Nepenthaceae
+996,8,1,0.0,<20,Lavandula spp.,Lavandula spp.,Lavandula,Lamiaceae
+997,2,1,0.0,<20,Aphelandra aurantiaca,Aphelandra aurantiaca (Scheidw.) Lindl.,Aphelandra,Acanthaceae
+998,3,1,0.0,<20,Guatteria dolichopoda,Guatteria dolichopoda Donn.Sm.,Guatteria,Annonaceae
+999,3,1,0.0,<20,Stenanona costaricensis,Stenanona costaricensis R.E.Fr.,Stenanona,Annonaceae
