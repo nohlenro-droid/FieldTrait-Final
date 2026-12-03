@@ -52,8 +52,53 @@ Open http://127.0.0.1:8000, http://127.0.0.1:8000/health and http://127.0.0.1:80
 
 ## Optional external API configuration
 
-The default mode does not require API keys for local trait and species inference. Live reference information and taxonomic lookup still require network access. Copy `.env.example` to `.env` only if optional authenticated services are needed. Use your own `PLANTNET_API_KEY`, `PERENUAL_API_KEY` and `TREFLE_API_TOKEN`. Never publish `.env`.
+The public research-source version deliberately ships without private credentials. After installing all four required model files, you can run the local trait regressor, species classifier, multi-plant detection and personal library without configuring any authenticated botanical service. Live taxonomic lookup and reference content still require internet access. Missing API keys are an expected configuration state, not an installation error.
 
-With Pl@ntNet configured, the app can request additional image-based species suggestions. Without it, the interface directs the user to name search. API errors should also leave the manual identification route available. The original local workflow and the no-key fallback were tested in the existing Windows environment; the final no-key behavior was confirmed after the fallback v2 update. Seven application smoke tests passed in the fresh Windows environment, including local inference and personal-library storage. A fresh clone on a separate computer and real upstream checkpoint downloads remain untested.
+### 1. Obtain your own credentials
+
+| Service | Environment variable | Purpose |
+|---|---|---|
+| [Pl@ntNet developer portal](https://my.plantnet.org/doc/getting-started/introduction) | `PLANTNET_API_KEY` | Additional image-based species identification when local suggestions do not match |
+| [Perenual API documentation](https://perenual.com/docs/api) | `PERENUAL_API_KEY` | Additional plant reference information |
+| [Trefle developer portal](https://trefle.io/) | `TREFLE_API_TOKEN` | Additional botanical reference data |
+
+Create accounts and obtain credentials for only the services you wish to use. Check the providers' current access conditions, quotas and fees. A valid key does not guarantee coverage for every species. Do not use the project author's credentials.
+
+### 2. Configure your local installation
+
+Stop the running server. From the repository root, create `.env` from the supplied template **only if it does not already exist**. On Windows PowerShell:
+
+```powershell
+if (!(Test-Path .env)) { Copy-Item .env.example .env }
+notepad .env
+```
+
+On macOS/Linux:
+
+```bash
+[ -f .env ] || cp .env.example .env
+```
+
+Open `.env` in a text editor and enter your own credentials after the relevant equals signs. Leave unneeded services blank. The template format is:
+
+```dotenv
+PERENUAL_API_KEY=
+TREFLE_API_TOKEN=
+PLANTNET_API_KEY=
+```
+
+Save the local file in the repository root, not the backend folder. Never commit `.env`, include credentials in screenshots, or share them publicly. `.env.example` contains only the empty variable names. The backend loads the local configuration at startup; inherited environment variables may take precedence.
+
+### 3. Restart and check the optional features
+
+```bash
+python -m uvicorn app.backend.main:app --host 127.0.0.1 --port 8000
+```
+
+Open http://127.0.0.1:8000 and refresh the page. The endpoint http://127.0.0.1:8000/capabilities reports `plantnet_configured: true` when a nonempty Pl@ntNet key is configured, or `false` without one. This is a configuration indicator, not a credential-validity test.
+
+Without Pl@ntNet, the interface displays **Search for another species**, which opens the manual name search. With a configured key, additional image-based suggestions can be requested. When using this fallback, the selected image is sent to Pl@ntNet. If the service fails or returns no suggestions, the manual route remains available. Perenual and Trefle can enrich reference information when configured; missing keys, limited coverage or service errors may leave some information unavailable. No retraining or modification of the local AI models is needed to enable the integrations.
+
+The local inference and no-key workflow were tested in the original and clean Windows environments. The author subsequently confirmed a successful fresh-clone application test on the same computer using the supplied project checkpoints and upstream download workflow. The optional services depend on valid credentials and provider availability; every authenticated service combination and a separate computer have not been independently tested.
 
 Keep the app on a local connection. The local personal-memory feature does not establish authentication or isolation for a public multi-user deployment.

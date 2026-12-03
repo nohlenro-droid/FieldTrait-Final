@@ -8,6 +8,24 @@ FieldTrait estimates six functional plant traits from an image and suggests poss
 
 [Final report (PDF)](docs/FieldTrait_Final_Report_AI_Disclosure.pdf) · [Installation](docs/installation.md) · [Scientific reproduction](docs/reproduction.md) · [Preliminary study](preliminary_study/README.md)
 
+## Public version: what works and what requires additional setup
+
+This repository is the public research-source version of FieldTrait, not a hosted demo or a fully preconfigured copy of the application shown during the presentation. The application code includes the optional external API integrations, but personal API credentials are intentionally not distributed.
+
+**Required model files:** A GitHub clone alone cannot run inference. The two project-trained EfficientNet-B0 checkpoints must be obtained through an authorized channel; they are not currently available as public release assets. The setup script verifies those files and downloads the two upstream models (YOLO-World and CLIP). See [model setup](docs/installation.md#model-files).
+
+Once the model files are installed, the default mode works without private API keys. The following table describes what to expect:
+
+| Feature | Default mode (no private API keys) | Optional authenticated services |
+|---|---|---|
+| Six functional trait estimates | Available using the local trait model | Same local model |
+| Top-five species suggestions | Available using the local 1,000-class classifier | Same local classifier |
+| Multi-plant detection and personal plant library | Available | Available |
+| Search for another species | Manual name search; internet access required for live lookup | Pl@ntNet can provide additional image-based suggestions |
+| Botanical reference profiles and images | Available information from accessible sources; coverage may be incomplete | Additional information from configured Perenual and Trefle services, subject to availability |
+
+To enable the authenticated integrations, obtain your own API credentials from the providers and configure a local `.env` file as described in [Optional API setup](docs/installation.md#optional-external-api-configuration). No source-code changes or model retraining are required. Provider accounts, usage limits, network access and applicable terms still apply. The default mode is not entirely offline: live reference lookup uses the internet. Images submitted to the optional Pl@ntNet fallback are transmitted to that external service.
+
 ## What the application does
 
 - Analyze a single plant or select a region from a photograph containing multiple plants. Automatic region detection uses YOLO-World; manual selection is also available.
@@ -74,9 +92,9 @@ python -m uvicorn app.backend.main:app --host 127.0.0.1 --port 8000
 
 Open http://127.0.0.1:8000 in a browser. The `/health` endpoint reports model and metadata loading status.
 
-API keys are optional. For additional external services, copy `.env.example` to `.env` and enter your own credentials. Never commit the real `.env`. Without Pl@ntNet credentials, the app offers a name search instead of an additional image-identification request. Internet access is still needed for live botanical reference services. The personal library is stored locally; this prototype is not configured as a secure public multi-user service.
+API keys are optional for local inference. Follow the [optional API setup instructions](docs/installation.md#optional-external-api-configuration) to enable additional services using your own credentials. The personal library is stored locally; this prototype is not configured as a secure public multi-user service.
 
-The application was also installed in a fresh Conda environment on the original Windows computer. All seven reported smoke tests passed: startup, single-plant analysis, six trait outputs, species recognition, manual name search, multi-plant detection and saving an observation. These tests used the local verified checkpoints. A fresh clone and external weight download on another machine have not yet been verified.
+The application was also installed in a fresh Conda environment on the original Windows computer. All seven reported smoke tests passed: startup, single-plant analysis, six trait outputs, species recognition, manual name search, multi-plant detection and saving an observation. These tests used the local verified checkpoints. A subsequent fresh clone from public GitHub was also successfully started and tested on the same Windows computer using the clean environment, the locally supplied project checkpoints and the upstream weight download workflow. A separate physical computer has not been tested. These tests do not establish public availability of the two project-trained checkpoints.
 
 ## 2. Recompute the reported results
 
